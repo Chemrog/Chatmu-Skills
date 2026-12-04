@@ -39,18 +39,22 @@ song as version 2.
 
 1. Compose every part in the **compact format** (compose-core): `drum_grid`, `chords` by name,
    1–4 bars of notes + `loop_bars`/`times`. Never send hundreds of notes.
-2. `local_studioone_create_song { tempo, time_signature, key, title, tracks }` — Studio Pro
+2. Pick each track's sound FIRST with `local_studioone_list_instrument_presets` ("drums",
+   "Bass", "Pad", "Lead"…) and put it on the track: `instrument: { cid, preset }`.
+3. `local_studioone_create_song { tempo, time_signature, key, title, tracks }` — Studio Pro
    opens it as a NEW song with that tempo (the user's current song stays as it was; don't
    call `set_tempo` first). Chatmu waits until it is open: `ready: true`. If `ready: false`,
    Studio Pro is probably asking «Load General MIDI sounds?» — ask the user to press **No**
-   and read `session_state`; never create the song twice.
-3. `local_studioone_session_state` — confirm your names are in `tracks`.
+   and read `session_state`; never create the song twice. With `instrument` on the tracks,
+   Chatmu loads every sound right after the song opens and answers `sounds[]` (which
+   instrument each track got) — no separate load calls.
+4. `local_studioone_session_state` — confirm your names are in `tracks`, each with its `instrument`.
 
 ## 3. Sounds
 
-Per track: `local_studioone_list_instrument_presets` (query "Kit", "Bass", "Piano", "Pad",
-"Lead"…) → `local_studioone_load_instrument { track, cid, preset }`. One call per track,
-then the next. Loading again on a track replaces its sound.
+Sounds normally come with `create_song` (step 2). To change one later:
+`local_studioone_load_instrument { track, cid, preset }` (it replaces the track's sound; one
+call per track). If a `sounds[]` row has no `instrument`, load that one with it.
 
 Chatmu Sound for synths: `local_studioone_load_chatmu_sound { track }`, then
 `local_sound_find_preset` / `local_sound_set_preset` (genre factory presets) and

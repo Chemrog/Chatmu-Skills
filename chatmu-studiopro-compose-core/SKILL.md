@@ -98,7 +98,11 @@ Use `drum_grid` (above), or explicit notes with `drums: true` (MIDI channel 10).
 kits follow: **36 kick, 38 snare, 39 clap, 42 closed hat, 46 open hat, 49 crash, 51 ride,
 45/47/50 toms**. Put kick, snare and hats in the SAME drum track (one kit plays them all).
 
-## Instruments after the song opens
+## Instruments (best: in the same create_song call)
+
+Give each track `instrument: { cid, preset }` inside `create_song` and Chatmu loads them all
+as soon as the song opens (answer: `sounds[]`). Look the presets up first (step 2 below).
+To change a sound later, use `local_studioone_load_instrument`.
 
 The new song brings its own tempo: **don't** call `set_tempo` before `create_song` (it would
 change the user's previous song).
