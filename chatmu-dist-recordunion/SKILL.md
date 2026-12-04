@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Record Union con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, recordunion, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Record Union — Distribución de un lanzamiento
@@ -22,13 +22,17 @@ version: "1.0"
 
 - Web: https://recordunion.com
 - Login: https://recordunion.com/login
-- Dashboard: https://recordunion.com
+- Dashboard: https://www.recordunion.com (tras iniciar sesión)
 - Precio/plan: suscripción / %
 - Notas: Suecia.
 - Perfil de flujo: self_serve_upload
 - Auth detectado: form
 - URL final de login: https://www.recordunion.com/login/index.html
-- Verificación: URL verificada.
+- Verificación: dominio activo (jun-dic 2026: `recordunion.com` redirige a `www.recordunion.com`, el login responde 200 y el sitio sigue ofreciendo distribución a 20+ plataformas con planes Core y Pro).
+
+## Estado del flujo (léelo antes de actuar)
+
+El **Flujo** de abajo es **genérico y sin validar**: no hay tutoriales de Record Union de los últimos 12 meses en YouTube, así que no se pudo contrastar con capturas. **No lo des por verificado.** Si la pantalla real no coincide, manda la pantalla (`browser_screenshot` + `browser_read`) y sigue lo que ves, no esta página.
 
 ## Regla de oro
 
@@ -73,7 +77,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://recordunion.com", "https://recordunion.com/login", "https://recordunion.com"]`
+1. `browser_allow_sites` con `["https://www.recordunion.com", "https://recordunion.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://recordunion.com`.
 
@@ -150,3 +154,6 @@ WAV, portada 3000x3000
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
+
+## Pendiente de validar con una cuenta real
+Todo el flujo: nombre del botón de crear release, orden de pantallas, campos de metadata, formatos y medidas de archivo, plazo mínimo de fecha, tiendas, extras de pago y pantalla de envío. Cuando alguien con cuenta lo corra con Chatmu Browser, reescribe con etiquetas reales.
