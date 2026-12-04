@@ -4,7 +4,7 @@ description: >
   Registra, reclama y reconcilia regalías en The MLC (Regalías mechanical) usando el
   navegador del artista. Úsala SIEMPRE que el usuario pida "cobrar regalías",
   "reclamar mis canciones en The MLC", "revisar si me deben", "registrar mi
-  catálogo en The MLC", "SoundExchange", "MLC", "neighboring rights", o cuando
+  catálogo en The MLC", "MLC", "regalías mechanical", o cuando
   haya que cruzar el catálogo de Chatmu con lo que la entidad tiene registrado,
   aunque no diga "skill".
 compatibility: claude.ai
@@ -13,7 +13,7 @@ subcategory: royalties
 shortDesc: >-
   Registra y reclama regalías en The MLC (Regalías mechanical).
 tags: [royalties, recaudacion, cobrar-regalias, mechanical, the-mlc, us]
-version: "1.0"
+version: "1.1"
 ---
 
 # The MLC — Regalías mechanical
@@ -22,6 +22,11 @@ version: "1.0"
 - Portal: https://portal.themlc.com/login
 - Cubre: Regalías mechanical digitales de EE.UU. para compositores y publishers auto-administrados.
 - Herramientas: Public Work Search, Claiming Tool, Works Registration (Individual/Bulk/CWR), Matching Tool, Overclaims Tool, Catalog Export, Catalog Transfer, Member Settings
+
+> **Estado:** esta skill **no** se reescribió desde tutoriales (jun 2026 a nov 2026 hay videos cortos de
+> The MLC y de terceros, pero no pudieron verse con capturas). Los nombres de pantallas y botones son
+> los de la ficha de la plataforma, **sin probar**: confirma en pantalla (`browser_screenshot` + `browser_read`).
+> The MLC cubre solo **regalías mechanical digitales de EE.UU.**; SoundExchange (derechos conexos) es otra entidad y esta skill no la cubre.
 
 ## Regla de oro
 
