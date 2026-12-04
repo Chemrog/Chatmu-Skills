@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Horus Music con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, horusmusic, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Horus Music — Distribución de un lanzamiento
@@ -29,6 +29,13 @@ version: "1.0"
 - Auth detectado: form
 - URL final de login: https://horusmusic.com
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+Esta skill **no tiene un flujo verificado**: solo hay 1 tutorial reciente (Landscaper Music,
+2026-10-01, https://www.youtube.com/watch?v=eNp2nxoAa5g) y no basta para reescribirlo. Es una
+guía genérica: **manda la pantalla** (`browser_screenshot` + `browser_read`) y sigue lo que ves, no esta página.
+Dominio confirmado: https://horusmusic.com (responde 200).
 
 ## Regla de oro
 
@@ -47,13 +54,13 @@ presente para dar Allow, detente y pídeselo.
    - Tipo: Single / EP / Album.
    - Título del release y de cada track.
    - Género principal y secundario, idioma.
-   - Fecha de lanzamiento (mínimo 14 días; si es menos, avisa).
+   - Fecha de lanzamiento (el mínimo de antelación no está verificado: usa lo que muestre el selector; si el usuario quiere menos de 2 semanas, avisa).
    - Sello o "Independiente", línea © y línea ℗ (año + titular).
    - ISRC (opcional; si no hay, se asigna), UPC (si aplica).
    - Créditos: compositores, letristas, productores, intérpretes y rol.
    - Explicit / clean, letra (opcional).
    - Audio master **WAV** 44.1/48 kHz, 16/24-bit, estéreo.
-   - Portada JPG/PNG cuadrada ≥3000×3000, RGB, sin logos de plataformas.
+   - Portada cuadrada (la medida 3000×3000 no está verificada: el formulario valida y avisa), sin logos de plataformas.
 3. Verifica que tengas **URLs públicas HTTPS** de audio y portada para
    `browser_upload`.
 
@@ -73,8 +80,8 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://horusmusic.com", "https://horusmusic.com", "https://horusmusic.com"]`
-   (máx. 20). Pide al usuario que apruebe en Chrome.
+1. `browser_allow_sites` con `["https://horusmusic.com"]`
+   (si el login redirige a otro dominio, agrégalo tras verlo). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://horusmusic.com`.
 
 ### 2. Detectar sesión (sin tocar contraseñas)
@@ -133,7 +140,7 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 - Si hubo errores de metadata, explica en palabras simples y ofrece corregirlos.
 
 ## Requisitos de archivo
-WAV, portada 3000x3000
+WAV; portada cuadrada. Medidas exactas pendientes de validar en el formulario.
 
 
 
@@ -150,3 +157,6 @@ WAV, portada 3000x3000
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
+
+## Pendiente de validar con una cuenta real
+Todo el flujo: URL real del login y del panel, botón de crear release, campos, medidas de portada, antelación mínima de fecha y confirmación final.
