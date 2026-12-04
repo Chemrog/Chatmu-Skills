@@ -4,7 +4,7 @@ description: >
   Registra, reclama y reconcilia regalías en Sentric Music (Administración de publishing) usando el
   navegador del artista. Úsala SIEMPRE que el usuario pida "cobrar regalías",
   "reclamar mis canciones en Sentric Music", "revisar si me deben", "registrar mi
-  catálogo en Sentric Music", "SoundExchange", "MLC", "neighboring rights", o cuando
+  catálogo en Sentric Music", o cuando
   haya que cruzar el catálogo de Chatmu con lo que la entidad tiene registrado,
   aunque no diga "skill".
 compatibility: claude.ai

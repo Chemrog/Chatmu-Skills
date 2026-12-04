@@ -4,7 +4,7 @@ description: >
   Registra, reclama y reconcilia regalías en ISWC (CISAC) (Código ISWC) usando el
   navegador del artista. Úsala SIEMPRE que el usuario pida "cobrar regalías",
   "reclamar mis canciones en ISWC (CISAC)", "revisar si me deben", "registrar mi
-  catálogo en ISWC (CISAC)", "SoundExchange", "MLC", "neighboring rights", o cuando
+  catálogo en ISWC (CISAC)", o cuando
   haya que cruzar el catálogo de Chatmu con lo que la entidad tiene registrado,
   aunque no diga "skill".
 compatibility: claude.ai

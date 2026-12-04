@@ -4,7 +4,7 @@ description: >
   Registra, reclama y reconcilia regalías en Identifyy (Content ID / claims) usando el
   navegador del artista. Úsala SIEMPRE que el usuario pida "cobrar regalías",
   "reclamar mis canciones en Identifyy", "revisar si me deben", "registrar mi
-  catálogo en Identifyy", "SoundExchange", "MLC", "neighboring rights", o cuando
+  catálogo en Identifyy", o cuando
   haya que cruzar el catálogo de Chatmu con lo que la entidad tiene registrado,
   aunque no diga "skill".
 compatibility: claude.ai

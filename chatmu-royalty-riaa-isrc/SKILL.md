@@ -4,7 +4,7 @@ description: >
   Registra, reclama y reconcilia regalías en US ISRC Agency (RIAA) (Códigos ISRC) usando el
   navegador del artista. Úsala SIEMPRE que el usuario pida "cobrar regalías",
   "reclamar mis canciones en US ISRC Agency (RIAA)", "revisar si me deben", "registrar mi
-  catálogo en US ISRC Agency (RIAA)", "SoundExchange", "MLC", "neighboring rights", o cuando
+  catálogo en US ISRC Agency (RIAA)", o cuando
   haya que cruzar el catálogo de Chatmu con lo que la entidad tiene registrado,
   aunque no diga "skill".
 compatibility: claude.ai
