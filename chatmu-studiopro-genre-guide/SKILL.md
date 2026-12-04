@@ -25,7 +25,15 @@ requiresTools: ["local_studioone_create_song"]
 Defaults, not rules: the user's references win. Say the choice in one line
 ("Reggaetón · 94 BPM · La menor · Am–F–C–G") before writing.
 
-## Drum grids → `drum_grid`
+## Drums: use `drum_pattern` first
+
+`create_song` has the real groove of each style built in: give the drum track
+`drum_pattern: "dembow" | "trap" | "boom_bap" | "house" | "techno" | "pop" | "rock" | "rnb" |
+"lofi" | "afrobeats" | "cumbia" | "dnb"` (a 4-bar phrase with a fill, repeated to 16 bars unless
+you set loop_bars/times). Reggaetón = `dembow`, never a generic pop/ballad beat. Add
+`drum_grid` rows only for variations on top.
+
+## Drum grids → `drum_grid` (variations)
 
 Each grid below is one 4/4 bar in sixteenths. Send it as-is with `create_song`'s `drum_grid`,
 one row per sound (`k` → `kick`, `s` → `snare` or `clap`, `h` → `closed_hat`, `o` →

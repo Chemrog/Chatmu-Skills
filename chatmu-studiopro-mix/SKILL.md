@@ -57,6 +57,8 @@ Studio Pro now displays (e.g. `"-3.0"`, `"L50"`):
   all its outputs).
 - `local_studioone_set_master_volume { volume_db }` — the Main fader.
 - `local_studioone_set_track_pan { track, pan }` — -1 left, 0 center, 1 right.
+- Each track's `mixer.effects` in session_state = how many effects it has (names aren't
+  exposed); after `insert_effect` check it went up by one.
 - `local_studioone_set_track_mute { track, muted }`, `local_studioone_set_track_solo
   { track, soloed }` — explicit states (unsolo when done).
 
