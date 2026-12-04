@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en iMusician con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, imusician, eu]
-version: "1.0"
+version: "1.1"
 ---
 
 # iMusician — Distribución de un lanzamiento
@@ -23,17 +23,32 @@ version: "1.0"
 - Web: https://imusician.pro
 - Login: https://imusician.pro
 - Dashboard: https://imusician.pro
-- Precio/plan: €/release
+- Precio/plan: pago por release o suscripción anual (según el plan). Cambia por plan y región: **no prometas un precio**.
 - Notas: sin notas
 - Perfil de flujo: self_serve_upload
 - Auth detectado: form
 - URL final de login: https://imusician.pro
-- Verificación: URL verificada.
+- Verificación: dominio `imusician.pro` visto en la barra de direcciones de un video (mayo 2026); el flujo de esta página es de plantilla: **no está validado con tutoriales** (ver "Estado del flujo").
+
+## Estado del flujo (léelo antes de actuar)
+
+Esta skill **no se reescribió desde tutoriales**: solo hubo **un** tutorial útil de 2026 con el formulario a la vista
+(Anexx Explains, 2026-05-30, https://www.youtube.com/watch?v=QFBfA0XNFWA; el reloj de Windows del video marca 30/5/2026) y hacen
+falta dos. Los demás videos de 2026 sobre iMusician son reseñas, patrocinios o resúmenes de precios, sin flujo.
+Los pasos de abajo siguen siendo la plantilla genérica: **de plantilla, sin probar**. Si la pantalla real no coincide,
+manda la pantalla (`browser_screenshot` + `browser_read`) y sigue lo que ves, no esta página.
+Lo que ese único video sí mostró (mayo 2026, cuenta con plan Starter, interfaz en inglés), para orientarte:
+- El alta es un asistente de **4 pasos** en la barra superior: **Release → Tracks → Delivery → Overview**, con contador "x of y completed"; se entra desde el Dashboard con el botón **Start my release** (tarjeta "UPLOAD MUSIC").
+- El envío **no se llama Submit**: el último paso es **Overview**, con el botón **Order** y un **Secure Checkout** (el release se paga al enviarlo). **Order y el pago son del usuario: detente ahí.**
+- La fecha de lanzamiento ("Digital release date") se elige en el paso Delivery; un narrador dice que con menos de unos 10 días de antelación cobran extra. **No hay mínimo de 14 días confirmado:** deja que el selector de fecha mande.
+- Delivery también trae interruptores de pago o de plan ("Editorial playlist pitching", "Spotify pitching", "YouTube Content ID") y reparto de ingresos ("Revenue Splits", con aviso de mejora de plan): **no los actives sin el "sí" explícito del usuario.**
+- El audio pide **WAV, 44.1 a 96 kHz, 16 a 24 bits**; la portada pide **3000×3000 px, PNG o JPEG** (si no mide eso, la página la rechaza).
 
 ## Regla de oro
 
 Trabajas **en la sesión del propio artista**, con su permiso, **un release a la vez**.
 Nunca tipos contraseñas ni datos de tarjeta. Nunca haces acciones masivas.
+Nunca activas extras de pago (pitching, Content ID, splits, mastering), ni eliges plan, ni marcas declaraciones legales, sin el "sí" explícito del usuario.
 Cada clic que envíe, guarde, publique o pague **espera el Allow del usuario** en
 la página (salvo que haya activado "Let the agent decide"). Si el usuario no está
 presente para dar Allow, detente y pídeselo.
@@ -47,7 +62,7 @@ presente para dar Allow, detente y pídeselo.
    - Tipo: Single / EP / Album.
    - Título del release y de cada track.
    - Género principal y secundario, idioma.
-   - Fecha de lanzamiento (mínimo 14 días; si es menos, avisa).
+   - Fecha de lanzamiento. El selector de fecha del paso Delivery manda; no inventes un mínimo (un tutorial habló de unos 10 días antes de que cobren extra, sin confirmar).
    - Sello o "Independiente", línea © y línea ℗ (año + titular).
    - ISRC (opcional; si no hay, se asigna), UPC (si aplica).
    - Créditos: compositores, letristas, productores, intérpretes y rol.
@@ -73,8 +88,8 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://imusician.pro", "https://imusician.pro", "https://imusician.pro"]`
-   (máx. 20). Pide al usuario que apruebe en Chrome.
+1. `browser_allow_sites` con `["https://imusician.pro"]`
+   (un solo aviso). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://imusician.pro`.
 
 ### 2. Detectar sesión (sin tocar contraseñas)
@@ -85,7 +100,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 3. Cuando confirme, `browser_read` otra vez. Si ya está el dashboard, continúa.
 
 ### 3. Crear el release
-1. Busca el botón de crear: el botón de 'New release', 'Upload', 'Create release' o equivalente.
+1. Busca el botón de crear: un tutorial de mayo 2026 lo vio como **Start my release** ✓ (tarjeta "UPLOAD MUSIC" del Dashboard; si hay un borrador, ofrece reanudarlo). Si no está, busca 'New release' o equivalente.
 2. `browser_read` (interactiveOnly) para ubicar el ref y `browser_click`.
 3. Si pide tipo de release, elige el que corresponda (artist).
 4. Selecciona el artista. Si no existe, créalo con los datos exactos.
@@ -99,7 +114,7 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 - ISRC/UPC si el formulario los pide (no inventes).
 - Créditos y splits (si la plataforma los pide).
 
-'New release' → metadata → audio → artwork.
+El orden real, visto en un tutorial, es: datos del release (con portada) → tracks (audio y créditos) → delivery → overview.
 
 ### 5. Archivos
 1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
@@ -121,7 +136,7 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 3. Pregunta: "¿Lo envío así?" y espera un sí explícito.
 
 ### 8. Submit
-1. `browser_click` en **Submit**.
+1. El envío es el botón final del paso **Overview** (un tutorial de mayo 2026 lo vio como **Order**, que abre un **Secure Checkout**; confírmalo en pantalla). Si hay pago, **detente: lo paga el usuario**.
 2. Avisa antes: "Voy a enviar el release; te va a pedir Allow en la página."
 3. Espera el Allow. Si el usuario lo niega, no reintentes: pregunta qué corregir.
 4. `browser_wait` hasta ver confirmación / "submitted" / "in review".
@@ -150,3 +165,8 @@ WAV, portada 3000x3000
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
+
+## Pendiente de validar con una cuenta real
+Todo el flujo (la plantilla de arriba no salió de tutoriales): botón de inicio y nombres de campo en español u otros idiomas,
+tipo de release, pregunta de IA, créditos obligatorios para Apple Music, ISRC/UPC, plazos de revisión, y qué pasa con el pago
+en cuentas con suscripción (¿hay Order sin cobro?). Ver `notas/chatmu-dist-imusician.md`.
