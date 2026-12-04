@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Create Music Group con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, create-music-group, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Create Music Group — Distribución de un lanzamiento
@@ -21,14 +21,36 @@ version: "1.0"
 **Tipo:** both · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
 - Web: https://createmusicgroup.com
-- Login: https://createmusicgroup.com
-- Dashboard: https://createmusicgroup.com
-- Precio/plan: %
+- Login ("Client Login" en la web): https://portal.create.tv/ (enlace visto en el menú de createmusicgroup.com)
+- Dashboard: el del portal tras iniciar sesión (sin confirmar)
+- Precio/plan: sin datos fiables; **no prometas un precio**.
 - Notas: También Content ID/claims.
-- Perfil de flujo: self_serve_upload
-- Auth detectado: form
-- URL final de login: https://createmusicgroup.com
-- Verificación: URL verificada.
+- Perfil de flujo: **por aplicación/invitación** (antes figuraba como `self_serve_upload`; ver "Estado del flujo")
+- Auth detectado: formulario en el portal (sin confirmar)
+- Verificación: dominio confirmado en la barra de direcciones (dic 2026): `https://createmusicgroup.com/` carga el sitio corporativo.
+
+## Estado del flujo (léelo antes de actuar)
+
+**No hay un flujo de subida directa verificado.** En dic 2026 se buscaron tutoriales de los últimos 12 meses y
+**no apareció ninguno** que muestre cómo subir un release en Create Music Group (los resultados eran de otras
+distribuidoras, de lanzamientos musicales o de noticias). Por eso la sección **Flujo** de abajo es la plantilla
+genérica antigua: **no está respaldada por ninguna fuente**; úsala solo como guía y **sigue lo que veas en pantalla**
+(`browser_screenshot` + `browser_read`).
+
+Lo que sí se vio (página pública, no hay sesión):
+- El sitio `createmusicgroup.com` es corporativo (secciones About, Portfolio, News) y **no ofrece alta ni subida
+  de autoservicio**. Tiene **Client Login** (lleva a `https://portal.create.tv/`) y **Get In Touch** (`/contact`).
+- `/contact` es un **formulario de solicitud**: tipo (Artist, Record Label, Producer, Other), servicio de interés
+  (entre ellos Music Distribution, Distribution w/ CMA and CPA, Content Monetization, Publishing Administration, Sync),
+  nombre del artista/sello, correo, nombre legal y enlaces a redes y plataformas. Es decir, **el acceso es por
+  aplicación/invitación**: el artista pide ser cliente y la empresa decide.
+- Una fuente de noticias (ARKANE, 2026-10-29, https://www.youtube.com/watch?v=1p-HS0Z4IX8) cuenta que Create Music Group
+  tomó una participación minoritaria en DistroKid junto a CVC Capital Partners; no cambia nada del acceso ni de las
+  regalías de los artistas. Es solo contexto.
+
+**Qué hacer:** si el usuario **no es ya cliente** (no tiene acceso al portal), no intentes subir nada: explícale que
+hay que solicitar el alta en `https://createmusicgroup.com/contact` (lo envía él) o usar otra distribuidora de
+autoservicio. Si ya tiene acceso al portal, entra por el flujo de abajo con cautela.
 
 ## Regla de oro
 
@@ -73,9 +95,9 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://createmusicgroup.com", "https://createmusicgroup.com", "https://createmusicgroup.com"]`
+1. `browser_allow_sites` con `["https://createmusicgroup.com", "https://portal.create.tv"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
-2. `browser_open` en `https://createmusicgroup.com`.
+2. `browser_open` en `https://portal.create.tv/` (si ya es cliente) o, si no, en `https://createmusicgroup.com`.
 
 ### 2. Detectar sesión (sin tocar contraseñas)
 1. `browser_read`.
@@ -146,6 +168,10 @@ Según spec
 - **El WAV no sube:** confirma que la URL esté en el almacenamiento de Chatmu (`data.chatmu.io`, `*.chatmu.io` o R2) y que Chatmu Browser sea 0.1.6 o más reciente; si es anterior o el archivo solo está en el disco del usuario, que lo arrastre él al campo y tú continúas.
 - **Pago/checkout:** si hay que pagar, **detente** y deja que el usuario pague.
   Nunca ingreses tarjetas.
+
+## Pendiente de validar con una cuenta real
+Todo el **Flujo** de arriba: pantallas del portal, si la subida es directa o la gestiona el equipo de Create,
+etiquetas de campos, requisitos de archivo, extras de pago y declaraciones. Y si el alta es solo por solicitud.
 
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
