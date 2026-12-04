@@ -20,15 +20,15 @@ version: "1.0"
 
 **Tipo:** label · **Región:** EU · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://igroove.com
-- Login: https://igroove.com
-- Dashboard: https://igroove.com
+- Web: https://igroovemusic.com
+- Login: https://igroovemusic.com
+- Dashboard: https://igroovemusic.com
 - Precio/plan: %
 - Notas: Verificar dominio.
 - Perfil de flujo: label_workflow
 - Auth detectado: unknown
-- URL final de login: https://igroove.com
-- Verificación: ⚠️ El bot no pudo cargar el sitio (403/timeout). Ábrelo en el navegador del usuario y confirma el dominio antes de actuar.
+- URL final de login: https://igroovemusic.com
+- Verificación: ⚠️ Dominio corregido: el sitio oficial de iGroove (suizo) es igroovemusic.com (búsqueda web, dic 2026; igroove.com no se confirmó). Las cuentas son por solicitud, no abiertas: confirma en pantalla antes de actuar.
 
 ## Regla de oro
 
@@ -57,10 +57,12 @@ presente para dar Allow, detente y pídeselo.
 3. Verifica que tengas **URLs públicas HTTPS** de audio y portada para
    `browser_upload`.
 
-> **Límite real:** `browser_upload` acepta archivos de **máximo 10 MB**. Un WAV
-> master casi siempre pesa más. Si el audio pesa más de 10 MB, **no intentes
-> subirlo con la tool**: pide al usuario que arrastre el WAV al campo de la página
-> y tú sigues con el resto. La portada normalmente sí cabe.
+> **`browser_upload` ya no tiene tope de 10 MB.** Con Chatmu Browser 0.1.6 o más reciente, la
+> extensión descarga el archivo y lo pasa a la página por partes, así que un WAV master grande
+> sube bien **si está en el almacenamiento de Chatmu** (`data.chatmu.io`, `*.chatmu.io` o R2). Si el
+> archivo está solo en el disco del usuario, primero hay que subirlo a Chatmu (Chatmu Desktop lo hace
+> solo; en la web, el usuario lo adjunta al chat y usas esa URL). Si la extensión es anterior, pide
+> al usuario que arrastre el WAV al campo y sigues con el resto.
 
 ### Perfil: sello / label services
 
@@ -71,9 +73,9 @@ No es autoservicio puro: normalmente requiere onboarding o contrato de sello. Si
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://igroove.com", "https://igroove.com", "https://igroove.com"]`
+1. `browser_allow_sites` con `["https://igroovemusic.com", "https://igroovemusic.com", "https://igroovemusic.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
-2. `browser_open` en `https://igroove.com`.
+2. `browser_open` en `https://igroovemusic.com`.
 
 ### 2. Detectar sesión (sin tocar contraseñas)
 1. `browser_read`.
@@ -100,9 +102,10 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 Onboarding por sello.
 
 ### 5. Archivos
-1. Portada: `browser_upload` con la URL pública (≤10 MB).
-2. Audio: si pesa ≤10 MB, `browser_upload`; si no, pide al usuario que lo
-   arrastre manualmente y espera a que confirme.
+1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
+2. Audio: `browser_upload` con la URL pública del WAV en el almacenamiento de Chatmu (sin tope de 10 MB
+   desde Chatmu Browser 0.1.6). Si la extensión es anterior, pide al usuario que arrastre el WAV
+   manualmente y espera a que confirme.
 3. Espera a que termine el procesamiento (`browser_wait` con el texto de
    "uploaded"/"processing"/"complete").
 4. Si hay waveform/preview, verifica que el track correcto quedó asociado.
@@ -140,7 +143,7 @@ Según spec
   está en un menú lateral.
 - **Error de metadata:** lee el mensaje exacto y corrige solo ese campo.
 - **Sesión expirada:** vuelve al paso 2.
-- **Audio >10 MB:** el usuario lo sube a mano; tú continúas.
+- **El WAV no sube:** confirma que la URL esté en el almacenamiento de Chatmu (`data.chatmu.io`, `*.chatmu.io` o R2) y que Chatmu Browser sea 0.1.6 o más reciente; si es anterior o el archivo solo está en el disco del usuario, que lo arrastre él al campo y tú continúas.
 - **Pago/checkout:** si hay que pagar, **detente** y deja que el usuario pague.
   Nunca ingreses tarjetas.
 
