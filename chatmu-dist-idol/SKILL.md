@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en IDOL con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, idol, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # IDOL — Distribución de un lanzamiento
@@ -73,7 +73,7 @@ IDOL tiene API (partner). Si el usuario es cliente/partner con credenciales de A
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://idol.io", "https://idol.io", "https://idol.io"]`
+1. `browser_allow_sites` con `["https://idol.io"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://idol.io`.
 
@@ -99,7 +99,7 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 - ISRC/UPC si el formulario los pide (no inventes).
 - Créditos y splits (si la plataforma los pide).
 
-Onboarding por sello.
+**Onboarding por sello:** IDOL es un sello/label (acuerdo por porcentaje), no un autoservicio abierto. Si el usuario no tiene cuenta ni acuerdo con IDOL, no hay formulario público que llenar: detente y díselo.
 
 ### 5. Archivos
 1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
@@ -133,7 +133,7 @@ Onboarding por sello.
 - Si hubo errores de metadata, explica en palabras simples y ofrece corregirlos.
 
 ## Requisitos de archivo
-Según spec
+Sin especificación verificada para IDOL. Usa los valores del pre-flight (WAV 44.1/48 kHz, portada cuadrada ≥3000×3000) y deja que la página valide y avise.
 
 
 
@@ -146,6 +146,9 @@ Según spec
 - **El WAV no sube:** confirma que la URL esté en el almacenamiento de Chatmu (`data.chatmu.io`, `*.chatmu.io` o R2) y que Chatmu Browser sea 0.1.6 o más reciente; si es anterior o el archivo solo está en el disco del usuario, que lo arrastre él al campo y tú continúas.
 - **Pago/checkout:** si hay que pagar, **detente** y deja que el usuario pague.
   Nunca ingreses tarjetas.
+
+## Estado del flujo (solo-correcciones)
+No se encontraron tutoriales de YouTube de los últimos 12 meses (de canales distintos) sobre subir música a IDOL (idol.io), así que **el flujo de arriba NO está validado con tutoriales**: es genérico. Si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves. Pendiente de validar con una cuenta real: si existe formulario de subida, cómo se entra (invitación/aplicación), campos, tiendas y cobros.
 
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
