@@ -25,7 +25,7 @@ version: "1.1"
 - Dashboard: el del portal tras iniciar sesión (sin confirmar)
 - Precio/plan: sin datos fiables; **no prometas un precio**.
 - Notas: También Content ID/claims.
-- Perfil de flujo: **por aplicación/invitación** (antes figuraba como `self_serve_upload`; ver "Estado del flujo")
+- Perfil de flujo: label_workflow (por aplicación/invitación; antes figuraba como `self_serve_upload`; ver "Estado del flujo")
 - Auth detectado: formulario en el portal (sin confirmar)
 - Verificación: dominio confirmado en la barra de direcciones (dic 2026): `https://createmusicgroup.com/` carga el sitio corporativo.
 

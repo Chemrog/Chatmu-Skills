@@ -25,7 +25,7 @@ version: "1.1"
 - Dashboard: https://dashboard.vydia.com
 - Precio/plan: % / label deal
 - Notas: API GraphQL documentada (dashboard.vydia.com/docs).
-- Perfil de flujo: api_preferred
+- Perfil de flujo: label_workflow (acceso por contrato o invitación, sin formulario público; antes figuraba como api_preferred)
 - Estado del flujo: **sin validar**. En los últimos 12 meses (a 2026-12-04) no hay tutoriales de subida de releases en Vydia de canales independientes (solo comparativas y guías genéricas), así que el flujo de abajo es plantilla genérica. Vydia suele operar por invitación/aplicación: si la cuenta no tiene formulario de subida visible, no lo fuerces; pregunta al usuario. Si la pantalla real no coincide, manda `browser_screenshot` + `browser_read` y sigue lo que ves.
 - Auth detectado: form
 - URL final de login: https://dashboard.vydia.com/d2/sign_in

@@ -25,7 +25,7 @@ version: "1.1"
 - Dashboard: https://idol.io
 - Precio/plan: % / label deal
 - Notas: Apple preferred.
-- Perfil de flujo: api_preferred
+- Perfil de flujo: label_workflow (acceso por contrato o invitación, sin formulario público; antes figuraba como api_preferred)
 - Auth detectado: email
 - URL final de login: https://idol.io
 - Verificación: URL verificada.

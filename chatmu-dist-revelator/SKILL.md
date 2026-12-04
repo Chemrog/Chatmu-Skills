@@ -25,7 +25,7 @@ version: "1.1"
 - Dashboard: https://auth.revelator.pro/
 - Precio/plan: % / white-label
 - Notas: API REST completa; requiere onboarding/contrato. Ideal para distribución propia de Chatmu.
-- Perfil de flujo: api_preferred
+- Perfil de flujo: label_workflow (acceso por contrato o invitación, sin formulario público; antes figuraba como api_preferred)
 - Auth detectado: password
 - URL final de login: https://auth.revelator.pro/
 - Verificación: URL verificada.

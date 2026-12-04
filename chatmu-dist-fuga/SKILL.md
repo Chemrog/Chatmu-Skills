@@ -25,7 +25,7 @@ version: "1.1"
 - Dashboard: tras iniciar sesión, la consola de FUGA (https://identity.fuga.cloud/ui/console/)
 - Precio/plan: % / label deal
 - Notas: API de delivery/ingestión documentada (fugamusic.com/docs).
-- Perfil de flujo: api_preferred
+- Perfil de flujo: label_workflow (acceso por contrato o invitación, sin formulario público; antes figuraba como api_preferred)
 - Auth detectado: form
 - URL final de login: https://identity.fuga.cloud/ui/console/
 - Verificación: URL verificada.

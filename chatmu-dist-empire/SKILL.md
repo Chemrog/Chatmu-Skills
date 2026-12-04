@@ -25,7 +25,7 @@ version: "1.1"
 - Dashboard: desconocido (pedir al usuario la URL de su portal)
 - Precio/plan: comisión (%) o acuerdo caso por caso; no prometas cifras.
 - Notas: sin notas
-- Perfil de flujo: self_serve_upload
+- Perfil de flujo: label_workflow (acceso por contrato o invitación, sin formulario público; antes figuraba como self_serve_upload)
 - Auth detectado: form
 - Verificación: URL verificada (HTTP 200, dic 2026). `empi.re` es el dominio principal; `www.empi.re` también responde. Sin redirección a un portal de subida.
 

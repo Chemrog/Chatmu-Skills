@@ -25,7 +25,7 @@ version: "1.1"
 - Acceso: **por invitación / a través de un sello o distribuidor de Believe.** No hay registro abierto en Backstage; el usuario tiene que tener ya su acceso (ver "Acceso" abajo).
 - Precio/plan: lo fija el sello o distribuidor que da el acceso. **No prometas un precio.**
 - Notas: Dueño de TuneCore. API/partner vía acuerdo.
-- Perfil de flujo: invitación (panel Backstage de un sello/sub-dashboard); API solo con acuerdo de partner
+- Perfil de flujo: label_workflow (invitación) (panel Backstage de un sello/sub-dashboard); API solo con acuerdo de partner
 - Auth detectado: no visto (los tutoriales empiezan ya dentro del panel). El usuario entra por su cuenta.
 - Verificación: el flujo sale de tutoriales; el dominio `believebackstage.com` se vio en la barra de direcciones. No se probó con una cuenta propia.
 
