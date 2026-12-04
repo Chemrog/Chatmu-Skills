@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en FUGA con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, fuga, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # FUGA — Distribución de un lanzamiento
@@ -22,7 +22,7 @@ version: "1.0"
 
 - Web: https://fuga.com
 - Login: https://identity.fuga.cloud/ui/login
-- Dashboard: https://identity.fuga.cloud/ui/login
+- Dashboard: tras iniciar sesión, la consola de FUGA (https://identity.fuga.cloud/ui/console/)
 - Precio/plan: % / label deal
 - Notas: API de delivery/ingestión documentada (fugamusic.com/docs).
 - Perfil de flujo: api_preferred
@@ -37,6 +37,15 @@ Nunca tipos contraseñas ni datos de tarjeta. Nunca haces acciones masivas.
 Cada clic que envíe, guarde, publique o pague **espera el Allow del usuario** en
 la página (salvo que haya activado "Let the agent decide"). Si el usuario no está
 presente para dar Allow, detente y pídeselo.
+
+## Estado del flujo (léelo antes de actuar)
+
+**FUGA no es autoservicio:** es una distribuidora para sellos y agregadores, con cuenta dada por FUGA (contrato/invitación).
+Esta skill **no está validada con tutoriales recientes**: en la búsqueda de dic 2026 solo hay un canal con tutoriales de la
+consola de FUGA (Jiggy Distro, 2026-06-24) y los demás son comparativas de distribución white-label, no flujos de subida.
+Por eso el **Flujo** de abajo es genérico y **sin probar**: si el usuario no tiene cuenta de FUGA, no hay formulario público que
+operar; dile que debe contratar o pedir acceso por su sello/agregador. Si tiene cuenta, sigue lo que veas en pantalla
+(`browser_screenshot` + `browser_read`), no los nombres de botones de esta página.
 
 ## Pre-flight (antes de abrir el navegador)
 
@@ -73,7 +82,7 @@ FUGA tiene API (ingestion). Si el usuario es cliente/partner con credenciales de
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://fuga.com", "https://identity.fuga.cloud/ui/login", "https://identity.fuga.cloud/ui/login"]`
+1. `browser_allow_sites` con `["https://fuga.com", "https://identity.fuga.cloud"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://identity.fuga.cloud/ui/login`.
 
@@ -99,7 +108,6 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 - ISRC/UPC si el formulario los pide (no inventes).
 - Créditos y splits (si la plataforma los pide).
 
-Product creation + metadata + delivery spec.
 
 ### 5. Archivos
 1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
@@ -133,9 +141,7 @@ Product creation + metadata + delivery spec.
 - Si hubo errores de metadata, explica en palabras simples y ofrece corregirlos.
 
 ## Requisitos de archivo
-Según spec FUGA
-
-
+No verificados en tutoriales recientes: usa los del pre-flight (WAV, portada cuadrada ≥3000×3000) y deja que el formulario valide.
 
 ## Troubleshooting
 - **La página cambió:** vuelve a `browser_read`; no uses refs viejos.
@@ -150,3 +156,7 @@ Según spec FUGA
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
+
+## Pendiente de validar con una cuenta real
+Todo el **Flujo**: nombres de botones y pantallas de la consola de FUGA, orden de metadata, requisitos de archivo, tiendas y
+el paso de entrega (el botón **Deliver** de esta página no se vio en ninguna captura).
