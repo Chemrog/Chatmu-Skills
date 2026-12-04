@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Revelator con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, revelator, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Revelator — Distribución de un lanzamiento
@@ -29,6 +29,16 @@ version: "1.0"
 - Auth detectado: password
 - URL final de login: https://auth.revelator.pro/
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+La sección **Flujo** es **genérica y no está validada con tutoriales**: en los últimos 12 meses solo hay
+**un** tutorial específico de Revelator Pro de un canal independiente (MuzeVaib, 2026-08-23,
+https://www.youtube.com/watch?v=O-upMiKweOU, en hindi, con posible promoción), y los demás videos son
+comparativas de distribución white-label. No hay base para describir pantallas ni etiquetas. Revelator se
+contrata por onboarding/contrato (B2B) y no se vio un formulario público de alta. **Sin ✓ en ninguna etiqueta.**
+Si la pantalla real no coincide, **manda la pantalla** (`browser_screenshot` + `browser_read`) y sigue lo que
+ves, no esta página. Las etiquetas pueden estar en otro idioma: busca por significado.
 
 ## Regla de oro
 
@@ -73,7 +83,7 @@ Revelator tiene API (rest). Si el usuario es cliente/partner con credenciales de
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://revelator.com", "https://auth.revelator.pro/", "https://auth.revelator.pro/"]`
+1. `browser_allow_sites` con `["https://revelator.com", "https://auth.revelator.pro/"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://auth.revelator.pro/`.
 
@@ -133,7 +143,7 @@ API: artists → releases → distribution → analytics.
 - Si hubo errores de metadata, explica en palabras simples y ofrece corregirlos.
 
 ## Requisitos de archivo
-Según spec
+No confirmados para Revelator. Usa los del pre-flight (WAV, portada cuadrada) y deja que el formulario valide y avise.
 
 
 
@@ -150,3 +160,7 @@ Según spec
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
+
+## Pendiente de validar con una cuenta real
+Todo el flujo: etiquetas, orden de pantallas, si hay API o UI según el contrato, requisitos de archivo, tiendas,
+splits/créditos y cobros. Revelator es B2B: confirma con el usuario que ya tiene acceso antes de abrir el navegador.
