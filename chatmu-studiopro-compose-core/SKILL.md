@@ -40,12 +40,40 @@ Studio Pro doesn't let Chatmu write notes into a song that is already open. So:
   "te abro la versión 2 como canción nueva"). Never promise to edit an open part.
 - `local_studioone_add_part` only inserts an EMPTY part (for the user to play or draw in).
 
+## Keep the call small (compact format)
+
+A big `create_song` gets cut off by the output limit. Write each part **once** (1–4 bars) and
+let Chatmu repeat it:
+
+```json
+{ "tempo": 97, "key": {"tonic": "C", "mode": "major"}, "title": "Pop 97",
+  "tracks": [
+    { "name": "Drums", "loop_bars": 1, "times": 8, "drum_grid": [
+        { "sound": "kick",       "steps": "x.......x.x....." },
+        { "sound": "snare",      "steps": "....x.......x..." },
+        { "sound": "closed_hat", "steps": "x.x.x.x.x.x.x.x." } ] },
+    { "name": "Chords", "loop_bars": 4, "times": 2, "chords": { "progression": "C G Am F" } },
+    { "name": "Bass", "loop_bars": 4, "times": 2, "notes": [[36,0,1.5,100], [36,2,1,90], …] } ] }
+```
+
+- `drum_grid`: one row per sound, **16 steps per 4/4 bar** (sixteenths): `x` hit, `X` accent,
+  `o` soft, `.` rest; `|` and spaces are ignored. Sounds: kick, snare, rim, clap, closed_hat,
+  pedal_hat, open_hat, tom_low, tom_mid, tom_high, crash, ride, tambourine, cowbell, shaker
+  (or `note` for any MIDI note). A track with `drum_grid` goes to the drum channel by itself.
+- `chords`: names separated by spaces (C, Cm, C7, Cmaj7, Cm7, Cdim, Caug, Csus2, Csus4, C6,
+  C9, Cadd9, C5, C/E). One bar each unless `beats_per_chord`; `octave` 4 = roots around C4.
+- `loop_bars` = length of what you wrote (in bars); `times` = how many times it plays.
+  Anything written past `loop_bars` is dropped. Use explicit `notes` only for melodies and
+  bass lines, and only for the bars that differ.
+- Sections that change (verse vs chorus) → a separate track per section, or a v2 song later.
+
 ## Notes format
 
-`tracks: [{ name, drums?, notes: [[pitch, startBeat, lengthBeats, velocity], …] }]`
+`notes: [[pitch, startBeat, lengthBeats, velocity], …]`
 
-- **Beats** (quarter notes) from the **start of the song**: bar N starts at `(N − 1) × 4` in 4/4
-  (`× 3` in 3/4). Beat 0 = bar 1. A sixteenth = 0.25, an eighth = 0.5.
+- **Beats** (quarter notes) from the **start of the pattern** (= the song start when there is
+  no `loop_bars`): bar N starts at `(N − 1) × 4` in 4/4 (`× 3` in 3/4). Beat 0 = bar 1.
+  A sixteenth = 0.25, an eighth = 0.5.
 - `velocity` 1–127 (ghost notes 40–60, normal 90–105, accents 110–120).
 - Length > 0; leave a tiny gap (−0.02) between repeated notes of the same pitch if you want
   them clearly re-triggered.
@@ -66,19 +94,25 @@ MIDI 60 = middle C (Studio Pro may display it as **C3**; say "Do central" to avo
 
 ## Drums
 
-Mark the track `drums: true` (MIDI channel 10). General MIDI notes, which Studio Pro's Impact
+Use `drum_grid` (above), or explicit notes with `drums: true` (MIDI channel 10). General MIDI notes, which Studio Pro's Impact
 kits follow: **36 kick, 38 snare, 39 clap, 42 closed hat, 46 open hat, 49 crash, 51 ride,
 45/47/50 toms**. Put kick, snare and hats in the SAME drum track (one kit plays them all).
 
 ## Instruments after the song opens
 
-1. `local_studioone_session_state` — check tempo and that your track names are there (the list
-   also shows instrument channels like "Mai Tai 2": ignore those, use your names).
+The new song brings its own tempo: **don't** call `set_tempo` before `create_song` (it would
+change the user's previous song).
+
+1. `local_studioone_session_state` — check `tracks` has your names. `instruments` lists the
+   instrument OUTPUT channels ("Mai Tai 2"): they are not tracks and not duplicates.
+   `studio_pro_own_tracks` (e.g. «Pista de acordes» / Chord Track) belong to Studio Pro:
+   never try to delete or load sounds on them.
 2. Find sounds: `local_studioone_list_instrument_presets` with a query —
    "Kit" (drum kits for Impact), "Bass", "Piano", "Pad", "Lead", "Rhodes"… It returns
    `instrument`, `preset` ("Folder/Title") and `cid`.
-3. `local_studioone_load_instrument { track, cid, preset }` per track. Studio Pro is brought to
-   the front and runs it; tell the user what you loaded.
+3. `local_studioone_load_instrument { track, cid, preset }` — **one call per track**, one after
+   another (don't announce four and make one). It REPLACES what the track had, so loading again
+   swaps the sound (no «Mai Tai 2, 3…» pile-up). Tell the user what you loaded.
 4. Chatmu's own synth: `local_studioone_load_chatmu_sound { track }`, then the
    `local_sound_*` tools shape it (see `chatmu-studiopro-make-song`).
 5. Third-party instruments (Analog Lab, Kontakt…): `local_studioone_list_plugins` with
@@ -89,6 +123,6 @@ instrument and tell the user.
 
 ## Mistakes
 
-- Wrong notes → send a corrected song (new version). Wrong instrument → load again with
-  `replace: true`.
+- Wrong notes → send a corrected song (new version). Wrong instrument → just load again on the
+  same track (it replaces).
 - The user can always undo in Studio Pro (⌘Z) or close the new song without saving.

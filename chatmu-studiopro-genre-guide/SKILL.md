@@ -4,9 +4,9 @@ description: >
   Use in Co-Producer with Fender Studio Pro / Studio One when the user names a
   genre or a vibe ("reggaetón", "trap", "boom bap", "hip hop", "house",
   "techno", "pop", "R&B", "rock", "cumbia", "corridos", "afrobeats", "lo-fi"):
-  tempo, key, chords, drum grids and bass ideas per genre, written as the
-  [pitch, startBeat, lengthBeats, velocity] notes local_studioone_create_song
-  takes. Trigger phrases: "género", "genre", "estilo", "style", "un beat de",
+  tempo, key, chords, drum grids and bass ideas per genre, in the compact
+  format local_studioone_create_song takes (drum_grid, chords by name,
+  short note loops). Trigger phrases: "género", "genre", "estilo", "style", "un beat de",
   "a beat like", "Studio Pro".
 compatibility: chatmu
 category: creative
@@ -25,12 +25,14 @@ requiresTools: ["local_studioone_create_song"]
 Defaults, not rules: the user's references win. Say the choice in one line
 ("Reggaetón · 94 BPM · La menor · Am–F–C–G") before writing.
 
-## Drum grids → notes
+## Drum grids → `drum_grid`
 
-Each grid is one 4/4 bar in sixteenths: step `i` (0–15) starts at beat `bar×4 + i×0.25`,
-length 0.25. `k` = 36 kick, `s` = 38 snare (or 39 clap), `h` = 42 closed hat, `o` = 46 open
-hat, `.` = rest. Repeat for every bar; vary the last bar of each 4 (fill, open hat, crash 49
-on the next bar 1).
+Each grid below is one 4/4 bar in sixteenths. Send it as-is with `create_song`'s `drum_grid`,
+one row per sound (`k` → `kick`, `s` → `snare` or `clap`, `h` → `closed_hat`, `o` →
+`open_hat`): write the letter as `x` in that sound's row, `.` elsewhere. Example (dembow):
+`[{sound:"kick", steps:"x...x...x...x..."}, {sound:"snare", steps:"...x..x....x..x."}]`.
+Write 1–4 bars (put a fill in bar 4) and repeat with `loop_bars` + `times`; never write every
+bar out by hand.
 
 | Genre | BPM | Kick + snare | Hats |
 |---|---|---|---|

@@ -37,15 +37,18 @@ song as version 2.
 
 ## 2. Write and open the song
 
-1. Compose every part (compose-core: beats from the song start, ranges, drums on 36/38/42).
+1. Compose every part in the **compact format** (compose-core): `drum_grid`, `chords` by name,
+   1–4 bars of notes + `loop_bars`/`times`. Never send hundreds of notes.
 2. `local_studioone_create_song { tempo, time_signature, key, title, tracks }` — Studio Pro
-   opens it as a NEW song (the user's current song stays as it was).
-3. `local_studioone_session_state` — confirm tempo and your track names.
+   opens it as a NEW song with that tempo (the user's current song stays as it was; don't
+   call `set_tempo` first).
+3. `local_studioone_session_state` — confirm your names are in `tracks`.
 
 ## 3. Sounds
 
 Per track: `local_studioone_list_instrument_presets` (query "Kit", "Bass", "Piano", "Pad",
-"Lead"…) → `local_studioone_load_instrument { track, cid, preset }`.
+"Lead"…) → `local_studioone_load_instrument { track, cid, preset }`. One call per track,
+then the next. Loading again on a track replaces its sound.
 
 Chatmu Sound for synths: `local_studioone_load_chatmu_sound { track }`, then
 `local_sound_find_preset` / `local_sound_set_preset` (genre factory presets) and
@@ -60,7 +63,8 @@ green #43A047, lead yellow #FDD835) and group with `local_studioone_group_tracks
 ## 5. Listen
 
 1. Chatmu Ears on the Main bus: `local_repair { action: "ensure_studioone_master_plugin" }`
-   (the user approves; it does nothing if the plugin already streams).
+   (the user approves; it checks while playing and does nothing if the plugin is already
+   there — call it ONCE).
 2. `local_studioone_set_loop` over the chorus (seconds = beats × 60 / BPM),
    `local_studioone_play`, then `local_ears_listen`. Describe what you hear in one or two
    lines and propose ONE change.
@@ -74,5 +78,6 @@ and organization changes happen on the open song. Save with `local_studioone_sav
 ## Limits to say upfront (once)
 
 Chatmu can't edit the notes of a song that's already open, can't move plugin knobs (only
-load presets), and can't reorder top-level tracks (folders yes). Faders/mute/solo/pan go
-through Mackie Control and are not confirmed back.
+load presets), and can't reorder top-level tracks (folders yes). Play/stop/loop are confirmed
+through the Chatmu Bridge; only faders/mute/solo/pan go through the optional Mackie Control
+and are not confirmed back. Studio Pro never needs the Accessibility permission for this.

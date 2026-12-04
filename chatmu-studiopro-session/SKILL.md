@@ -27,9 +27,17 @@ Answer in the user's language. Short. Studio Pro is brought to the front before 
 
 ## Read first
 
-`local_studioone_session_state`: tempo, loop (start/end in **seconds**), transport, and the
-channel names. List 1 holds the tracks AND instrument outputs ("Impact St 1", "Mai Tai 2"):
-act on the track names the user sees in the arrangement. `color` and `armed` come back too.
+`local_studioone_session_state` returns, each in its own list:
+
+- `transport`: tempo, playing, recording, loop (+ `loop_start_s` / `loop_end_s` in **seconds**).
+- `tracks`: the song's real tracks in order — `kind` (instrument / audio / folder), `folder`
+  (the folder it's in), `color`, `armed`. Act ONLY on these names.
+- `instruments`: instrument output channels ("Impact XT 1", "Mai Tai 2"). Not tracks.
+- `studio_pro_own_tracks`: Studio Pro's own (Chord Track, Arranger, markers…). Leave them alone.
+- `buses`, `inputs`, `main`.
+
+After `group_tracks`, the moved tracks show `folder: "<name>"` — that's how you check it worked
+(the folder may appear collapsed in Studio Pro).
 
 ## Organize
 
@@ -49,7 +57,10 @@ Re-read with `session_state` and report the result in one line.
 
 ## Tempo, loop, markers
 
-- `local_studioone_set_tempo { bpm }` — reads back the value Studio Pro applied.
+- `local_studioone_play` / `local_studioone_stop` / `local_studioone_toggle_loop` — through the
+  Chatmu Bridge, verified (`playing` / `loop` in the answer). No Mackie Control needed.
+- `local_studioone_set_tempo { bpm }` — changes the OPEN song and reads back the value Studio
+  Pro applied. For a new song, `create_song` sets the tempo.
 - `local_studioone_set_loop { enabled, start_seconds, end_seconds }` — seconds =
   beats × 60 / BPM (bar N at 97 BPM 4/4: (N−1) × 4 × 60 / 97).
 - `local_studioone_studio_command`: `insert_marker`, `next_marker`, `previous_marker`,
