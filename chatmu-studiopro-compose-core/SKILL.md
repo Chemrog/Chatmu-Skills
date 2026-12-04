@@ -108,8 +108,11 @@ change the user's previous song).
    `studio_pro_own_tracks` (e.g. «Pista de acordes» / Chord Track) belong to Studio Pro:
    never try to delete or load sounds on them.
 2. Find sounds: `local_studioone_list_instrument_presets` with a query —
-   "Kit" (drum kits for Impact), "Bass", "Piano", "Pad", "Lead", "Rhodes"… It returns
+   "drums" (drum kits), "Bass", "Piano", "Pad", "Lead", "Rhodes"… It returns
    `instrument`, `preset` ("Folder/Title") and `cid`.
+   **Drums = an Impact kit** (`drum_kit: true`, e.g. "Base Kit", "Modern Kit", "Future Pop Kit").
+   Never put a synth patch named like a drum (Mai Tai "Dusty Drum") on the drum track: it is a
+   synth, not a kit. Impact follows the General MIDI drum map, so `drum_grid` plays right.
 3. `local_studioone_load_instrument { track, cid, preset }` — **one call per track**, one after
    another (don't announce four and make one). It REPLACES what the track had, so loading again
    swaps the sound (no «Mai Tai 2, 3…» pile-up). Tell the user what you loaded.
@@ -118,8 +121,11 @@ change the user's previous song).
 5. Third-party instruments (Analog Lab, Kontakt…): `local_studioone_list_plugins` with
    `kind: "instrument"` gives their `cid`; load without a preset.
 
-If a kit query returns nothing, the Impact kits aren't installed: use Chatmu Sound or another
-instrument and tell the user.
+Only presets whose sounds are installed are listed. If the answer has a `note` saying the
+Presence library is missing, Studio Pro has no real piano/organ/guitar/strings: for keys use Mai
+Tai "Poly" presets or "Mai Rhodorgan", Chatmu Sound, or a third-party plug-in
+(`local_studioone_list_plugins`), and tell the user once they can install Presence from Studio
+Pro's Sound Sets. If a kit query returns nothing, the Impact kits aren't installed: same idea.
 
 ## Mistakes
 
