@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Stem con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, stem, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Stem — Distribución de un lanzamiento
@@ -23,17 +23,28 @@ version: "1.0"
 - Web: https://stem.is
 - Login: https://stem.is
 - Dashboard: https://stem.is
-- Precio/plan: % / suscripción
-- Notas: Apple preferred. Splits integrados.
+- Precio/plan: varía por plan; no prometas un precio.
+- Notas: Splits integrados; un tutorial (mar 2026) lo describe como pensado para artistas que colaboran y quieren contabilidad y splits claros.
 - Perfil de flujo: self_serve_upload
 - Auth detectado: email
 - URL final de login: https://stem.is
-- Verificación: URL verificada.
+- Verificación: URL verificada. El flujo de esta página es de plantilla: **no está validado con tutoriales** (ver "Estado del flujo"). Un acceso automatizado a `stem.is` sin sesión devolvió una verificación de Cloudflare ("Just a moment..."): si Chatmu Browser la muestra, que la resuelva el usuario.
+
+## Estado del flujo (léelo antes de actuar)
+
+Esta skill **no se reescribió desde tutoriales**: en la búsqueda de nov 2026 **no apareció ningún tutorial de los últimos 12 meses** que muestre
+cómo subir un release en Stem (los resultados eran sobre stems de audio, Suno o comparativas de distribuidoras). Solo hubo una mención
+en una comparativa (Innovaniac Music, 2026-03-19, https://www.youtube.com/watch?v=v3jPFhAS4Po) que dice que Stem tiene splits claros y contabilidad
+transparente, sin pantallas del formulario. Los pasos de abajo siguen siendo la plantilla genérica: **de plantilla, sin probar**.
+No hay evidencia de si Stem admite subida abierta o es por invitación/aplicación: **Pendiente de validar**. Si al entrar la cuenta pide
+aplicar o esperar aprobación, detente y díselo al usuario. Si la pantalla real no coincide, manda la pantalla
+(`browser_screenshot` + `browser_read`) y sigue lo que ves, no esta página.
 
 ## Regla de oro
 
 Trabajas **en la sesión del propio artista**, con su permiso, **un release a la vez**.
 Nunca tipos contraseñas ni datos de tarjeta. Nunca haces acciones masivas.
+Nunca marcas extras de pago ni declaraciones legales sin el "sí" explícito del usuario.
 Cada clic que envíe, guarde, publique o pague **espera el Allow del usuario** en
 la página (salvo que haya activado "Let the agent decide"). Si el usuario no está
 presente para dar Allow, detente y pídeselo.
@@ -47,7 +58,7 @@ presente para dar Allow, detente y pídeselo.
    - Tipo: Single / EP / Album.
    - Título del release y de cada track.
    - Género principal y secundario, idioma.
-   - Fecha de lanzamiento (mínimo 14 días; si es menos, avisa).
+   - Fecha de lanzamiento (el mínimo de Stem no está confirmado: usa el que muestre el selector y avisa si queda justa).
    - Sello o "Independiente", línea © y línea ℗ (año + titular).
    - ISRC (opcional; si no hay, se asigna), UPC (si aplica).
    - Créditos: compositores, letristas, productores, intérpretes y rol.
@@ -68,12 +79,12 @@ presente para dar Allow, detente y pídeselo.
 
 El artista sube su propio release. Sigue el flujo tal cual; si el dashboard cambia, prioriza las etiquetas visibles.
 
-**Login:** no detectado con certeza. Lee la página y pide al usuario entrar si hace falta.
+**Login:** por correo (no confirmado con tutoriales). Lee la página y pide al usuario entrar si hace falta.
 
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://stem.is", "https://stem.is", "https://stem.is"]`
+1. `browser_allow_sites` con `["https://stem.is"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://stem.is`.
 
@@ -150,3 +161,7 @@ WAV, portada 3000x3000
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
+
+## Pendiente de validar con una cuenta real
+Todo el flujo: si Stem permite alta y subida abiertas o es por invitación/aplicación, pantallas y etiquetas reales del formulario,
+splits (porcentajes que sumen 100), medidas de portada y formatos de audio, fecha mínima, extras de pago, casillas legales y la pantalla de envío.
