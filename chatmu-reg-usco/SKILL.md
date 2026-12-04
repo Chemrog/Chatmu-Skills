@@ -5,7 +5,7 @@ description: >
   Estados Unidos, usando el navegador del artista, y le entrega los datos y
   comprobantes que necesita. Úsala SIEMPRE que el usuario pida "registrar mi
   canción en Estados Unidos", "sacar el registro de autor", "proteger mi obra",
-  "llenar el formato de U.S. Copyright Office (eCO)", "INDAUTOR", "copyright office", o cuando
+  "llenar el formato de U.S. Copyright Office (eCO)", "copyright office", o cuando
   necesite evidencia legal de autoría, aunque no diga "skill".
 compatibility: claude.ai
 category: ops
@@ -13,7 +13,7 @@ subcategory: registries
 shortDesc: >-
   Registra obras ante U.S. Copyright Office (eCO) (Estados Unidos) y entrega comprobantes.
 tags: [copyright, registration, evidence, registro-de-obra, proteger-obra, copyright-office, usco, us]
-version: "1.0"
+version: "1.1"
 ---
 
 # U.S. Copyright Office (eCO) — Registro de obra (Estados Unidos)
@@ -23,7 +23,7 @@ version: "1.0"
 - Web: https://www.copyright.gov
 - Portal: https://www.copyright.gov/registration/
 - Formularios: eCO registration, Form SR (sound recording), Form PA (performing arts)
-- Costo: $45-$85
+- Costo: varía por tipo de solicitud y cambia con el tiempo; consulta la tabla oficial en copyright.gov y **no prometas una cifra**.
 - En línea: sí
 - Descarga / formulario: https://www.copyright.gov/registration/
 
@@ -57,8 +57,7 @@ una tasa, **detente** y deja que el usuario pague. Nunca metas datos de tarjeta.
    - Letra y/o partitura si se piden.
    - Audio (si el trámite lo pide).
    - Comprobante de pago (si aplica).
-3. Si el portal pide **e.firma / firma electrónica**, confirma que el usuario la
-   tiene y que puede usarla.
+3. Si el portal pide verificación de identidad o cuenta, el usuario la hace él mismo.
 
 ## Flujo
 
@@ -74,7 +73,7 @@ una tasa, **detente** y deja que el usuario pague. Nunca metas datos de tarjeta.
    formularios: eCO registration, Form SR (sound recording), Form PA (performing arts).
 
 ### 3. Sesión / identificación
-1. Si hay login: **detente**, pide al usuario iniciar sesión (y e.firma si aplica).
+1. Si hay login: **detente**, pide al usuario iniciar sesión (nunca escribas su contraseña).
 2. `browser_read` al confirmar.
 
 ### 4. Llenar el formulario
@@ -85,7 +84,7 @@ Usa `browser_read` antes de cada campo.
 4. Adjuntar: letra, partitura, audio, portada (según se pida).
 5. Datos de publicación (si aplica).
 
-Registro recomendado antes de demandar. Permite grupo de obras (GRUW).
+Registro recomendado antes de demandar.
 
 ### 5. Pago (si aplica)
 - Si hay que generar una referencia de pago: genera la referencia y **pásasela
@@ -132,7 +131,7 @@ Estado:
 ## Troubleshooting
 - **El portal no carga / bloquea:** prueba `browser_wait`, recarga con
   `browser_open` en la misma URL, y si sigue, usa el canal alternativo.
-- **Pide e.firma y no hay:** explícale cómo obtenerla; no inventes.
+- **Pide verificación de identidad:** la hace el usuario; no inventes pasos.
 - **Pide pago:** detente y pasa la referencia.
 - **No hay trámite en línea:** genera la hoja de datos y explícale el trámite
   presencial o por correo.
