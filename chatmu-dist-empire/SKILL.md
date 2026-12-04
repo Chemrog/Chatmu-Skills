@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en EMPIRE con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, empire, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # EMPIRE — Distribución de un lanzamiento
@@ -21,14 +21,34 @@ version: "1.0"
 **Tipo:** both · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
 - Web: https://empi.re
-- Login: https://empi.re
-- Dashboard: https://empi.re
-- Precio/plan: % / deal
+- Login: no hay enlace público de acceso en la web (por aplicación/invitación; ver Estado del flujo)
+- Dashboard: desconocido (pedir al usuario la URL de su portal)
+- Precio/plan: comisión (%) o acuerdo caso por caso; no prometas cifras.
 - Notas: sin notas
 - Perfil de flujo: self_serve_upload
 - Auth detectado: form
-- URL final de login: https://empi.re
-- Verificación: URL verificada.
+- Verificación: URL verificada (HTTP 200, dic 2026). `empi.re` es el dominio principal; `www.empi.re` también responde. Sin redirección a un portal de subida.
+
+## Estado del flujo (léelo antes de actuar)
+
+**EMPIRE no tiene hoy un tutorial público de subida que permita validar este flujo.** En la búsqueda de dic 2026
+(YouTube, últimos 12 meses, en inglés y español) no apareció ningún tutorial de "cómo subir un release a EMPIRE":
+solo videos musicales, entrevistas y noticias. Por eso **la sección Flujo sigue siendo la plantilla genérica, sin probar,
+y NO está validada con capturas.**
+
+Lo que sí se vio en el sitio público (https://empi.re, dic 2026): es la web de un **sello, distribuidor y publisher
+independiente** con tienda y catálogo; su formulario de contacto solo ofrece las categorías *General, Merchandise,
+Order Inquiry, Legal* y *Synchronization Request*. **No hay enlace visible de "Sign in", "Upload" ni de subida directa para
+artistas**, y `app.empi.re` no existe (404). Con eso, lo más probable es que **EMPIRE trabaje por aplicación o invitación**
+(el artista habla con su equipo y se le abre un acceso), no por subida abierta. Esto es una inferencia, no un hecho confirmado.
+
+**Antes de seguir el flujo de abajo, confirma con el usuario que ya tiene acceso a un portal de EMPIRE.** Si no lo tiene,
+dile que EMPIRE no ofrece (que se haya visto) un registro abierto: debe contactar a EMPIRE por su web o por su manager/sello,
+y usa otra distribuidora de subida directa mientras tanto. Si tiene acceso, **pídele la URL real del portal** y
+confírmala en la barra de direcciones; no asumas que es `empi.re`.
+
+Fuentes de esta revisión: búsquedas de YouTube y sitio https://empi.re (dic 2026). Sin tutoriales de flujo: no se citan.
+
 
 ## Regla de oro
 
@@ -73,9 +93,9 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://empi.re", "https://empi.re", "https://empi.re"]`
+1. `browser_allow_sites` con `["https://empi.re"]` más el dominio real del portal si el usuario te lo da
    (máx. 20). Pide al usuario que apruebe en Chrome.
-2. `browser_open` en `https://empi.re`.
+2. `browser_open` en el portal que el usuario indique (la home `https://empi.re` es la web pública del sello, no un panel).
 
 ### 2. Detectar sesión (sin tocar contraseñas)
 1. `browser_read`.
@@ -99,7 +119,6 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 - ISRC/UPC si el formulario los pide (no inventes).
 - Créditos y splits (si la plataforma los pide).
 
-Onboarding.
 
 ### 5. Archivos
 1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
@@ -133,9 +152,7 @@ Onboarding.
 - Si hubo errores de metadata, explica en palabras simples y ofrece corregirlos.
 
 ## Requisitos de archivo
-Según spec
-
-
+Sin especificación pública verificada: el portal valida el audio y la portada y avisa del error. No inventes medidas.
 
 ## Troubleshooting
 - **La página cambió:** vuelve a `browser_read`; no uses refs viejos.
@@ -150,3 +167,7 @@ Según spec
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
+
+## Pendiente de validar con una cuenta real
+Todo el flujo. En concreto: si EMPIRE admite subida directa o solo por invitación, la URL real del portal, las etiquetas de
+los botones y campos, los requisitos de audio y portada, si hay cobros opcionales y las declaraciones legales finales.
