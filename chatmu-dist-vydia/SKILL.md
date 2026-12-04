@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Vydia con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, vydia, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Vydia — Distribución de un lanzamiento
@@ -26,6 +26,7 @@ version: "1.0"
 - Precio/plan: % / label deal
 - Notas: API GraphQL documentada (dashboard.vydia.com/docs).
 - Perfil de flujo: api_preferred
+- Estado del flujo: **sin validar**. En los últimos 12 meses (a 2026-12-04) no hay tutoriales de subida de releases en Vydia de canales independientes (solo comparativas y guías genéricas), así que el flujo de abajo es plantilla genérica. Vydia suele operar por invitación/aplicación: si la cuenta no tiene formulario de subida visible, no lo fuerces; pregunta al usuario. Si la pantalla real no coincide, manda `browser_screenshot` + `browser_read` y sigue lo que ves.
 - Auth detectado: form
 - URL final de login: https://dashboard.vydia.com/d2/sign_in
 - Verificación: URL verificada.
@@ -47,7 +48,7 @@ presente para dar Allow, detente y pídeselo.
    - Tipo: Single / EP / Album.
    - Título del release y de cada track.
    - Género principal y secundario, idioma.
-   - Fecha de lanzamiento (mínimo 14 días; si es menos, avisa).
+   - Fecha de lanzamiento (el mínimo de antelación no está verificado: usa las fechas que permita el selector).
    - Sello o "Independiente", línea © y línea ℗ (año + titular).
    - ISRC (opcional; si no hay, se asigna), UPC (si aplica).
    - Créditos: compositores, letristas, productores, intérpretes y rol.
@@ -73,7 +74,7 @@ Vydia tiene API (graphql). Si el usuario es cliente/partner con credenciales de 
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://vydia.com", "https://dashboard.vydia.com", "https://dashboard.vydia.com"]`
+1. `browser_allow_sites` con `["https://vydia.com", "https://dashboard.vydia.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://dashboard.vydia.com`.
 
@@ -133,9 +134,7 @@ API o dashboard: crear release → metadata → assets → networks.
 - Si hubo errores de metadata, explica en palabras simples y ofrece corregirlos.
 
 ## Requisitos de archivo
-Según spec
-
-
+Sin fuentes verificadas: los valores del pre-flight (WAV, portada cuadrada) son orientativos; el formulario real valida y avisa. Pendiente de validar.
 
 ## Troubleshooting
 - **La página cambió:** vuelve a `browser_read`; no uses refs viejos.
