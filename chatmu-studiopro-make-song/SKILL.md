@@ -41,7 +41,9 @@ song as version 2.
    1–4 bars of notes + `loop_bars`/`times`. Never send hundreds of notes.
 2. `local_studioone_create_song { tempo, time_signature, key, title, tracks }` — Studio Pro
    opens it as a NEW song with that tempo (the user's current song stays as it was; don't
-   call `set_tempo` first).
+   call `set_tempo` first). Chatmu waits until it is open: `ready: true`. If `ready: false`,
+   Studio Pro is probably asking «Load General MIDI sounds?» — ask the user to press **No**
+   and read `session_state`; never create the song twice.
 3. `local_studioone_session_state` — confirm your names are in `tracks`.
 
 ## 3. Sounds
@@ -78,6 +80,6 @@ and organization changes happen on the open song. Save with `local_studioone_sav
 ## Limits to say upfront (once)
 
 Chatmu can't edit the notes of a song that's already open, can't move plugin knobs (only
-load presets), and can't reorder top-level tracks (folders yes). Play/stop/loop are confirmed
-through the Chatmu Bridge; only faders/mute/solo/pan go through the optional Mackie Control
-and are not confirmed back. Studio Pro never needs the Accessibility permission for this.
+load presets), and can't reorder top-level tracks (folders yes). Play/stop/loop and
+volume/pan/mute/solo go through the Chatmu Bridge and are confirmed back (no Mackie Control).
+Studio Pro never needs the Accessibility permission for this.

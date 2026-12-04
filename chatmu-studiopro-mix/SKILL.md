@@ -47,15 +47,22 @@ Chatmu inserts effects but **can't move their knobs**: pick the preset that is c
 Typical starting points: vocals → "Pro EQ" + "Compressor" vocal presets, a reverb on the
 track; drums bus → compressor "glue"; Main → limiter preset last.
 
-## 3. Balance (Mackie Control, not confirmed back)
+## 3. Balance (through the Chatmu Bridge, verified)
 
-- `local_studioone_set_track_volume { track_number, volume_db }` — track_number is the
-  position in Studio Pro's **Console** (left to right, 1–64), not the name. Approximate dB.
-- `local_studioone_set_master_volume`, `local_studioone_toggle_track_mute` /
-  `local_studioone_toggle_track_solo` (TOGGLES: ask the current state first),
-  `local_studioone_nudge_track_pan` (relative ticks).
-- These are blind: after each one, say what you sent and ask the user to confirm, or listen
-  with Ears.
+All by **track name** (from `session_state`), absolute values, and each answer shows what
+Studio Pro now displays (e.g. `"-3.0"`, `"L50"`):
+
+- `local_studioone_set_track_volume { track, volume_db }` — 0 = unity, -6 ≈ half as loud.
+  For an instrument track it moves its instrument's output fader (a multi-output drum kit:
+  all its outputs).
+- `local_studioone_set_master_volume { volume_db }` — the Main fader.
+- `local_studioone_set_track_pan { track, pan }` — -1 left, 0 center, 1 right.
+- `local_studioone_set_track_mute { track, muted }`, `local_studioone_set_track_solo
+  { track, soloed }` — explicit states (unsolo when done).
+
+Clipping (true peak above 0 dBTP in Ears): lower the loudest tracks a few dB first, then the
+Main if needed; listen again and report the new numbers. Only report a level change that the
+answer confirmed.
 
 ## Limits
 
