@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en SoundCloud for Artists con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, soundcloud-for-artists, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # SoundCloud for Artists — Distribución de un lanzamiento
@@ -28,7 +28,7 @@ version: "1.0"
 - Perfil de flujo: self_serve_upload
 - Auth detectado: form
 - URL final de login: https://artists.soundcloud.com
-- Verificación: URL verificada.
+- Verificación: `https://artists.soundcloud.com` responde 200 (dic 2026). El flujo de abajo sigue siendo la plantilla genérica, **sin validar con tutoriales**: solo hay un tutorial oficial de distribución de los últimos 12 meses (SoundCloud, 2026-09-17, https://www.youtube.com/watch?v=nXhD4_BpnPY). Si la pantalla real no coincide, manda la pantalla (`browser_screenshot` + `browser_read`) y sigue lo que ves.
 
 ## Regla de oro
 
