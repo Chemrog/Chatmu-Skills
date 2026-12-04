@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en TuneCore Japan con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, tunecore-japan, asia]
-version: "1.0"
+version: "1.1"
 ---
 
 # TuneCore Japan — Distribución de un lanzamiento
@@ -29,6 +29,18 @@ version: "1.0"
 - Auth detectado: otp
 - URL final de login: https://www.tunecore.co.jp
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+**Flujo genérico, NO validado con tutoriales.** En dic 2026 no se encontraron 2 tutoriales de los últimos 12 meses que
+muestren las pantallas de **tunecore.co.jp** (TuneCore Japan). Los que hay de "TuneCore" en inglés se grabaron en
+`web.tunecore.com` (TuneCore global): **es otro sitio**, no uses su flujo aquí. Los videos en japonés encontrados son
+noticias sobre términos y música con IA, o diapositivas de migración desde BIG UP!, sin pantallas del formulario.
+Por eso los pasos de **Flujo** son una plantilla sin probar: **manda la pantalla** (`browser_screenshot` + `browser_read`)
+y sigue las etiquetas reales, que probablemente estén en **japonés**. Confirma que la barra de direcciones diga `tunecore.co.jp`.
+Un video japonés de migración (BIG UP! → TuneCore Japan, 2026-10-27, https://www.youtube.com/watch?v=GWDtcWf9PHs) solo
+dice, en audio y en una diapositiva (no la interfaz), que al migrar se repiten título, artista, WAV, portada, ISRC y UPC,
+y que si pregunta si se transfiere el release en distribución se elige "はい" (un tutorial, sin ✓).
 
 ## Regla de oro
 
@@ -73,7 +85,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://www.tunecore.co.jp", "https://www.tunecore.co.jp", "https://www.tunecore.co.jp"]`
+1. `browser_allow_sites` con `["https://www.tunecore.co.jp"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://www.tunecore.co.jp`.
 
@@ -150,3 +162,7 @@ WAV, portada 3000x3000
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
+
+## Pendiente de validar con una cuenta real
+Todo el flujo: nombre del botón de nueva publicación, idioma de la interfaz, requisitos de portada y audio (el
+"3000x3000" no está confirmado por fuentes), campos de sello/©/℗, extras de pago y declaraciones finales.
