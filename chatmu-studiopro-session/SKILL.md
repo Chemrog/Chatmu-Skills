@@ -69,11 +69,13 @@ Re-read with `session_state` and report the result in one line.
 ## Record
 
 1. New part? `local_studioone_add_instrument_track { name }` (instrument) or
-   `local_studioone_create_audio_track` (audio; its input is the user's interface).
+   `local_studioone_create_audio_track { name, stereo? }` (audio; mono by default, its input is
+   the user's interface; answers `created: true`). No Accessibility permission needed.
 2. `local_studioone_arm_track { track, armed: true }`. Note: Studio Pro arms the SELECTED
    instrument track automatically — selecting another track later moves the arm.
-3. Click and count-in: `studio_command` `toggle_click`, `toggle_precount` (toggles: ask the
-   user the current state, or read `precount` in session_state).
+3. Click and count-in: `local_studioone_set_click { on }` and `local_studioone_set_precount
+   { on }` — explicit on/off, read back (`transport.click` / `transport.precount` in
+   session_state). Don't use the toggle commands.
 4. `studio_command` `record` to start, `stop` to stop. Then `undo` if the take is bad.
 
 Chatmu can't choose the audio input or check the level: ask the user to check the input

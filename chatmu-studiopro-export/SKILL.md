@@ -23,7 +23,9 @@ requiresTools: ["local_studioone_save_or_export"]
 ## Save
 
 `local_studioone_save_or_export { command: "save" }` — the user approves each time. A song
-that was never saved opens Studio Pro's Save dialog: tell the user to pick the name/folder.
+Chatmu created (from create_song) was never saved: plain `save` does nothing there, use
+`{ command: "save_as" }` — Studio Pro's Save As dialog opens and the USER picks the name and
+folder and presses Save. Dialog commands answer at once (`dialog: true`); don't wait on them.
 
 ## Export
 
