@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Catapult con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, catapult, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Catapult — Distribución de un lanzamiento
@@ -29,6 +29,15 @@ version: "1.0"
 - Auth detectado: password
 - URL final de login: https://www.catapultdistribution.com/login
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+**Sin tutoriales: flujo NO validado.** En una búsqueda en YouTube (dic 2026, últimos 12 meses, en inglés y
+español) no apareció ningún tutorial de Catapult Distribution; solo comparativas generales de distribuidoras
+que no la cubren. Los pasos de **Flujo** son genéricos y nadie ha comprobado que Catapult tenga subida
+autoservicio: puede ser por solicitud/B2B (perfil *label_workflow*). **No inventes pasos de subida**: abre el sitio,
+`browser_screenshot` + `browser_read`, y si no hay botón de crear release ni registro abierto, dile al usuario que
+Catapult parece operar por contacto/solicitud y pregunta cómo quiere seguir.
 
 ## Regla de oro
 
@@ -73,8 +82,8 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://www.catapultdistribution.com", "https://www.catapultdistribution.com/login", "https://www.catapultdistribution.com"]`
-   (máx. 20). Pide al usuario que apruebe en Chrome.
+1. `browser_allow_sites` con `["https://www.catapultdistribution.com"]`
+   (un solo aviso en Chrome). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://www.catapultdistribution.com`.
 
 ### 2. Detectar sesión (sin tocar contraseñas)
