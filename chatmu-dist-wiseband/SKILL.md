@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Wiseband con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, wiseband, eu]
-version: "1.0"
+version: "1.1"
 ---
 
 # Wiseband — Distribución de un lanzamiento
@@ -23,12 +23,12 @@ version: "1.0"
 - Web: https://wiseband.com
 - Login: https://wiseband.com
 - Dashboard: https://wiseband.com
+- Registro: https://wiseband.com/admin/register.php
 - Precio/plan: suscripción
 - Notas: Francia.
 - Perfil de flujo: self_serve_upload
 - Auth detectado: form
-- URL final de login: https://www.wiseband.com/
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Regla de oro
 
@@ -73,7 +73,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://wiseband.com", "https://wiseband.com", "https://wiseband.com"]`
+1. `browser_allow_sites` con `["https://wiseband.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://wiseband.com`.
 
