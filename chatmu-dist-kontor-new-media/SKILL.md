@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Kontor New Media con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, kontor-new-media, eu]
-version: "1.0"
+version: "1.1"
 ---
 
 # Kontor New Media — Distribución de un lanzamiento
@@ -29,6 +29,10 @@ version: "1.0"
 - Auth detectado: form
 - URL final de login: https://kontornewmedia.com
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: el alta es un formulario de partner (kontornewmedia.com/kontakt) con área, distribución actual, enlaces y próximos lanzamientos; no hay autoalta con login. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
