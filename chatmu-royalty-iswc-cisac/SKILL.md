@@ -23,6 +23,16 @@ version: "1.0"
 - Cubre: Código internacional de obra musical.
 - Herramientas: las que muestre el portal
 
+## ISWC-Net público (Chrome, 5 dic 2026, sin cuenta)
+
+URL: https://iswcnet.cisac.org/ ("ISWC: Portal"; menú **Buscar** y **Guía del Usuario**). Al entrar muestra los **Términos de uso** de CISAC (agencia internacional del ISWC). **Aceptarlos es decisión del usuario**: no los marqué, así que no vi el buscador ni los resultados.
+Lo que dicen los términos (texto de la página):
+- El ISWC es el código único y permanente de una **obra musical** (no de una grabación: eso es el ISRC).
+- Estar en ISWC-Net **no** significa dominio público ni libre de derechos; no estar tampoco.
+- A veces hay más de un ISWC para la misma obra: la red muestra el **Preferred ISWC** y los otros son **Archived ISWC**, que se pueden buscar y aparecen en el detalle de la obra. Usa siempre el preferido.
+- Licencia limitada, no exclusiva: sirve para consultar metadatos de un ISWC o identificar el ISWC de una obra.
+- Pendiente de validar: campos de búsqueda y de la ficha de obra.
+
 ## Regla de oro
 
 Sesión del propio artista, sin contraseñas, sin pagos. Cada envío espera el
