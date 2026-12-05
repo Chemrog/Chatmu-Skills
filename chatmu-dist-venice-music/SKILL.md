@@ -30,6 +30,14 @@ version: "1.0"
 - URL final de login: https://www.venicemusic.co/
 - Verificación: URL verificada.
 
+## Estado del flujo (léelo antes de actuar)
+
+No hay tutoriales de YouTube de los últimos 12 meses sobre Venice Music (revisado dic 2026), y la web
+(https://www.venicemusic.co/) se presenta como plataforma de desarrollo de artistas, no como distribuidora
+autoservicio. **El flujo de abajo es genérico y no está validado**: puede que Venice Music funcione por
+solicitud o programa y no tenga formulario de subida. Antes de actuar, `browser_screenshot` + `browser_read`;
+si no hay un formulario de release, **no inventes pasos**: dile al usuario lo que ves y pregúntale.
+
 ## Regla de oro
 
 Trabajas **en la sesión del propio artista**, con su permiso, **un release a la vez**.
@@ -73,8 +81,8 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://venicemusic.co", "https://venicemusic.co", "https://venicemusic.co"]`
-   (máx. 20). Pide al usuario que apruebe en Chrome.
+1. `browser_allow_sites` con `["https://venicemusic.co"]`
+   (un solo aviso en Chrome). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://venicemusic.co`.
 
 ### 2. Detectar sesión (sin tocar contraseñas)
