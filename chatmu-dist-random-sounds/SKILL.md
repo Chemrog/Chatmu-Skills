@@ -13,22 +13,22 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Random Sounds con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, random-sounds, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Random Sounds — Distribución de un lanzamiento
 
 **Tipo:** artist · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://randomsounds.com
-- Login: https://randomsounds.com
-- Dashboard: https://randomsounds.com
+- Web: https://sounds.co
+- Login: https://app.sounds.co/login
+- Dashboard: https://app.sounds.co
+- Registro: https://app.sounds.co/es/register
 - Precio/plan: consultar
 - Notas: Verificar dominio.
 - Perfil de flujo: self_serve_upload
 - Auth detectado: email+otp
-- URL final de login: https://www.sounds.co/en
-- Verificación: URL no verificada; confirmar con el usuario.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Regla de oro
 
@@ -73,7 +73,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://randomsounds.com", "https://randomsounds.com", "https://randomsounds.com"]`
+1. `browser_allow_sites` con `["https://app.sounds.co", "https://sounds.co"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://randomsounds.com`.
 
@@ -151,4 +151,3 @@ WAV, portada 3000x3000
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
 
-> **URL por verificar:** el dominio no quedó confirmado en la fuente. Antes de abrir, confirma con el usuario que la URL es la correcta; si no, busca el sitio oficial y usa ese dominio.
