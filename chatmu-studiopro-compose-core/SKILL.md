@@ -2,12 +2,13 @@
 name: chatmu-studiopro-compose-core
 description: >
   Use in Co-Producer whenever you write MIDI for Fender Studio Pro / Studio
-  One: a melody, chords, a bassline or a drum pattern. In Studio Pro notes go
-  in as a NEW song (local_studioone_create_song: named tracks + notes + tempo,
-  time signature and key), then each track gets its instrument. Covers beats,
-  the pitch map, ranges, drum notes, instruments and presets, and what Chatmu
-  can't do (edit notes of an open song). Load it BEFORE
-  local_studioone_create_song. Trigger phrases: "hazme una melodía",
+  One: a melody, chords, a bassline or a drum pattern. A whole new song goes
+  in with local_studioone_create_song (named tracks + notes + tempo, time
+  signature and key, sounds); new parts for the OPEN song go in with
+  local_studioone_add_notes. Covers beats, the pitch map, ranges, drum notes,
+  instruments and presets, and what Chatmu can't do (edit or delete notes
+  that are already there). Load it BEFORE local_studioone_create_song or
+  local_studioone_add_notes. Trigger phrases: "hazme una melodía",
   "melodía", "melody", "escribe acordes", "acordes", "chords", "componer",
   "compose", "haz un loop", "make a beat", "progresión", "MIDI", "notas",
   "Studio One", "Studio Pro".
@@ -15,13 +16,13 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Compose MIDI for Studio Pro: parts as a new song in beats, pitch map, drums, instruments"
-version: "1.0"
+version: "1.1"
 tags: ["studio", "studio-pro", "studio-one", "fender", "compose", "melody", "melodía", "midi", "co-producer"]
-requiresTools: ["local_studioone_create_song", "local_studioone_session_state", "local_studioone_list_instrument_presets", "local_studioone_load_instrument"]
+requiresTools: ["local_studioone_create_song", "local_studioone_add_notes", "local_studioone_session_state", "local_studioone_list_instrument_presets", "local_studioone_load_instrument"]
 ---
 
 # Chatmu Studio Pro — Compose Core
-**Version:** 1.0
+**Version:** 1.1
 **Requires:** Chatmu Desktop (Co-Producer) + Fender Studio Pro 8 / Studio One 6–7 with the
 «Chatmu Bridge» surface added (Settings → External Devices) and «Permitir control» on.
 **Load with:** `chatmu-studiopro-genre-guide` (genre defaults), `chatmu-studiopro-make-song`
@@ -29,15 +30,19 @@ requiresTools: ["local_studioone_create_song", "local_studioone_session_state", 
 
 Answer in the user's language (usually Spanish). Short.
 
-## The one rule: notes enter as a NEW song
+## Two ways in: a new song, or a new part in the open song
 
-Studio Pro doesn't let Chatmu write notes into a song that is already open. So:
-
-- Compose ALL the parts you need (drums, bass, chords, lead…) and send them in ONE
+- **New song:** compose ALL the parts (drums, bass, chords, lead…) and send them in ONE
   `local_studioone_create_song` call. Chatmu writes a MIDI file and Studio Pro opens it as a
   **new song**: one named instrument track per part, with tempo, time signature and key.
-- To change notes later, send the whole song again as a new version (say so to the user:
-  "te abro la versión 2 como canción nueva"). Never promise to edit an open part.
+- **Open song:** `local_studioone_add_notes { track, start_bar, …same note formats… }` adds a
+  NEW part with those notes on an existing track, starting at that bar (1 = song start). The
+  song keeps its tempo and key. For a new instrument, first `local_studioone_add_instrument_track`
+  and load its sound, then add its notes. Use it for a variation, a fill, a new section, a
+  countermelody, or the user's «agrégale un bajo».
+- Pick **empty bars**: a part that overlaps an existing one goes ON TOP of it (the part below
+  is hidden where they overlap). Chatmu can't edit or delete notes that are already there; one
+  `studio_command undo` removes the last part added.
 - `local_studioone_add_part` only inserts an EMPTY part (for the user to play or draw in).
 
 ## Keep the call small (compact format)
@@ -133,6 +138,7 @@ Pro's Sound Sets. If a kit query returns nothing, the Impact kits aren't install
 
 ## Mistakes
 
-- Wrong notes → send a corrected song (new version). Wrong instrument → just load again on the
-  same track (it replaces).
+- Wrong notes in a part you just added → `studio_command undo` and add it again. In a new song
+  → send a corrected song (new version). Wrong instrument → just load again on the same track
+  (it replaces).
 - The user can always undo in Studio Pro (⌘Z) or close the new song without saving.
