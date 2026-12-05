@@ -1,13 +1,25 @@
 ---
 name: cm-pdf
 category: creative
-version: "1.0"
+version: "1.1"
 shortDesc: "Leer, crear, combinar, dividir y editar PDFs, incluyendo formularios y OCR."
 description: "Usa esta skill cuando el usuario quiera hacer cualquier cosa con archivos PDF: extraer texto o tablas, combinar, dividir, rotar páginas, marcar de agua, crear PDFs nuevos, rellenar formularios, cifrar/descifrar, extraer imágenes, o hacer OCR sobre PDFs escaneados."
 tags: ["pdf", "documents", "forms", "ocr", "pypdf"]
 requiresTools: ["execute_python"]
 license: Proprietary. LICENSE.txt has complete terms
 ---
+
+## Chatmu: creating a new report or document → `generate_document`, not this skill
+
+If the user wants a **new** PDF (a report, audit, proposal, one-pager, anything
+they will read or share), use the `generate_document` tool. It applies the Chatmu
+report design automatically (cover, Outfit type, KPI cards, tables, bar charts,
+footer). Do not build new documents here with reportlab, fpdf or HTML: they come
+out off-brand and with overlapping text.
+
+This skill is for working with PDFs that **already exist**: extract text or
+tables, merge, split, rotate, watermark, fill forms, encrypt/decrypt, extract
+images, OCR.
 
 ## Chatmu execution environment (overrides all local-execution instructions below)
 
