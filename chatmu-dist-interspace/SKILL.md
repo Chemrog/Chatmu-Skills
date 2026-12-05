@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en InterSpace con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, interspace, africa]
-version: "1.0"
+version: "1.1"
 ---
 
 # InterSpace — Distribución de un lanzamiento
@@ -21,14 +21,14 @@ version: "1.0"
 **Tipo:** artist · **Región:** AFRICA · **API:** none · **Riesgo ToS:** medium
 
 - Web: https://interspacemusic.com
-- Login: https://interspacemusic.com
-- Dashboard: https://interspacemusic.com
+- Login: https://cms.interspacemusic.com/login
+- Dashboard: https://cms.interspacemusic.com
+- Registro: https://cms.interspacemusic.com/signup
 - Precio/plan: consultar
 - Notas: sin notas
 - Perfil de flujo: self_serve_upload
 - Auth detectado: email
-- URL final de login: https://interspacemusic.com
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Regla de oro
 
@@ -73,7 +73,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://interspacemusic.com", "https://interspacemusic.com", "https://interspacemusic.com"]`
+1. `browser_allow_sites` con `["https://cms.interspacemusic.com", "https://interspacemusic.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://interspacemusic.com`.
 
