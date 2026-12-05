@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en MUSICADDERS con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, musicadders, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # MUSICADDERS — Distribución de un lanzamiento
@@ -29,6 +29,10 @@ version: "1.0"
 - Auth detectado: form
 - URL final de login: https://www.musicadders.com/
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: portal propio «Workstation» (workstation.musicadders.com) y formulario de contacto; distribuye por lanzamiento o por catálogo completo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
