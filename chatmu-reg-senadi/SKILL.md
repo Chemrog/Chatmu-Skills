@@ -13,14 +13,14 @@ subcategory: registries
 shortDesc: >-
   Registra obras ante SENADI (Ecuador) y entrega comprobantes.
 tags: [copyright, registration, evidence, registro-de-obra, proteger-obra, copyright-office, senadi, ec]
-version: "1.0"
+version: "1.1"
 ---
 
 # SENADI — Registro de obra (Ecuador)
 
 **País:** Ecuador
 
-- Web: https://www.senadi.gob.ec
+- Web: https://www.derechosintelectuales.gob.ec
 - Portal: https://www.senadi.gob.ec
 - Formularios: Registro de obra
 - Costo: consultar
@@ -32,7 +32,6 @@ version: "1.0"
 - [Trámite obras artísticas y musicales](https://www.gob.ec/senadi/tramites/registro-obras-artisticas-musicales-unico-personas-naturales-juridicas-ya-sean-nacionales-extranjeras) (guide)
 - [Requisitos](https://www.derechosintelectuales.gob.ec/requisitos/) (guide)
 - Auth detectado: form
-- URL final de login: https://www.derechosintelectuales.gob.ec/
 
 ## Antes de empezar: qué significa registrar
 
@@ -40,6 +39,12 @@ En la mayoría de países el derecho de autor **nace con la obra** (Convenio de
 Berne); el registro **no es obligatorio**. Sirve como **prueba** de autoría y
 fecha. En EE.UU. sí conviene registrar antes de demandar (daños estatutarios).
 Díselo al artista en una frase, sin dar cátedra.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: La URL senadi.gob.ec no resuelve. Los formularios de derecho de autor están en «SENADI en línea» (di.propiedadintelectual.gob.ec) con «Mi Casillero Virtual». Confianza media.
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 
