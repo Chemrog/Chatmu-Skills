@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Dvpper con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, dvpper, africa]
-version: "1.0"
+version: "1.1"
 ---
 
 # Dvpper — Distribución de un lanzamiento
@@ -29,6 +29,14 @@ version: "1.0"
 - Auth detectado: unknown
 - URL final de login: https://dvpperdigital.com/
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+**Sin tutoriales verificables.** En dic 2026 se buscó en YouTube (últimos 12 meses) y no hay ningún tutorial útil
+de Dvpper (solo resultados de otras plataformas). El **Flujo** de abajo es **genérico y no está validado**:
+ni los botones ni el orden de campos salen de una pantalla real. No asumas que Dvpper es de autoservicio
+completo; puede ser por solicitud. Usa `browser_screenshot` + `browser_read`, sigue lo que ves y, si no hay
+formulario de subida, **dilo al usuario** y no inventes pasos.
 
 ## Regla de oro
 
@@ -73,7 +81,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://dvpperdigital.com/", "https://dvpperdigital.com/", "https://dvpperdigital.com/"]`
+1. `browser_allow_sites` con `["https://dvpperdigital.com/"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://dvpperdigital.com/`.
 
@@ -98,8 +106,6 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 - Fecha de lanzamiento, sello, ©, ℗.
 - ISRC/UPC si el formulario los pide (no inventes).
 - Créditos y splits (si la plataforma los pide).
-
-'New release' → metadata → audio.
 
 ### 5. Archivos
 1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
