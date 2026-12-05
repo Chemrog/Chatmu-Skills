@@ -39,6 +39,16 @@ Fuentes:
 Las etiquetas están en **inglés** (el portal salió así en los tres videos). The MLC cubre solo
 **regalías mechanical digitales de EE.UU.**; SoundExchange (derechos conexos) es otra entidad y esta skill no la cubre.
 
+## Búsqueda pública de The MLC (probada con Chrome, 5 dic 2026, sin cuenta)
+
+URL: https://portal.themlc.com/search ("The MLC Public Work Search"; también enlazada como "Public Search" en themlc.com). No pide login. Aviso de cookies: elige "Use necessary cookies only".
+- Pestañas ✓ **Work**, **Writer**, **Publisher**. En Work: selector "Work Title" + caja con sugerencias, interruptor **Exact Match**, **Add Criteria**, **Reset Search**, **Search**.
+- La página advierte que la exactitud y completitud de los datos la determinan los miembros y que no es fuente autoritativa para grabaciones. Enlaza los Terms of Use de la base (no obligan a aceptar para buscar).
+- Prueba: "Get Lucky" → "Showing 1 - 10 of 10,000 accessible results (Total 216,531)". Solo se pueden ver los **primeros 10,000**: afina con más criterios (escritor, editora) o Exact Match.
+- Cada resultado trae: título, **Alternative Titles**, **MLC Song Code**, **ISWC**, **Total Known Shares**, y "Results Per Page".
+- Para Chatmu: buscar la obra del cliente por título + escritor, confirmar MLC Song Code, ISWC y que los shares conocidos sumen lo esperado; si no suman, pasa a la skill de correcciones.
+- No probado: detalle de una obra, pestañas Writer y Publisher, y todo lo que está tras "Log In".
+
 ## Regla de oro
 
 Sesión del propio artista, sin contraseñas, sin pagos. Cada envío espera el
