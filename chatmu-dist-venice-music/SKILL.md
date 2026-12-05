@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Venice Music con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, venice-music, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Venice Music — Distribución de un lanzamiento
@@ -21,22 +21,18 @@ version: "1.0"
 **Tipo:** artist · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
 - Web: https://venicemusic.co
-- Login: https://venicemusic.co
-- Dashboard: https://venicemusic.co
+- Login: https://app.venice.tech/
+- Dashboard: https://app.venice.tech/
+- Registro: https://venicemusic.co/sign-up-to-venice-general
 - Precio/plan: % / suscripción
 - Notas: sin notas
 - Perfil de flujo: self_serve_upload
 - Auth detectado: email+otp
-- URL final de login: https://www.venicemusic.co/
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Estado del flujo (léelo antes de actuar)
 
-No hay tutoriales de YouTube de los últimos 12 meses sobre Venice Music (revisado dic 2026), y la web
-(https://www.venicemusic.co/) se presenta como plataforma de desarrollo de artistas, no como distribuidora
-autoservicio. **El flujo de abajo es genérico y no está validado**: puede que Venice Music funcione por
-solicitud o programa y no tenga formulario de subida. Antes de actuar, `browser_screenshot` + `browser_read`;
-si no hay un formulario de release, **no inventes pasos**: dile al usuario lo que ves y pregúntale.
+No hay tutoriales de YouTube de los últimos 12 meses sobre Venice Music (revisado dic 2026). La web oficial (revisada sin sesión, 4 dic 2026) muestra un registro abierto: «Upload Your Music / Get Started» lleva a elegir plan de membresía y de ahí a `sign-up-to-venice-general`; la app está en `app.venice.tech`. No menciona aplicación ni invitación, pero tampoco explica la subida. **El flujo de abajo es genérico y no está validado.** Antes de actuar, `browser_screenshot` + `browser_read`; si no hay un formulario de release, **no inventes pasos**: dile al usuario lo que ves y pregúntale.
 
 ## Regla de oro
 
@@ -81,7 +77,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://venicemusic.co"]`
+1. `browser_allow_sites` con `["https://app.venice.tech", "https://venicemusic.co"]`
    (un solo aviso en Chrome). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://venicemusic.co`.
 
