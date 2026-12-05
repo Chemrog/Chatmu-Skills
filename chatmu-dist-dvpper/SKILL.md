@@ -20,23 +20,17 @@ version: "1.1"
 
 **Tipo:** artist · **Región:** AFRICA · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://dvpperdigital.com/
-- Login: https://dvpperdigital.com/
-- Dashboard: https://dvpperdigital.com/
+- Web: https://dvpperdigital.com
+- Login: no hay alta ni login públicos (ver Perfil de flujo)
 - Precio/plan: consultar
 - Notas: Nigeria.
-- Perfil de flujo: self_serve_upload
+- Perfil de flujo: label_workflow (acceso solo por solicitud "Apply" con revisión y enlace privado de envío; sin login público; web oficial)
 - Auth detectado: unknown
-- URL final de login: https://dvpperdigital.com/
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Estado del flujo (léelo antes de actuar)
 
-**Sin tutoriales verificables.** En dic 2026 se buscó en YouTube (últimos 12 meses) y no hay ningún tutorial útil
-de Dvpper (solo resultados de otras plataformas). El **Flujo** de abajo es **genérico y no está validado**:
-ni los botones ni el orden de campos salen de una pantalla real. No asumas que Dvpper es de autoservicio
-completo; puede ser por solicitud. Usa `browser_screenshot` + `browser_read`, sigue lo que ves y, si no hay
-formulario de subida, **dilo al usuario** y no inventes pasos.
+**Sin tutoriales verificables.** No hay tutorial útil de Dvpper (YouTube, dic 2026). La web oficial (sin sesión, 4 dic 2026) solo ofrece un botón **Apply**: el equipo revisa la solicitud y, si la aprueba, manda un enlace privado de envío donde se entregan detalles, créditos, derechos, audio y portada; no hay login ni dashboard público (perfil *label_workflow*). **El Flujo de abajo es genérico y no aplica hasta que el usuario tenga ese enlace privado**; la solicitud la llena el usuario. Usa `browser_screenshot` + `browser_read`, sigue lo que ves y no inventes pasos.
 
 ## Regla de oro
 
@@ -81,7 +75,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://dvpperdigital.com/"]`
+1. `browser_allow_sites` con `["https://dvpperdigital.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://dvpperdigital.com/`.
 
