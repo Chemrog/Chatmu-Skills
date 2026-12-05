@@ -13,15 +13,21 @@ subcategory: royalties
 shortDesc: >-
   Registra y reclama regalías en SENA (Neighboring rights).
 tags: [royalties, recaudacion, cobrar-regalias, neighboring, sena, nl]
-version: "1.0"
+version: "1.1"
 ---
 
 # SENA — Neighboring rights
 
 - Web: https://www.sena.nl
-- Portal: https://www.sena.nl
+- Portal: https://secure.sena.nl/MySena
 - Cubre: Neighboring rights en Países Bajos.
 - Herramientas: Registro, Reclamos
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: Intérpretes y productores (dos roles, dos cuentas) se afilian y registran repertorio en MySena y su app.
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 
