@@ -34,6 +34,13 @@ autor lleguen a las personas correctas. Si el artista además quiere registrar l
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
 
+## Recorrido con Chrome de la web pública (5 dic 2026, sin login)
+
+Página: https://www.prsformusic.com/music-and-royalties/join/get-started-as-songwriter ("Get started as a songwriter"; para editoras hay otra: .../join/get-started-as-a-publisher). La URL antigua /join-prs/writer-membership da "Oops! That page is missing". Sin aviso de uso de IA en lo visible.
+- **Paso 1 ✓ "Register your music"**: tener a mano los ISRC si las obras están grabadas; **cada escritor debe autorizar sus shares**; si hay editora, preguntarle antes porque puede haberlo registrado ya. Botón "Register a musical work".
+- **Paso 2 ✓ "Report live performances"**: informar dónde y cuándo se tocó, con setlists; tener los ISRC; consultar antes a la editora.
+- Quedaron sin leer los pasos siguientes de la página y todo lo que está tras Login.
+
 ## Regla de oro
 
 Sesión del propio artista, una obra a la vez, sin contraseñas, sin pagos.
