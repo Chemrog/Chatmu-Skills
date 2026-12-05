@@ -34,6 +34,13 @@ autor lleguen a las personas correctas. Si el artista además quiere registrar l
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
 
+## Recorrido con Chrome de la web pública (5 dic 2026, sin login)
+
+Página: https://www.createursediteurs.sacem.fr/adherer ("Adhérez à la Sacem"; sitio de creadores y editores, distinto de sacem.fr). Sin aviso contra el uso de IA en lo visible. Aviso de cookies: elegir "Tout refuser".
+- La página ofrece dos botones ✓ **"Adhérer en ligne"** (alta) y **"Reprendre mon dossier"** (retomar una solicitud empezada). Explica que la alta se hace en línea, que **Musicstart** sirve para proteger las obras antes de declararlas, y que ya hay unos 252 000 miembros.
+- Presenta ventajas (ayudas a proyectos, formación, oferta social, asesoría jurídica) y los servicios del espacio de miembro.
+- **No muestra requisitos ni tarifas en esa página**: no los cites; ábrelos en el flujo real. No abrí el formulario (datos personales: los hace el usuario). Pendiente de validar: documentos y costo de admisión.
+
 ## Regla de oro
 
 Sesión del propio artista, una obra a la vez, sin contraseñas, sin pagos.
