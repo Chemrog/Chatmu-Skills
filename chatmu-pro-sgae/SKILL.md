@@ -13,7 +13,7 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en SGAE (España) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, sgae, es]
-version: "1.0"
+version: "1.1"
 ---
 
 # SGAE — Registro de obras (España)
@@ -21,10 +21,9 @@ version: "1.0"
 **País:** España · **Región:** EUROPE
 
 - Web: https://www.sgae.es
-- Portal: https://sede.sgae.es
+- Portal: https://sede.sgae.es/auth/login
 - Ruta típica: Registro de obras
 - Auth detectado: form
-- URL final de login: https://www.sgae.es
 
 ## Qué es y qué no
 
@@ -33,6 +32,12 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: El alta en línea es solo para autores; editores, cesionarios y herederos van por correo con documentos. Las obras se registran gratis en la Sede de socios.
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 
