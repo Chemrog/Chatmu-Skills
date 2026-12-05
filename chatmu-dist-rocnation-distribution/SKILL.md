@@ -20,15 +20,15 @@ version: "1.1"
 
 **Tipo:** artist · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://rocnationdistribution.com
-- Login: https://rocnationdistribution.com
-- Dashboard: https://rocnationdistribution.com
+- Web: https://rocnationdistro.com
+- Login: https://rocnationdistro.com/api/auth0/login
+- Dashboard: https://rocnationdistro.com/dashboard
+- Registro: https://rocnationdistro.com/api/auth0/login?screen_hint=signup
 - Precio/plan: consultar
 - Notas: Verificar disponibilidad/registro.
 - Perfil de flujo: self_serve_upload
 - Auth detectado: auth0
-- URL final de login: https://www.rocnationdistro.com/
-- Verificación: URL no verificada; confirmar con el usuario.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Regla de oro
 
@@ -73,7 +73,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://rocnationdistribution.com", "https://www.rocnationdistro.com"]`
+1. `browser_allow_sites` con `["https://rocnationdistro.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://rocnationdistribution.com`.
 
@@ -151,6 +151,5 @@ WAV, portada 3000x3000
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
 
-> **Acceso posible por solicitud (un tutorial, sin confirmar):** un video de nov 2026 (Hip Hop Is Art, 2026-11-19, https://www.youtube.com/watch?v=abeS4lgCWF0) muestra que "Sign up and join Roc Nation Distribution" es un formulario de solicitud (nombre, datos, si eres artista/manager/sello, redes y Spotify) y el narrador sospecha que es por invitación o con revisión previa, no registro libre. No hay tutorial de subida de release. Si el usuario no tiene cuenta aprobada, **no inventes flujo de subida**: dile que primero debe ser aceptado y que la solicitud la llena él. El flujo de abajo está **sin validar**.
+> **Acceso (2 fuentes, sin confirmar con cuenta):** la web oficial (rocnationdistro.com, 4 dic 2026) ofrece «Join Now / Create Your Account» con alta por Auth0 (`/api/auth0/login?screen_hint=signup`), sin mencionar invitación. Un tutorial de nov 2026 (Hip Hop Is Art, 2026-11-19, https://www.youtube.com/watch?v=abeS4lgCWF0) muestra «Sign up and join Roc Nation Distribution» como un formulario con nombre, rol (artista/manager/sello) y redes, y el narrador sospecha revisión previa. Puede que tras el alta haya aprobación: si el usuario no tiene la cuenta activa, **no inventes flujo de subida** y la solicitud la llena él. El flujo de abajo está **sin validar**.
 
-> **URL por verificar:** el dominio no quedó confirmado en la fuente. Antes de abrir, confirma con el usuario que la URL es la correcta; si no, busca el sitio oficial y usa ese dominio.
