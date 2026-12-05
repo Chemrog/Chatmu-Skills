@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Fresible con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, fresible, africa]
-version: "1.0"
+version: "1.1"
 ---
 
 # Fresible — Distribución de un lanzamiento
@@ -21,14 +21,14 @@ version: "1.0"
 **Tipo:** artist · **Región:** AFRICA · **API:** none · **Riesgo ToS:** medium
 
 - Web: https://fresible.com
-- Login: https://fresible.com
-- Dashboard: https://fresible.com
+- Login: https://music.fresible.com/signin
+- Dashboard: https://music.fresible.com
+- Registro: https://music.fresible.com/signup
 - Precio/plan: consultar
 - Notas: sin notas
 - Perfil de flujo: self_serve_upload
 - Auth detectado: form
-- URL final de login: https://fresible.com
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Regla de oro
 
@@ -73,7 +73,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://fresible.com", "https://fresible.com", "https://fresible.com"]`
+1. `browser_allow_sites` con `["https://fresible.com", "https://music.fresible.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://fresible.com`.
 
