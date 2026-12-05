@@ -54,6 +54,13 @@ Dos entidades distintas en BMI (un tutorial): el **escritor** (compositor/letris
 (publisher). Quien registra obras entra con su cuenta de **afiliado** y, al empezar, elige a nombre de qué
 cuenta (escritor o editorial) se da de alta la obra (ver paso 3).
 
+## Buscador público de BMI / Songview (Chrome, 5 dic 2026, sin cuenta)
+
+URL: https://repertoire.bmi.com/ ("BMI | Songview Search"). Campos de búsqueda ✓: **Title, Performer, Writer/Composer, Publisher, BMI Work ID, ISWC** (selector + caja "starts with") y alcance **Songview** (por defecto: BMI + obras reconciliadas de otras sociedades), **BMI Repertoire** (solo obras con interés BMI) o **100% BMI Works**.
+Songview (https://www.songview.com/) es la fuente conjunta de ASCAP y BMI (GMR y SESAC colaboran): "más de 40 millones de obras" con compositores, editoras y shares de uso público. Sus botones llevan a https://www.ascap.com/repertory y https://repertoire.bmi.com/.
+- **Puerta de términos:** al buscar, BMI redirige a una página "Disclaimer / Restrictions regarding the use of the data platform" que pide aceptar. **Aceptarla es decisión del usuario**: pídele que la acepte él; yo no la marqué. No pude ver la tabla de resultados.
+- Pendiente de validar: columnas de resultados y cómo se leen shares/IPI.
+
 ## Regla de oro
 
 Sesión del propio artista, una obra a la vez, sin contraseñas, sin pagos.

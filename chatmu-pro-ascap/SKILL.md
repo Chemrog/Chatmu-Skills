@@ -58,6 +58,12 @@ Lo que solo apoya un tutorial va marcado "(un tutorial)".
 Las etiquetas del formulario están en **inglés**. La parte de afiliación se mostró en español
 (en esa página se puede elegir inglés o español); si la cuenta sale en otro idioma, cambia el idioma de la página o busca por significado.
 
+## Buscador público de ASCAP (Chrome, 5 dic 2026)
+
+El repertorio público de ASCAP está en https://www.ascap.com/repertory y también se llega desde Songview. El 5 dic 2026 esa URL redirigió a **maintenance.ascap.com** ("We're making updates to our site"), así que **no se pudo probar**. Reintentar más tarde.
+Songview (https://www.songview.com/) es la fuente conjunta de ASCAP y BMI (GMR y SESAC colaboran): "más de 40 millones de obras" con compositores, editoras y shares de uso público. Sus botones llevan a https://www.ascap.com/repertory y https://repertoire.bmi.com/.
+- Alternativa para ver shares de ASCAP mientras tanto: Songview vía BMI (repertoire.bmi.com), con la aceptación de términos a cargo del usuario.
+
 ## Regla de oro
 
 Trabajas **en la sesión del propio artista**, con su permiso, **una obra a la vez**.
