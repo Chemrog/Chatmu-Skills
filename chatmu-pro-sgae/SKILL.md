@@ -39,6 +39,14 @@ Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: El alta 
 
 No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
+## Recorrido con Chrome de la web pública (5 dic 2026, sin login)
+
+Página: https://www.sgae.es/autores-editores/alta-online/ ("Alta online - Únete a la SGAE"). Sin aviso de uso de IA en lo visible. Accesos: "Portal socios" (https://sede.sgae.es/auth/login, Sede Electrónica), "Repertorio online", "Notifica tus conciertos".
+- **Costo oficial en la página:** un único abono de **15 €** como alta, sin más pagos; el registro de obras es gratuito para socios. Confírmalo en la página antes de citarlo.
+- **Quién puede asociarse (✓ pestañas):** Música (composiciones con o sin letra, BSO, chistes/sketches/monólogos), Medios audiovisuales, Artes escénicas; también **Editor** (obras por contrato de edición original, coedición, subedición, general de representación y catálogos), **Cesionario**, **Heredero**, **Menor de edad** (firma de madre, padre o tutor) y **Administrado** (SGAE gestiona derechos sin ser socio).
+- Cada categoría tiene su botón "Alta online". Tras el alta, con el número de socio se entra a la Sede Electrónica para registrar obras, ver ingresos y notificar conciertos.
+- No abrí el formulario de alta (datos personales y pago: los hace el usuario). Pendiente de validar: documentos exigidos en el formulario.
+
 ## Regla de oro
 
 Sesión del propio artista, una obra a la vez, sin contraseñas, sin pagos.

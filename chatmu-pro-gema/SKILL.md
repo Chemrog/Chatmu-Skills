@@ -47,6 +47,14 @@ autor lleguen a las personas correctas. Si el artista además quiere registrar l
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
 
+## Recorrido con Chrome de la web pública (5 dic 2026, sin login)
+
+Página: https://www.gema.de/en/music-creators/become-a-member ("Become a GEMA member now"). Sin aviso que prohíba el uso por IA (el sitio solo habla de IA y música como noticia). Accesos: "Online services for members", "Your journey as a member".
+- **Tarifas oficiales en la página (más IVA, confírmalas antes de citar):** creadores: cuota de admisión única de 90 € y 50 € al año; **Newcomers** (quien cumple 30 en el año de la solicitud o es menor) paga solo los 50 € anuales, sin admisión; editoras: admisión de 180 € netos y 100 € al año, primer nombre de edición gratis y 100 € netos por cada registro adicional.
+- **Fecha límite:** la solicitud debe llegar a GEMA **antes del 31 de octubre** para empezar la membresía ese año; desde el 1 de noviembre empieza el 1 de enero siguiente.
+- Botones ✓ "Check and become a member" (creadores y newcomers) y "Become a member now" (editoras); hay calculadoras de regalías.
+- No abrí el formulario (datos personales y pago: los hace el usuario). Pendiente de validar: documentos del formulario.
+
 ## Regla de oro
 
 Sesión del propio artista, una obra a la vez, sin contraseñas, sin pagos.
