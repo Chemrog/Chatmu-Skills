@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en FlipDistro con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, flipdistro, africa]
-version: "1.0"
+version: "1.1"
 ---
 
 # FlipDistro — Distribución de un lanzamiento
@@ -22,13 +22,13 @@ version: "1.0"
 
 - Web: https://flipdistromusic.com
 - Login: https://flipdistromusic.com
-- Dashboard: https://flipdistromusic.com
+- Dashboard: https://flipdistromusic.com/Dashboard
+- Registro: https://flipdistromusic.com/Subscription
 - Precio/plan: consultar
 - Notas: Nigeria.
 - Perfil de flujo: self_serve_upload
 - Auth detectado: form
-- URL final de login: https://flipdistromusic.com
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Regla de oro
 
@@ -73,7 +73,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://flipdistromusic.com", "https://flipdistromusic.com", "https://flipdistromusic.com"]`
+1. `browser_allow_sites` con `["https://flipdistromusic.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://flipdistromusic.com`.
 
