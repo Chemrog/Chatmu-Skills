@@ -13,18 +13,17 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en BUMA/STEMRA (Países Bajos) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, buma-stemra, nl]
-version: "1.0"
+version: "1.1"
 ---
 
 # BUMA/STEMRA — Registro de obras (Países Bajos)
 
 **País:** Países Bajos · **Región:** EUROPE
 
-- Web: https://www.buma.nl
-- Portal: https://www.buma.nl
+- Web: https://bumastemra.nl
+- Portal: https://mijn.bumastemra.nl/
 - Ruta típica: Werk aanmelden
 - Auth detectado: form
-- URL final de login: https://www.buma.nl
 
 ## Qué es y qué no
 
@@ -33,6 +32,12 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: Autores y editores (con KvK) se dan de alta en línea; las obras se registran dentro de MijnBumaStemra. Intérpretes y sellos van a Sena. Confianza media.
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 
