@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en recordJet con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, recordjet, eu]
-version: "1.0"
+version: "1.1"
 ---
 
 # recordJet — Distribución de un lanzamiento
@@ -22,13 +22,13 @@ version: "1.0"
 
 - Web: https://www.recordjet.com
 - Login: https://cockpit.recordjet.com/en/authenticate
-- Dashboard: https://cockpit.recordjet.com/en/authenticate
+- Dashboard: https://cockpit.recordjet.com
+- Registro: https://cockpit.recordjet.com/en/registration.html
 - Precio/plan: €/release
 - Notas: Alemania. Apple preferred.
 - Perfil de flujo: self_serve_upload
 - Auth detectado: password+email
-- URL final de login: https://cockpit.recordjet.com/en/authenticate
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Regla de oro
 
@@ -73,7 +73,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://www.recordjet.com", "https://cockpit.recordjet.com/en/authenticate", "https://cockpit.recordjet.com/en/authenticate"]`
+1. `browser_allow_sites` con `["https://cockpit.recordjet.com", "https://www.recordjet.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://cockpit.recordjet.com/en/authenticate`.
 
