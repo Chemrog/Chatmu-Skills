@@ -13,7 +13,7 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en GEMA (Alemania) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, gema, de]
-version: "1.0"
+version: "1.1"
 ---
 
 # GEMA — Registro de obras (Alemania)
@@ -25,6 +25,19 @@ version: "1.0"
 - Ruta típica: Werke anmelden
 - Auth detectado: form
 - URL final de login: https://www.gema.de
+
+## Estado del flujo (léelo antes de actuar)
+
+**Sin validar con tutorial.** En dic 2026 no se encontró ningún tutorial de los últimos 12 meses que muestre
+el alta de una obra en el Onlineportal de GEMA (solo hay material sobre membresía y reparto). Por eso el
+**Flujo** de abajo es **genérico y sin probar**: no hay etiquetas confirmadas con captura (ningún **✓**). Si la
+pantalla real no coincide, **manda la pantalla** (`browser_screenshot` + `browser_read`) y sigue lo que ves.
+La interfaz está en **alemán**; si la cuenta sale en otro idioma, cambia el idioma del portal o busca por significado.
+
+Lo único respaldado por una fuente (un tutorial, no confirmado por otra):
+- GEMA, *Mach's ordentlich! So wirst du ordentliches Mitglied bei der GEMA*, 2026-11-19 — https://www.youtube.com/watch?v=FWW0u35vmBY
+  Quien entra a GEMA empieza como **außerordentliches Mitglied** (miembro extraordinario); el paso a **ordentliches
+  Mitglied** (ordinario) pide años de membresía y un mínimo de ingresos, y se solicita en el Onlineportal bajo el estado de membresía.
 
 ## Qué es y qué no
 
@@ -125,6 +138,12 @@ Algunas sociedades piden un formulario firmado. En ese caso:
 - **Shares no suman 100:** corrige antes de enviar.
 - **Sesión expirada:** vuelve al paso 2.
 - **Error de validación:** lee el campo exacto y corrige solo eso.
+
+## Pendiente de validar con una cuenta real
+Todo el flujo de alta de obra: nombre real del menú (p. ej. "Werke anmelden"), campos de autor y rol, dónde se
+captura el IPI, el porcentaje de cada autor, el editor (Verlag), si el ISWC se pide o lo asigna GEMA, quién puede
+registrar (miembro directo o su editorial) y cómo se ve la confirmación. Confirma también que un autor sin
+membresía propia no puede dar de alta la obra por sí solo.
 
 ## Éxito
 Obra registrada con número de folio/registro y shares correctos.
