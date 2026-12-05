@@ -13,22 +13,26 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Precise Digital con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, precise-digital, uk]
-version: "1.0"
+version: "1.1"
 ---
 
 # Precise Digital — Distribución de un lanzamiento
 
 **Tipo:** label · **Región:** UK · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://precisedigital.com
-- Login: https://precisedigital.com
-- Dashboard: https://precisedigital.com
+- Web: no verificada (la URL anterior pertenece a otra entidad)
+- Login: no verificado (la URL anterior pertenece a otra entidad)
+- Dashboard: no verificado (la URL anterior pertenece a otra entidad)
 - Precio/plan: %
 - Notas: sin notas
 - Perfil de flujo: label_workflow
 - Auth detectado: form
-- URL final de login: https://precisedigital.com
+- URL final de login: no verificada
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+precisedigital.com pertenece a otra empresa (sistemas de grabación para salas de interrogatorio); la web correcta no se verificó. **El agente NO debe operar sobre ese dominio hasta confirmar con el usuario la web oficial correcta.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
