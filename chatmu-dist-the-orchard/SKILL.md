@@ -13,22 +13,26 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en The Orchard con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, the-orchard, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # The Orchard — Distribución de un lanzamiento
 
 **Tipo:** label · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://orchard.com
-- Login: https://orchard.com
-- Dashboard: https://orchard.com
+- Web: https://www.theorchard.com
+- Login: https://www.theorchard.com
+- Dashboard: https://www.theorchard.com
 - Precio/plan: % / label deal
 - Notas: Sony. Requiere deal de sello.
 - Perfil de flujo: label_workflow
 - Auth detectado: form
-- URL final de login: https://orchard.com
+- URL final de login: no verificada
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+orchard.com es una web inmobiliaria; la web de The Orchard (distribuidora de Sony) es theorchard.com, con «Client Log-In» (workstation.theorchard.com) y contacto en theorchard.com/contact-us/; no dice quién puede entrar. **El agente NO debe operar sobre ese dominio hasta confirmar con el usuario la web oficial correcta.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
