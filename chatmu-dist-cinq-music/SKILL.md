@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Cinq Music Group con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, cinq-music, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Cinq Music Group — Distribución de un lanzamiento
@@ -29,6 +29,10 @@ version: "1.0"
 - Auth detectado: email
 - URL final de login: https://cinqmusic.com
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: hay un formulario público de envío de música (nombre, email, artista o sello, rol, país, enlaces) con respuesta en hasta una semana; los clientes entran por un login aparte (up.cinqmusic.com/login). **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
