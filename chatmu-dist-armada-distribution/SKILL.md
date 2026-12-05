@@ -13,22 +13,26 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Armada Distribution con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, armada-distribution, eu]
-version: "1.0"
+version: "1.1"
 ---
 
 # Armada Distribution — Distribución de un lanzamiento
 
 **Tipo:** label · **Región:** EU · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://armadadistribution.com
-- Login: https://armadadistribution.com
-- Dashboard: https://armadadistribution.com
+- Web: no verificada (la URL anterior pertenece a otra entidad)
+- Login: no verificado (la URL anterior pertenece a otra entidad)
+- Dashboard: no verificado (la URL anterior pertenece a otra entidad)
 - Precio/plan: %
 - Notas: Electrónica (Países Bajos).
 - Perfil de flujo: label_workflow
 - Auth detectado: form
-- URL final de login: https://www.armadadistribution.com/
+- URL final de login: no verificada
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+armadadistribution.com pertenece a otra empresa (distribución de marcas de consumo en Emiratos); la web de la distribuidora musical correcta no se verificó. **El agente NO debe operar sobre ese dominio hasta confirmar con el usuario la web oficial correcta.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
