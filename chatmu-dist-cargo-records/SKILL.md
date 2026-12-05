@@ -13,22 +13,26 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Cargo Records UK con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, cargo-records, uk]
-version: "1.0"
+version: "1.1"
 ---
 
 # Cargo Records UK — Distribución de un lanzamiento
 
 **Tipo:** label · **Región:** UK · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://cargorecords.co.uk
-- Login: https://cargorecords.co.uk
-- Dashboard: https://cargorecords.co.uk
+- Web: https://cargo-independent.co.uk
+- Login: https://cargo-independent.co.uk
+- Dashboard: https://cargo-independent.co.uk
 - Precio/plan: %
 - Notas: sin notas
 - Perfil de flujo: label_workflow
 - Auth detectado: email+otp
 - URL final de login: https://cargo-independent.co.uk/
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: cargorecords.co.uk redirige a cargo-independent.co.uk; distribución física y digital para sellos, con formulario de contacto y sin login visible. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
