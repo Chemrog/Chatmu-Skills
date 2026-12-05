@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en G.Y.R.O. con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, g-y-r-o, oceania]
-version: "1.0"
+version: "1.1"
 ---
 
 # G.Y.R.O. — Distribución de un lanzamiento
@@ -21,14 +21,14 @@ version: "1.0"
 **Tipo:** artist · **Región:** OCEANIA · **API:** none · **Riesgo ToS:** medium
 
 - Web: https://www.gyro.music
-- Login: https://www.gyro.music
-- Dashboard: https://www.gyro.music
+- Login: https://app.gyro.music/sign_in
+- Dashboard: https://app.gyro.music
+- Registro: https://app.gyro.music/sign_up
 - Precio/plan: consultar
 - Notas: Australia; verificar dominio.
 - Perfil de flujo: self_serve_upload
 - Auth detectado: form
-- URL final de login: https://www.gyro.music
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Regla de oro
 
@@ -73,7 +73,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://www.gyro.music", "https://www.gyro.music", "https://www.gyro.music"]`
+1. `browser_allow_sites` con `["https://app.gyro.music", "https://www.gyro.music"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://www.gyro.music`.
 
