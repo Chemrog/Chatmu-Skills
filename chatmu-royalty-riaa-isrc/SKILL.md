@@ -13,15 +13,21 @@ subcategory: royalties
 shortDesc: >-
   Registra y reclama regalías en US ISRC Agency (RIAA) (Códigos ISRC).
 tags: [royalties, recaudacion, cobrar-regalias, isrc, riaa-isrc, us]
-version: "1.0"
+version: "1.1"
 ---
 
 # US ISRC Agency (RIAA) — Códigos ISRC
 
-- Web: https://www.riaa.com
-- Portal: https://www.riaa.com
+- Web: https://usisrc.org
+- Portal: https://usisrc.org/sign-in
 - Cubre: Asignación de prefijo ISRC para EE.UU.
 - Herramientas: Solicitud de prefijo, Registro de códigos
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: La agencia ISRC de EE. UU. es usisrc.org (no riaa.com): titulares o gestores piden una cuenta en usisrc.org/apply-for-an-isrc-account. Solo EE. UU. y territorios; fuera de EE. UU. la agencia es la de su país (isrc.ifpi.org).
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 
