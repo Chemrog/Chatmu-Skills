@@ -13,22 +13,26 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Republic of Music con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, republic-of-music, uk]
-version: "1.0"
+version: "1.1"
 ---
 
 # Republic of Music — Distribución de un lanzamiento
 
 **Tipo:** label · **Región:** UK · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://republicofmusic.com
-- Login: https://republicofmusic.com
-- Dashboard: https://republicofmusic.com
+- Web: https://www.republicofmusic.net
+- Login: https://www.republicofmusic.net
+- Dashboard: https://www.republicofmusic.net
 - Precio/plan: %
 - Notas: sin notas
 - Perfil de flujo: label_workflow
 - Auth detectado: form
 - URL final de login: https://www.republicofmusic.net/
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: la web vigente es republicofmusic.net (no .com); ofrece servicios para sellos, artistas y managers con «Log In» y «Get in touch»; el login real no se confirmó. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
