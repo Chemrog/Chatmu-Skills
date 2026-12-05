@@ -13,22 +13,24 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en gamma. con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, gamma, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # gamma. — Distribución de un lanzamiento
 
 **Tipo:** both · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://www.gamma.media
-- Login: https://www.gamma.media
-- Dashboard: https://www.gamma.media
+- Web: https://thegamma.com
+- Login: no hay alta ni login públicos (ver Perfil de flujo)
 - Precio/plan: % / deal
 - Notas: sin notas
-- Perfil de flujo: self_serve_upload
+- Perfil de flujo: label_workflow (probable solicitud vía Vydia; poco concluyente, por confirmar)
 - Auth detectado: unknown
-- URL final de login: https://www.gamma.media
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
+
+## Estado del flujo (léelo antes de actuar)
+
+El dominio gamma.media del metadato no existe; la compañía es gamma. (thegamma.com) y su distribución pasa por Vydia, que ofrece «Apply» (solicitud) y acceso de cliente. **Poco concluyente** (web oficial pública, 4 dic 2026, sin sesión). **El Flujo de abajo es genérico y no está validado.** Si el usuario no tiene cuenta aprobada, dile que primero hay que solicitar acceso y no inventes pasos de subida.
 
 ## Regla de oro
 
@@ -73,7 +75,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://www.gamma.media", "https://www.gamma.media", "https://www.gamma.media"]`
+1. `browser_allow_sites` con `["https://thegamma.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://www.gamma.media`.
 
