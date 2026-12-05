@@ -60,9 +60,11 @@ Las etiquetas del formulario están en **inglés**. La parte de afiliación se m
 
 ## Buscador público de ASCAP (Chrome, 5 dic 2026)
 
-El repertorio público de ASCAP está en https://www.ascap.com/repertory y también se llega desde Songview. El 5 dic 2026 esa URL redirigió a **maintenance.ascap.com** ("We're making updates to our site"), así que **no se pudo probar**. Reintentar más tarde.
+URL: https://www.ascap.com/repertory ("ACE Repertory"). El primer intento redirigió a maintenance.ascap.com; el segundo ya cargó. Antes de buscar aparece la ventana **"Policy Updates"** con botón "Agree and Proceed" (términos, privacidad, depósito directo y cookies): **aceptarla es decisión del usuario**, no la marqué, así que no vi resultados.
+Lo visible: la búsqueda combina **Songview** (ASCAP, BMI, GMR y SESAC), **ACE** (obras del repertorio ASCAP) y **ASCAP100%** (obras licenciadas 100% por ASCAP); hay enlaces "About ASCAP Repertory Search" y "Download ASCAP Repertory". Log In separado para creadores, licenciatarios, radio y TV.
 Songview (https://www.songview.com/) es la fuente conjunta de ASCAP y BMI (GMR y SESAC colaboran): "más de 40 millones de obras" con compositores, editoras y shares de uso público. Sus botones llevan a https://www.ascap.com/repertory y https://repertoire.bmi.com/.
 - Alternativa para ver shares de ASCAP mientras tanto: Songview vía BMI (repertoire.bmi.com), con la aceptación de términos a cargo del usuario.
+- Pendiente de validar: campos y columnas de resultados.
 
 ## Regla de oro
 
