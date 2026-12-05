@@ -13,22 +13,24 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Proton con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, proton, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Proton — Distribución de un lanzamiento
 
 **Tipo:** artist · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://soundsystem.protonradio.com/
-- Login: https://soundsystem.protonradio.com/
-- Dashboard: https://soundsystem.protonradio.com/
+- Web: https://soundsystem.protonradio.com
+- Login: no hay alta ni login públicos (ver Perfil de flujo)
 - Precio/plan: consultar
 - Notas: Verificar dominio (electrónica).
-- Perfil de flujo: self_serve_upload
+- Perfil de flujo: label_workflow (entran sellos con formulario de solicitud; el artista va por su sello; FAQ oficial)
 - Auth detectado: form
-- URL final de login: https://soundsystem.protonradio.com/
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
+
+## Estado del flujo (léelo antes de actuar)
+
+Proton SoundSystem distribuye para **sellos de música electrónica**: según su FAQ oficial (leído sin sesión, 4 dic 2026) el sello entra con un formulario de solicitud y gestiona contratos con sus artistas; un artista suelto no se registra solo. **El Flujo de abajo es genérico y no está validado.** Si el usuario no tiene un sello ya aceptado en Proton, dile que el camino es la solicitud del sello y no inventes pasos de subida.
 
 ## Regla de oro
 
@@ -73,7 +75,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://soundsystem.protonradio.com/", "https://soundsystem.protonradio.com/", "https://soundsystem.protonradio.com/"]`
+1. `browser_allow_sites` con `["https://soundsystem.protonradio.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://soundsystem.protonradio.com/`.
 
