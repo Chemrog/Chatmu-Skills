@@ -22,22 +22,17 @@ version: "1.1"
 
 - Web: https://www.catapultdistribution.com
 - Login: https://www.catapultdistribution.com/login
-- Dashboard: https://www.catapultdistribution.com
+- Dashboard: https://www.catapultdistribution.com/login
+- Registro: https://www.catapultdistribution.com/signup
 - Precio/plan: consultar
 - Notas: Verificar dominio.
 - Perfil de flujo: self_serve_upload
 - Auth detectado: password
-- URL final de login: https://www.catapultdistribution.com/login
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Estado del flujo (léelo antes de actuar)
 
-**Sin tutoriales: flujo NO validado.** En una búsqueda en YouTube (dic 2026, últimos 12 meses, en inglés y
-español) no apareció ningún tutorial de Catapult Distribution; solo comparativas generales de distribuidoras
-que no la cubren. Los pasos de **Flujo** son genéricos y nadie ha comprobado que Catapult tenga subida
-autoservicio: puede ser por solicitud/B2B (perfil *label_workflow*). **No inventes pasos de subida**: abre el sitio,
-`browser_screenshot` + `browser_read`, y si no hay botón de crear release ni registro abierto, dile al usuario que
-Catapult parece operar por contacto/solicitud y pregunta cómo quiere seguir.
+**Sin tutoriales: flujo NO validado.** No hay tutoriales de Catapult Distribution de los últimos 12 meses (YouTube, dic 2026). La web oficial (sin sesión, 4 dic 2026) sí muestra registro abierto (`/signup`, usar `www`) y describe el flujo: crear cuenta, subir el release en una sola carga, pago por lanzamiento y pagos mensuales; opcionales como pre-save, splits y reportes. Los pasos de **Flujo** son genéricos y no vienen de una pantalla real. **No inventes pasos de subida**: abre el sitio, `browser_screenshot` + `browser_read`, y sigue lo que ves; si no hay botón de crear release, dile al usuario lo que ves y pregunta.
 
 ## Regla de oro
 
