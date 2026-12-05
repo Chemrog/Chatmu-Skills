@@ -42,6 +42,14 @@ Fuentes:
 Las etiquetas están en **inglés**; el alta ofrece el botón **en Español** ✓ en la página de inicio. Si la
 cuenta sale en español, busca por significado o cambia el idioma.
 
+## Buscador público de ISRC (probado con Chrome, 5 dic 2026, sin cuenta)
+
+URL: https://isrc.soundexchange.com/ ("global sound recording database"). No pide login. Pestañas ✓ **Search**, **Advanced**, **Look up by code**. Search tiene tres campos ✓ **Artist Name**, **Title**, **Release Name** y botón **SEARCH**; Enter también busca. Hay un aviso de cookies (cerrarlo con la X).
+- Resultado: "N recording results", tabla con **Artist, Title, Version, Year, Duration, ISRC**, paginación, "Show releases", "Recordings per page" y "Add all to export".
+- Prueba: "Daft Punk" + "Get Lucky" devolvió 508 resultados: originales, remixes, tributos, karaoke y covers, **cada uno con su propio ISRC**. Conclusión: un título no basta; compara artista, versión, año **y duración** antes de dar un ISRC por bueno.
+- Uso para Chatmu: (1) confirmar que el ISRC del catálogo existe y apunta a la grabación correcta; (2) detectar duplicados o ISRC asignados a otra versión; (3) comprobar el ISRC antes de enviarlo a una distribuidora o a The MLC.
+- No probado: pestaña Advanced, Look up by code, exportación.
+
 ## Regla de oro
 
 Trabajas **en la sesión del propio artista**, con su permiso, **una grabación a la vez**. Nunca tipos
