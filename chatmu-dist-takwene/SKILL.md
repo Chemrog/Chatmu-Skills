@@ -13,22 +13,26 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en TAKWENE con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, takwene, africa]
-version: "1.0"
+version: "1.1"
 ---
 
 # TAKWENE — Distribución de un lanzamiento
 
 **Tipo:** label · **Región:** AFRICA · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://takwene.com
-- Login: https://takwene.com
-- Dashboard: https://takwene.com
+- Web: http://www.takwene.com/
+- Login: http://www.takwene.com/
+- Dashboard: http://www.takwene.com/
 - Precio/plan: %
 - Notas: África/MENA.
 - Perfil de flujo: label_workflow
 - Auth detectado: form
 - URL final de login: https://www.takwene.com/
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: proveedor de la región MENA (derechos y YouTube MCN, también distribución musical); los botones «Apply now» llevan a un Signup con tres vías (creador, partner, referido) y hay dashboard para socios. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
