@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en ROC Nation Distribution con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, rocnation-distribution, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # ROC Nation Distribution — Distribución de un lanzamiento
@@ -73,7 +73,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://rocnationdistribution.com", "https://rocnationdistribution.com", "https://rocnationdistribution.com"]`
+1. `browser_allow_sites` con `["https://rocnationdistribution.com", "https://www.rocnationdistro.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://rocnationdistribution.com`.
 
@@ -150,5 +150,7 @@ WAV, portada 3000x3000
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
+
+> **Acceso posible por solicitud (un tutorial, sin confirmar):** un video de nov 2026 (Hip Hop Is Art, 2026-11-19, https://www.youtube.com/watch?v=abeS4lgCWF0) muestra que "Sign up and join Roc Nation Distribution" es un formulario de solicitud (nombre, datos, si eres artista/manager/sello, redes y Spotify) y el narrador sospecha que es por invitación o con revisión previa, no registro libre. No hay tutorial de subida de release. Si el usuario no tiene cuenta aprobada, **no inventes flujo de subida**: dile que primero debe ser aceptado y que la solicitud la llena él. El flujo de abajo está **sin validar**.
 
 > **URL por verificar:** el dominio no quedó confirmado en la fuente. Antes de abrir, confirma con el usuario que la URL es la correcta; si no, busca el sitio oficial y usa ese dominio.
