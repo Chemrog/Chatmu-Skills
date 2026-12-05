@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en DSTRO7 con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, dstro7, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # DSTRO7 — Distribución de un lanzamiento
@@ -29,6 +29,10 @@ version: "1.0"
 - Auth detectado: form
 - URL final de login: https://dstro7.com
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: distribución boutique con roster limitado a propósito y un portal único del lanzamiento al cobro; el contacto es por email, sin autoalta visible. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
