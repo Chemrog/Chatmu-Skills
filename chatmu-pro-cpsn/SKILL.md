@@ -13,15 +13,15 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en CPSN (Nepal) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, cpsn, np]
-version: "1.0"
+version: "1.1"
 ---
 
 # CPSN — Registro de obras (Nepal)
 
 **País:** Nepal · **Región:** ASIA
 
-- Web: No especificado
-- Portal: No especificado
+- Web: no verificada (el slug no coincide con la entidad confirmada en la nota de investigación)
+- Portal: no verificada (el slug no coincide con la entidad confirmada en la nota de investigación)
 - Ruta típica: buscar 'Register work' / 'Alta de obra'
 - Auth detectado: unknown
 - URL final de login: —
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+CPSN (Copyright Protection Society Nepal) aparece como organización de sensibilización, no como la sociedad musical de Nepal (que sería MRCSN); no hay URL confirmada para el slug. **El agente NO debe operar sobre ese dominio hasta confirmar con el usuario.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 
