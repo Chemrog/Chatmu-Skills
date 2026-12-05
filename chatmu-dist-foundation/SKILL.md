@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Foundation con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, foundation, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Foundation — Distribución de un lanzamiento
@@ -29,6 +29,10 @@ version: "1.0"
 - Auth detectado: form
 - URL final de login: https://foundationmusic.co
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web pública el 4 dic 2026, sin iniciar sesión: el dominio redirige a una página de dominio aparcado y no hay web oficial localizable. **No intentes el flujo de abajo:** confirma con el usuario si la entidad sigue operando.
 
 ## Regla de oro
 
