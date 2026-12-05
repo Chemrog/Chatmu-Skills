@@ -13,7 +13,7 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en PRS for Music (Reino Unido) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, prs, gb]
-version: "1.0"
+version: "1.1"
 ---
 
 # PRS for Music — Registro de obras (Reino Unido)
@@ -39,6 +39,17 @@ obras del país).
 Sesión del propio artista, una obra a la vez, sin contraseñas, sin pagos.
 Cada envío espera el **Allow** del usuario en la página.
 
+## Estado del flujo (léelo antes de actuar)
+
+**Sin tutorial.** En la revisión del 2026-12-04 no hay ningún tutorial de YouTube de los últimos 12 meses
+que muestre el portal de miembros de PRS for Music (los resultados eran de IPRS de India, de listas de
+repertorio en vivo o anteriores a 2025). Esta skill **no está validada con capturas ni con cuenta real**:
+las rutas y etiquetas de abajo son genéricas. Si la pantalla no coincide, **manda la pantalla**
+(`browser_screenshot` + `browser_read`) y sigue lo que ves.
+
+**Quién puede registrar una obra:** solo un miembro de PRS (autor/compositor) o su editorial miembro.
+Un tercero no. Pendiente de validar con una cuenta real: qué rol puede dar de alta qué.
+
 ## Pre-flight
 
 1. `browser_status`. Si no está conectado, pídele conectarlo.
@@ -60,8 +71,8 @@ Cada envío espera el **Allow** del usuario en la página.
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://www.prsformusic.com", "https://www.prsformusic.com"]`.
-2. `browser_open` en `https://www.prsformusic.com` (o en `https://www.prsformusic.com` si no hay portal directo).
+1. `browser_allow_sites` con `["https://www.prsformusic.com"]`.
+2. `browser_open` en `https://www.prsformusic.com` y entra por el acceso de miembros (la URL exacta del portal está pendiente de validar).
 
 ### 2. Sesión
 1. `browser_read`.
@@ -128,3 +139,8 @@ Algunas sociedades piden un formulario firmado. En ese caso:
 
 ## Éxito
 Obra registrada con número de folio/registro y shares correctos.
+
+## Pendiente de validar con una cuenta real
+No hay fuentes en vídeo para este flujo. Confirmar con un miembro: URL y nombre del portal de miembros,
+la ruta real hasta el alta de obra, los campos (título, autores con IPI, shares que sumen 100, editor,
+ISWC), si el ISWC lo asigna PRS, y qué comprobante devuelve el envío.
