@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en ZEBRALUTION con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, zebralution, eu]
-version: "1.0"
+version: "1.1"
 ---
 
 # ZEBRALUTION — Distribución de un lanzamiento
@@ -29,6 +29,10 @@ version: "1.0"
 - Auth detectado: password+email
 - URL final de login: https://zebralution.com/
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: atiende sellos, artistas independientes y managers; hay login público con usuario y clave, el «registro» abre un correo a la empresa y un formulario de contacto de varios pasos (catálogo, artistas, idioma, género). Una noticia del 3 nov 2026 indica que pasa a formar parte de Warner Music Group. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
