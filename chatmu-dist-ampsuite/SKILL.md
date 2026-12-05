@@ -13,22 +13,26 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en ampsuite con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, ampsuite, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # ampsuite — Distribución de un lanzamiento
 
 **Tipo:** label · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://ampsuite.com
-- Login: https://ampsuite.com
-- Dashboard: https://ampsuite.com
+- Web: https://greenroom.beatport.com
+- Login: https://greenroom.beatport.com
+- Dashboard: https://greenroom.beatport.com
 - Precio/plan: %
 - Notas: Distribución label.
 - Perfil de flujo: label_workflow
 - Auth detectado: email+otp
 - URL final de login: https://greenroom.beatport.com:443/
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+ampsuite.com ahora redirige a greenroom.beatport.com (Beatport for Artists & Labels): los sellos gestionan distribución y derechos ahí, y los artistas independientes suelen llegar vía distribuidores de terceros. **El agente NO debe operar sobre ese dominio hasta confirmar con el usuario la web oficial correcta.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
