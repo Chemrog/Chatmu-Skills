@@ -58,13 +58,14 @@ Lo que solo apoya un tutorial va marcado "(un tutorial)".
 Las etiquetas del formulario están en **inglés**. La parte de afiliación se mostró en español
 (en esa página se puede elegir inglés o español); si la cuenta sale en otro idioma, cambia el idioma de la página o busca por significado.
 
-## Buscador público de ASCAP (Chrome, 5 dic 2026)
+## Buscador público de ASCAP (probado con Chrome, 5 dic 2026, sin cuenta)
 
-URL: https://www.ascap.com/repertory ("ACE Repertory"). El primer intento redirigió a maintenance.ascap.com; el segundo ya cargó. Antes de buscar aparece la ventana **"Policy Updates"** con botón "Agree and Proceed" (términos, privacidad, depósito directo y cookies): **aceptarla es decisión del usuario**, no la marqué, así que no vi resultados.
-Lo visible: la búsqueda combina **Songview** (ASCAP, BMI, GMR y SESAC), **ACE** (obras del repertorio ASCAP) y **ASCAP100%** (obras licenciadas 100% por ASCAP); hay enlaces "About ASCAP Repertory Search" y "Download ASCAP Repertory". Log In separado para creadores, licenciatarios, radio y TV.
-Songview (https://www.songview.com/) es la fuente conjunta de ASCAP y BMI (GMR y SESAC colaboran): "más de 40 millones de obras" con compositores, editoras y shares de uso público. Sus botones llevan a https://www.ascap.com/repertory y https://repertoire.bmi.com/.
-- Alternativa para ver shares de ASCAP mientras tanto: Songview vía BMI (repertoire.bmi.com), con la aceptación de términos a cargo del usuario.
-- Pendiente de validar: campos y columnas de resultados.
+URL: https://www.ascap.com/repertory ("ASCAP Repertory Search" / ACE Repertory). Antes de ver resultados hay **tres puertas**, todas aceptadas por el usuario en chat ese día (si piden aceptar otra vez, confirma con el usuario): (1) ventana "Policy Updates" → **Agree and Proceed**; (2) al buscar, "To view your search results, please review the ASCAP Repertory Search Terms and Conditions" → **I Agree**; (3) un mini tour "Using ASCAP Repertory Search" → **Skip**. (La URL llegó a redirigir a maintenance.ascap.com en un intento previo.)
+- Búsqueda ✓: selector (Title, …) + caja, segunda fila "Performer", botón **SEARCH**. El resultado vive en la URL `#/ace/search/title/<título>?searchFilter=SVW&page=1`.
+- Tres pestañas de alcance ✓: **Songview** (ASCAP, BMI, GMR y SESAC), **ACE** (repertorio ASCAP), **ASCAP 100** (obras 100% licenciadas por ASCAP). Opción "Include alternate titles".
+- Prueba "Get Lucky": "1 - 100 of 160 Results". Cada fila: título, **Writers**, **Performers** (a veces "No Performers Found"), marca Songview si las sociedades coinciden, y botones SHARE, PRINT, EXPAND. Hay muchas obras con el mismo título: distingue por escritores.
+- Songview con check = ASCAP, BMI y/o GMR y SESAC coinciden en escritores, editoras y shares con la información disponible.
+- Pendiente de validar: el detalle expandido (shares e IPI) y "Download ASCAP Repertory".
 
 ## Regla de oro
 

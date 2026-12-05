@@ -25,7 +25,7 @@ version: "1.0"
 
 ## ISWC-Net público (Chrome, 5 dic 2026, sin cuenta)
 
-URL: https://iswcnet.cisac.org/ ("ISWC: Portal"; menú **Buscar** y **Guía del Usuario**). Al entrar muestra los **Términos de uso** de CISAC (agencia internacional del ISWC). **Aceptarlos es decisión del usuario**: no los marqué, así que no vi el buscador ni los resultados.
+URL: https://iswcnet.cisac.org/ ("ISWC: Portal"; menú **Buscar** y **Guía del Usuario**). Al entrar muestra los **Términos de uso** de CISAC (agencia internacional del ISWC). El usuario autorizó aceptarlos, pero antes del botón **Estoy de acuerdo** hay un **reCAPTCHA "No soy un robot"**: el agente no lo resuelve, **lo marca el usuario** en su navegador. Sin eso no vi el buscador ni los resultados.
 Lo que dicen los términos (texto de la página):
 - El ISWC es el código único y permanente de una **obra musical** (no de una grabación: eso es el ISRC).
 - Estar en ISWC-Net **no** significa dominio público ni libre de derechos; no estar tampoco.

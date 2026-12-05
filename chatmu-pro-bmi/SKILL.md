@@ -58,8 +58,10 @@ cuenta (escritor o editorial) se da de alta la obra (ver paso 3).
 
 URL: https://repertoire.bmi.com/ ("BMI | Songview Search"). Campos de búsqueda ✓: **Title, Performer, Writer/Composer, Publisher, BMI Work ID, ISWC** (selector + caja "starts with") y alcance **Songview** (por defecto: BMI + obras reconciliadas de otras sociedades), **BMI Repertoire** (solo obras con interés BMI) o **100% BMI Works**.
 Songview (https://www.songview.com/) es la fuente conjunta de ASCAP y BMI (GMR y SESAC colaboran): "más de 40 millones de obras" con compositores, editoras y shares de uso público. Sus botones llevan a https://www.ascap.com/repertory y https://repertoire.bmi.com/.
-- **Puerta de términos:** al buscar, BMI redirige a una página "Disclaimer / Restrictions regarding the use of the data platform" que pide aceptar. **Aceptarla es decisión del usuario**: pídele que la acepte él; yo no la marqué. No pude ver la tabla de resultados.
-- Pendiente de validar: columnas de resultados y cómo se leen shares/IPI.
+- **Puerta de términos:** al buscar, BMI redirige a "Disclaimer / Restrictions regarding the use of the data platform" con botón **Accept**. Aceptarla es decisión del usuario; el 5 dic 2026 el usuario dio su permiso en chat y se aceptó una vez. Si pide aceptar de nuevo, confirma con el usuario.
+- **Resultados (probado, "Get Lucky" → 165 results found):** tabla ✓ **Title, BMI Work ID, Writers / Composers, Performers**; leyenda "Reconciled" y "BMI Award Winning Song"; botones Help, Print All, Expand All. Al abrir una obra: **Total % Controlled** (BMI 62.50%), **ISWC**, tabla de escritores con **Name, Affiliation (BMI/GMR/…), IPI #** y su % BMI, y de editoras con Name, Affiliation, IPI # y % BMI.
+- Cómo leerlo: el % Controlled es lo que controla BMI; escritores/editoras de otra sociedad (GMR, PRS…) aparecen con su afiliación (vía Songview). Muchos resultados con el mismo título: distingue por escritores e ISWC.
+- Pendiente de validar: filtros por Performer/Publisher y "100% BMI Works".
 
 ## Regla de oro
 
