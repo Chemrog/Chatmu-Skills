@@ -13,22 +13,26 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Watary con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, watary, latam]
-version: "1.0"
+version: "1.1"
 ---
 
 # Watary — Distribución de un lanzamiento
 
 **Tipo:** label · **Región:** LATAM · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://watary.com
-- Login: https://watary.com
-- Dashboard: https://watary.com
+- Web: no verificada (la URL anterior pertenece a otra entidad)
+- Login: no verificado (la URL anterior pertenece a otra entidad)
+- Dashboard: no verificado (la URL anterior pertenece a otra entidad)
 - Precio/plan: %
 - Notas: LatAm.
 - Perfil de flujo: label_workflow
 - Auth detectado: form
-- URL final de login: https://www.glavaholding.com/watary
+- URL final de login: no verificada
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+watary.com redirige a glavaholding.com/watary (Glava Holding, entretenimiento y representación de artistas), cuya página no menciona distribución ni portal. **El agente NO debe operar sobre ese dominio hasta confirmar con el usuario la web oficial correcta.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
