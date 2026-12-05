@@ -13,22 +13,26 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Metropolitan Groove Merchants con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, metropolitan-groove-merchants, oceania]
-version: "1.0"
+version: "1.1"
 ---
 
 # Metropolitan Groove Merchants — Distribución de un lanzamiento
 
 **Tipo:** label · **Región:** OCEANIA · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://mgm.com.au
-- Login: https://mgm.com.au
-- Dashboard: https://mgm.com.au
+- Web: no verificada (la URL anterior pertenece a otra entidad)
+- Login: no verificado (la URL anterior pertenece a otra entidad)
+- Dashboard: no verificado (la URL anterior pertenece a otra entidad)
 - Precio/plan: %
 - Notas: Australia; verificar.
 - Perfil de flujo: label_workflow
 - Auth detectado: form
-- URL final de login: https://mgm.com.au
+- URL final de login: no verificada
 - Verificación: URL no verificada; confirmar con el usuario.
+
+## Estado del flujo (léelo antes de actuar)
+
+mgm.com.au redirige a un perfil personal de LinkedIn y no hay web oficial propia verificada. **El agente NO debe operar sobre ese dominio hasta confirmar con el usuario la web oficial correcta.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 
