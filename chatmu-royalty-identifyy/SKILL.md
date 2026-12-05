@@ -13,15 +13,21 @@ subcategory: royalties
 shortDesc: >-
   Registra y reclama regalías en Identifyy (Content ID / claims).
 tags: [royalties, recaudacion, cobrar-regalias, content_id, identifyy, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Identifyy — Content ID / claims
 
-- Web: https://www.identifyy.com
-- Portal: https://www.identifyy.com
+- Web: https://identifyy.com
+- Portal: https://dashboard.identifyy.com/users/sign_up
 - Cubre: Content ID.
 - Herramientas: Content ID, Claims
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: Cualquier creador abre cuenta gratis en el dashboard, sube música y verifica metadatos.
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 
