@@ -13,22 +13,22 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Mogul con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, mogul, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Mogul — Distribución de un lanzamiento
 
 **Tipo:** artist · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://mogul.com
-- Login: https://mogul.com
-- Dashboard: https://mogul.com
+- Web: https://usemogul.com
+- Login: https://app.usemogul.com/sign-in
+- Dashboard: https://app.usemogul.com
+- Registro: https://app.usemogul.com/start/welcome
 - Precio/plan: suscripción
 - Notas: sin notas
 - Perfil de flujo: self_serve_upload
 - Auth detectado: form
-- URL final de login: https://www.mogul.com/
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Regla de oro
 
@@ -73,7 +73,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://mogul.com", "https://mogul.com", "https://mogul.com"]`
+1. `browser_allow_sites` con `["https://app.usemogul.com", "https://usemogul.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://mogul.com`.
 
