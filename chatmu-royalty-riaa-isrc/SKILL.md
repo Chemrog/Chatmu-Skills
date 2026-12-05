@@ -25,9 +25,18 @@ version: "1.1"
 
 ## Estado del flujo (léelo antes de actuar)
 
-Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: La agencia ISRC de EE. UU. es usisrc.org (no riaa.com): titulares o gestores piden una cuenta en usisrc.org/apply-for-an-isrc-account. Solo EE. UU. y territorios; fuera de EE. UU. la agencia es la de su país (isrc.ifpi.org).
+Recorrido real con Chrome en la web pública de usisrc.org el 5 dic 2026, sin iniciar sesión, sin pagar y sin enviar nada. Lo que sigue es lo que vi en pantalla; lo de detrás del login **no está validado**.
 
-No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
+- **Qué da esta agencia:** un **prefijo de titular** (Rights Owner Prefix), no códigos sueltados. Con el prefijo, el propio titular asigna sus ISRC. Un prefijo sirve para todos sus proyectos.
+- **Quién lo pide:** el dueño de la grabación (sello, banda, artista o empresa). No hace falta ser miembro de la RIAA. Solo EE. UU.; fuera, la agencia es la de su país (isrc.ifpi.org).
+- **Alta:** botón "Apply" ✓ → preguntas del asistente (¿ya tienes cuenta? ¿eres gestor?) → crear cuenta → llega un correo con enlace para comprar el prefijo → al pagar, el sistema asigna uno al azar (puede empezar con US, QM, QZ o QT).
+- **Costo oficial (FAQ, 5 dic 2026):** pago único de 95 USD por prefijo, sin costo por código, hasta 100,000 ISRC por año, prefijo de por vida, sin reembolsos. Confírmalo en la página antes de citarlo.
+- **Sin prefijo propio:** un **ISRC Manager** aprobado (lista en el sitio) los entrega canción por canción.
+- **Cuándo cambia el ISRC:** remix o edición, cambio de duración mayor a 10 s, restauración con cambios creativos. Un remaster sin aporte creativo nuevo normalmente conserva el suyo.
+- **Verificar un ISRC:** buscador público de SoundExchange (https://isrc.soundexchange.com/#!/search), enlazado desde usisrc.org.
+- Referencia: ISRC Handbook de IFPI (enlazado en el sitio; no abierto en este recorrido).
+
+El **Flujo de abajo para el portal** (después de iniciar sesión) es genérico y no está validado: si la pantalla no coincide, captura y sigue lo que ves; no inventes pasos.
 
 ## Regla de oro
 
@@ -49,8 +58,8 @@ Obra/Track | ISRC | ISWC | Autores | Shares | Estado en US ISRC Agency (RIAA)
 
 ### 2. Navegador
 1. `browser_status`; si no está conectado, pídele conectarlo.
-2. `browser_allow_sites` con `["https://www.riaa.com", "https://www.riaa.com"]`.
-3. `browser_open` en `https://www.riaa.com`.
+2. `browser_allow_sites` con `["https://usisrc.org"]`.
+3. `browser_open` en `https://usisrc.org`.
 4. `browser_read`. Si hay login: **detente**, pide al usuario iniciar sesión.
 5. Al confirmar, `browser_read` y ubica el área de trabajo.
 
@@ -62,9 +71,10 @@ Obra/Track | ISRC | ISWC | Autores | Shares | Estado en US ISRC Agency (RIAA)
 4. Muestra el resumen al usuario antes de tocar nada.
 
 ### 4. Acción
-1. Verifica si el artista ya tiene prefijo ISRC.
-2. Si no, solicita el prefijo de registrante.
-3. Asigna códigos por track y guárdalos en el catálogo de Chatmu.
+1. Verifica si el artista o su sello ya tiene prefijo (mira los ISRC de su catálogo: las 5 primeras letras/números son el prefijo) o si su distribuidora le asigna ISRC.
+2. Si no tiene y quiere uno propio: guía el alta en "Apply" hasta la pared de login/pago. **La cuenta, el pago de 95 USD y los datos fiscales los hace el usuario.**
+3. Con el prefijo, asigna códigos por track (año de referencia + designación) y guárdalos en el catálogo de Chatmu; comprueba cada uno en el buscador público de SoundExchange.
+4. Entrega los ISRC a distribuidora, gestión colectiva y editora junto con la grabación.
 
 ### 5. Confirmar y cerrar
 1. Antes de cada envío, di qué vas a hacer y espera Allow.
