@@ -13,15 +13,15 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en SAR (Rumania) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, sar-ro, ro]
-version: "1.0"
+version: "1.1"
 ---
 
 # SAR — Registro de obras (Rumania)
 
 **País:** Rumania · **Región:** EUROPE
 
-- Web: No especificado
-- Portal: No especificado
+- Web: no verificada (la URL anterior pertenece a otra entidad)
+- Portal: no verificada (la URL anterior pertenece a otra entidad)
 - Ruta típica: buscar 'Register work' / 'Alta de obra'
 - Auth detectado: unknown
 - URL final de login: —
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+No se halló web oficial; SAR rumana parece ser audiovisual y la música rumana la gestiona UCMR-ADA (ucmr-ada.ro), sin confirmar. **El agente NO debe operar sobre ese dominio hasta confirmar con el usuario la web oficial correcta.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de obra, IPI y porcentajes los confirma el usuario.
 
 ## Regla de oro
 
