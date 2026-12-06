@@ -23,15 +23,19 @@ version: "1.0"
 - Cubre: Código internacional de obra musical.
 - Herramientas: las que muestre el portal
 
-## ISWC-Net público (Chrome, 5 dic 2026, sin cuenta)
+## ISWC-Net público (probado con Chrome, 5 dic 2026, sin cuenta)
 
-URL: https://iswcnet.cisac.org/ ("ISWC: Portal"; menú **Buscar** y **Guía del Usuario**). Al entrar muestra los **Términos de uso** de CISAC (agencia internacional del ISWC). El usuario autorizó aceptarlos, pero antes del botón **Estoy de acuerdo** hay un **reCAPTCHA "No soy un robot"**: el agente no lo resuelve, **lo marca el usuario** en su navegador. Sin eso no vi el buscador ni los resultados.
+URL: https://iswcnet.cisac.org/ ("ISWC Network"; menú **Buscar** y **Guía del Usuario**). Para entrar hay que aceptar los **Términos de uso** de CISAC con el botón "Estoy de acuerdo" y marcar un **reCAPTCHA "No soy un robot"**: el captcha **lo marca el usuario**, el agente no lo resuelve. Pide al usuario que lo haga y espera.
+- **Buscar ✓** tiene cuatro pestañas: **por ISWC** (formato T-000.000.000-0), **por Código de Obra de la Agencia**, **por Título** y **por Autor**.
+- **Prueba:** ISWC T9101212275 → 1 resultado ✓: ISWC T-910.121.227-5, Título Original GET LUCKY, Rango 1, Nombre(s) del autor (PHARRELL WILLIAMS, NILE RODGERS, THOMAS BANGALTER, GUY-MANUEL HOMEM-CHRISTO) y su **Número IPI** (00243778641, 00039567841, 00261873747, 00197320458). Enlace "Ver Más" para el detalle. Los IPI coinciden con los de BMI/Songview.
+- Tabla de resultados: ISWC, Título Original, Rango, Nombre(s) del autor, Número IPI; opción de mostrar 20 a 100 por página.
+- Uso para Chatmu: confirmar el ISWC de una obra y que autores e IPI coincidan con lo registrado en las sociedades y en The MLC.
 Lo que dicen los términos (texto de la página):
-- El ISWC es el código único y permanente de una **obra musical** (no de una grabación: eso es el ISRC).
+- El ISWC identifica una **obra musical** (no una grabación: eso es el ISRC).
 - Estar en ISWC-Net **no** significa dominio público ni libre de derechos; no estar tampoco.
-- A veces hay más de un ISWC para la misma obra: la red muestra el **Preferred ISWC** y los otros son **Archived ISWC**, que se pueden buscar y aparecen en el detalle de la obra. Usa siempre el preferido.
-- Licencia limitada, no exclusiva: sirve para consultar metadatos de un ISWC o identificar el ISWC de una obra.
-- Pendiente de validar: campos de búsqueda y de la ficha de obra.
+- A veces hay más de un ISWC para la misma obra: se muestra el **Preferred ISWC** y los otros son **Archived ISWC**, buscables y visibles en el detalle. Usa siempre el preferido.
+- Licencia limitada y no exclusiva: sirve para consultar metadatos de un ISWC o identificar el ISWC de una obra.
+- Pendiente de validar: pestañas por Título y por Autor, y la pantalla "Ver Más".
 
 ## Regla de oro
 
