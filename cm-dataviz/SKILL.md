@@ -1,7 +1,7 @@
 ---
 name: cm-dataviz
 category: analytics
-version: "1.0"
+version: "1.1"
 shortDesc: "Generar gráficas y visualizaciones (PNG/SVG) con matplotlib y pandas."
 description: >
   Usa esta skill cuando el usuario pida gráficas, charts, plots o visualizaciones
@@ -32,24 +32,36 @@ Genera gráficas para reportes, presentaciones y análisis usando **matplotlib**
 - **Cierra las figuras** con `plt.close(fig)` — el sandbox tiene memoria limitada.
 - **DPI recomendado**: 150 para pantalla, 300 para impresión/PDF.
 
-## Paleta de marca (Chatmu)
+## ¿PDF? Usa el `chart` de `generate_document`
+
+Si la gráfica va dentro de un PDF o reporte, **no la hagas aquí**: usa el bloque
+`chart` de `generate_document` (barras horizontales con el estilo del report).
+Esta skill es para PNG/SVG sueltos (para el chat, redes, una presentación).
+
+## Paleta de marca (Chatmu — la del Music Business Report)
 
 ```
-PRIMARY   = "#E11D48"   # rosa acento
-DARK      = "#18181B"   # foreground
-MUTED     = "#71717A"   # gris texto secundario
-SURFACE   = "#F4F4F5"   # fondo cards
-BORDER    = "#E4E4E7"   # bordes suaves
+PRIMARY   = "#8B5CF6"   # violeta: la serie principal, las barras
+ACCENT    = "#FF5BC7"   # Chatmu Pink: SOLO para señalar 1 barra/punto (máx ~5%)
+TRACK     = "#EDE9FE"   # carril de fondo de las barras
+INK       = "#111827"   # títulos, valores
+BODY      = "#1F2937"   # texto
+MUTED     = "#6B7280"   # ejes, fuentes, notas
+HAIR      = "#E5E7EB"   # líneas finas
+SURFACE   = "#F7F5FA"   # fondo de tarjetas
 SUCCESS   = "#10B981"
-WARNING   = "#F59E0B"
-DANGER    = "#EF4444"
+DANGER    = "#E7423F"
 ```
 
-Para categorías múltiples usa esta secuencia (accesible + brand-aligned):
+Para categorías múltiples (en este orden, sin saltarse el primero):
 
 ```
-["#E11D48", "#3B82F6", "#10B981", "#F59E0B", "#8B5CF6", "#EC4899", "#14B8A6", "#F97316"]
+["#8B5CF6", "#4A8FD4", "#2EAA6F", "#F59E0B", "#FF5BC7", "#14B8A6"]
 ```
+
+Reglas de estilo: fondo blanco, sin degradados, sin 3D, sin grid pesado (si hace
+falta, solo líneas verticales finas `HAIR`), valores escritos al final de cada
+barra, barras horizontales para rankings, pie/donut solo con ≤4 partes.
 
 ## Patrón base — configurar matplotlib con estilo Chatmu
 
@@ -62,17 +74,17 @@ import pandas as pd
 plt.rcParams.update({
     "font.family": "DejaVu Sans",
     "font.size": 10,
-    "axes.edgecolor": "#E4E4E7",
+    "axes.edgecolor": "#E5E7EB",
     "axes.linewidth": 0.8,
-    "axes.labelcolor": "#18181B",
-    "axes.titlecolor": "#18181B",
+    "axes.labelcolor": "#111827",
+    "axes.titlecolor": "#111827",
     "axes.titleweight": "bold",
     "axes.titlesize": 13,
     "axes.spines.top": False,
     "axes.spines.right": False,
-    "xtick.color": "#71717A",
-    "ytick.color": "#71717A",
-    "grid.color": "#E4E4E7",
+    "xtick.color": "#6B7280",
+    "ytick.color": "#6B7280",
+    "grid.color": "#E5E7EB",
     "grid.linewidth": 0.5,
     "figure.facecolor": "white",
     "axes.facecolor": "white",
@@ -81,8 +93,10 @@ plt.rcParams.update({
     "savefig.dpi": 150,
 })
 
-PRIMARY = "#E11D48"
-PALETTE = ["#E11D48", "#3B82F6", "#10B981", "#F59E0B", "#8B5CF6", "#EC4899"]
+PRIMARY = "#8B5CF6"
+ACCENT = "#FF5BC7"
+TRACK = "#EDE9FE"
+PALETTE = ["#8B5CF6", "#4A8FD4", "#2EAA6F", "#F59E0B", "#FF5BC7", "#14B8A6"]
 ```
 
 ## Gráfica 1 — Barras horizontales (comparativa)
@@ -100,12 +114,14 @@ fig, ax = plt.subplots(figsize=(8, 4.5))
 bars = ax.barh(data["plataforma"], data["streams_m"], color=PRIMARY, height=0.6)
 ax.set_title("Streams mensuales por plataforma (millones)")
 ax.set_xlabel("Streams (M)")
-ax.grid(axis="x", linestyle="--", alpha=0.6)
+ax.grid(axis="x", color="#E5E7EB", linewidth=0.5)
+ax.spines["left"].set_visible(False)
+ax.tick_params(axis="y", length=0)
 ax.set_axisbelow(True)
 for bar in bars:
     w = bar.get_width()
     ax.text(w + 5, bar.get_y() + bar.get_height() / 2, f"{w:,.0f}",
-            va="center", fontsize=9, color="#18181B")
+            va="center", fontsize=9, color="#111827")
 fig.savefig("/workspace/out/streams_por_plataforma.png")
 plt.close(fig)
 ```
@@ -125,11 +141,11 @@ ax.plot(df["mes"], df["streams_m"], color=PRIMARY, linewidth=2.5, marker="o", ma
 ax.fill_between(df["mes"], df["streams_m"], alpha=0.12, color=PRIMARY)
 ax.set_title("Streams mensuales — últimos 6 meses")
 ax.set_ylabel("Streams (M)")
-ax.grid(axis="y", linestyle="--", alpha=0.6)
+ax.grid(axis="y", color="#E5E7EB", linewidth=0.5)
 ax.set_axisbelow(True)
 for x, y in zip(df["mes"], df["streams_m"]):
     ax.annotate(f"{y:,}", (x, y), textcoords="offset points",
-                xytext=(0, 10), ha="center", fontsize=9, color="#18181B")
+                xytext=(0, 10), ha="center", fontsize=9, color="#111827")
 fig.autofmt_xdate()
 fig.savefig("/workspace/out/streams_evolucion.png")
 plt.close(fig)
@@ -148,8 +164,8 @@ fig, ax = plt.subplots(figsize=(6, 6))
 wedges, _ = ax.pie(values, colors=PALETTE, startangle=90,
                     wedgeprops=dict(width=0.35, edgecolor="white", linewidth=2))
 ax.text(0, 0.08, f"{total:,}M", ha="center", va="center", fontsize=22,
-        fontweight="bold", color="#18181B")
-ax.text(0, -0.12, "streams/mes", ha="center", va="center", fontsize=10, color="#71717A")
+        fontweight="bold", color="#111827")
+ax.text(0, -0.12, "streams/mes", ha="center", va="center", fontsize=10, color="#6B7280")
 ax.legend(wedges, [f"{l} · {v/total:.1%}" for l, v in zip(labels, values)],
           loc="center left", bbox_to_anchor=(1.05, 0.5), frameon=False, fontsize=9)
 ax.set_title("Cuota de streaming por plataforma", pad=20)
@@ -178,7 +194,7 @@ ax.set_xticks(x, meses)
 ax.set_ylabel("Streams (M)")
 ax.set_title("Streams por plataforma — evolución mensual")
 ax.legend(frameon=False, loc="upper left")
-ax.grid(axis="y", linestyle="--", alpha=0.6)
+ax.grid(axis="y", color="#E5E7EB", linewidth=0.5)
 ax.set_axisbelow(True)
 fig.savefig("/workspace/out/comparativa_plataformas.png")
 plt.close(fig)
@@ -209,7 +225,7 @@ ax.set_yticks(range(len(paises)), paises)
 ax.set_title("Oyentes mensuales (M) por país × edad")
 for i in range(len(paises)):
     for j in range(len(edades)):
-        color = "white" if data[i, j] > data.max() * 0.55 else "#18181B"
+        color = "white" if data[i, j] > data.max() * 0.55 else "#111827"
         ax.text(j, i, f"{data[i, j]:.1f}", ha="center", va="center",
                 color=color, fontsize=9, fontweight="bold")
 fig.colorbar(im, ax=ax, shrink=0.85, label="Oyentes (M)")

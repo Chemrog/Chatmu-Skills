@@ -57,12 +57,16 @@ Studio Pro now displays (e.g. `"-3.0"`, `"L50"`):
   all its outputs).
 - `local_studioone_set_master_volume { volume_db }` — the Main fader.
 - `local_studioone_set_track_pan { track, pan }` — -1 left, 0 center, 1 right.
+- Each track's `mixer.effects` in session_state = how many effects it has (names aren't
+  exposed); after `insert_effect` check it went up by one.
 - `local_studioone_set_track_mute { track, muted }`, `local_studioone_set_track_solo
   { track, soloed }` — explicit states (unsolo when done).
 
-Clipping (true peak above 0 dBTP in Ears): lower the loudest tracks a few dB first, then the
-Main if needed; listen again and report the new numbers. Only report a level change that the
-answer confirmed.
+Clipping (true peak above 0 dBTP in Ears): lower the loudest tracks a few dB and listen again;
+report the new numbers. **Never use the Main fader for it**: Chatmu Ears is an insert on the
+Main and listens before its fader, so it measures nothing new and the user just hears
+everything quieter. Touch the Main only when the user asks. New songs start every track at
+-6 dB. Only report a level change that the answer confirmed.
 
 ## Limits
 

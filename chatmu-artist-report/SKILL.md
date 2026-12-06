@@ -15,6 +15,7 @@ compatibility: claude.ai
 category: analytics
 subcategory: artist-report
 shortDesc: Creates artist performance reports with data diagnostics and content strategy
+version: "2.0"
 ---
 
 # Chatmu — Artist Report Skill
@@ -241,42 +242,32 @@ one-sentence interpretation):
   decimal when it adds precision (8.5%).
 - No emojis. Section headers in bold or as markdown headers — not both.
 
-### PDF delivery (Sandbox + Python)
+### PDF delivery (`generate_document`)
 
-A PDF report is built in the Python sandbox with the `execute_python` tool:
-charts with `matplotlib`, the document with `reportlab`. **Do NOT use
-`generate_document` for this report**, even though its description mentions
-PDF reports: it cannot embed charts and its layout is too plain for a
-label-facing deliverable. Only fall back to it if `execute_python` fails twice,
-and tell the user the charts were left out.
+A PDF report is built with the `generate_document` tool. It applies the Chatmu
+report design on its own (cover on the brand gradient, Outfit type, chapter
+headings, KPI cards, clean tables, bar charts, page footer). **Never build the
+PDF in the Python sandbox** (no reportlab, no matplotlib images, no HTML printed
+to PDF): those come out off-brand and with overlapping text.
 
-1. **Gather and compute first** (STEP 1-2). The sandbox has no network and no
-   MCP access: put every figure into the script as Python literals (dicts/
-   lists). Never fetch, estimate, or invent data inside the script.
-2. **One script, one PDF.** Write charts as PNG to `/tmp/` inside the sandbox,
-   build the PDF from them, and write only the PDF to
-   `/workspace/out/<artist-slug>-report-<YYYY-MM-DD>.pdf` (set `outputFiles` to
-   that path).
-3. **Layout (reportlab platypus, A4, 2 cm margins):**
-   - Header block: artist name (large), report type, cutoff date, and the
-     line "Data: Chatmu".
-   - One heading per section, followed by a short table and the one-sentence
-     interpretation. Tables: shaded header row, light row dividers, numbers
-     right-aligned with thousands separators, no cell wider than the page.
-   - Charts go **at the end**, in a "Charts" section, one per page-half, each
-     with a title and a one-line caption saying what to look at.
-   - Page numbers in the footer. A single font family (Helvetica), with
-     sizes 20 / 13 / 10 for title / headings / body.
-4. **Charts (matplotlib):** one idea per chart. Use line charts for growth over
-   time, horizontal bars for rankings (top cities, top songs), and grouped bars
-   for the cross-platform comparison. Avoid pie charts with more than 4
-   slices. Use one consistent palette with a single accent colour, a white
-   background, no 3D, labelled axes, thousands separators on the ticks,
-   `dpi=200`, and `bbox_inches="tight"`. Skip a chart whose data is missing
-   rather than plotting zeros.
-5. **Missing data:** keep the section, write "Data not available on this
-   platform" in it, and leave its chart out.
-6. **Deliver the link:** after the tool returns, paste the PDF's download URL
+1. **Gather and compute first** (STEP 1-2). Every number in the document must
+   come from the MCP tools; never estimate or invent one.
+2. **Cover:** `title` = "<Artist> — <report type>", `subtitle` = the period,
+   `meta` = ["<Artist>", "Data as of <cutoff date>", "Data: Chatmu"].
+3. **First section = the headline:** a `lede` with the one-sentence finding and
+   `kpis` with 2-4 big numbers (value short, label under it, optional `note`).
+4. **One chapter per report section** (`heading`): a short table (3-5 columns,
+   numbers with thousands separators) and the one-sentence interpretation in
+   `paragraphs`. Sub-points go in a section with `level: 2`.
+5. **Charts:** use the section's `chart` block — horizontal bars for rankings
+   (top cities, top songs, platform comparison), `highlight: true` on the one
+   bar the reader should look at. Growth over time goes in a table (month |
+   value | change). Put the source in `note`.
+6. **Actions / content strategy:** `numbered` items, each starting with a
+   **bold lead sentence.** then the detail.
+7. **Missing data:** keep the section and write "Data not available on this
+   platform"; leave its chart out.
+8. **Deliver the link:** after the tool returns, paste the PDF's download URL
    from the tool result as a markdown link, plus a 3-line summary of the
    headline numbers. Never write a link the tool did not return.
 
