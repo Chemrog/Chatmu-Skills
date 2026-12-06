@@ -4,7 +4,7 @@ description: >
   Registra, reclama y reconcilia regalías en TuneCore Publishing (Administración de publishing) usando el
   navegador del artista. Úsala SIEMPRE que el usuario pida "cobrar regalías",
   "reclamar mis canciones en TuneCore Publishing", "revisar si me deben", "registrar mi
-  catálogo en TuneCore Publishing", "SoundExchange", "MLC", "neighboring rights", o cuando
+  catálogo en TuneCore Publishing", o cuando
   haya que cruzar el catálogo de Chatmu con lo que la entidad tiene registrado,
   aunque no diga "skill".
 compatibility: claude.ai
@@ -13,7 +13,7 @@ subcategory: royalties
 shortDesc: >-
   Registra y reclama regalías en TuneCore Publishing (Administración de publishing).
 tags: [royalties, recaudacion, cobrar-regalias, publishing_admin, tunecore-publishing, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # TuneCore Publishing — Administración de publishing
@@ -43,7 +43,7 @@ Obra/Track | ISRC | ISWC | Autores | Shares | Estado en TuneCore Publishing
 
 ### 2. Navegador
 1. `browser_status`; si no está conectado, pídele conectarlo.
-2. `browser_allow_sites` con `["https://www.tunecore.com/artist-services", "https://www.tunecore.com/artist-services"]`.
+2. `browser_allow_sites` con `["https://www.tunecore.com"]`.
 3. `browser_open` en `https://www.tunecore.com/artist-services`.
 4. `browser_read`. Si hay login: **detente**, pide al usuario iniciar sesión.
 5. Al confirmar, `browser_read` y ubica el área de trabajo.

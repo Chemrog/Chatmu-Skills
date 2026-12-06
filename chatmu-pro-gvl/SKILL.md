@@ -13,7 +13,7 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en GVL (Alemania) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, gvl, de]
-version: "1.0"
+version: "1.1"
 ---
 
 # GVL — Registro de obras (Alemania)
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: GVL atiende a artistas intérpretes y productores/sellos (derechos conexos, no autoría): «Jetzt anmelden» y contrato de gestión en línea; los artistas reportan sus participaciones en meine.gvl y los productores el repertorio en label.gvl, con plazo anual de reporte. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

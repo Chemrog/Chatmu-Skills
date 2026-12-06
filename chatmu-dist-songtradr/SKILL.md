@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Songtradr con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, songtradr, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Songtradr — Distribución de un lanzamiento
@@ -29,6 +29,31 @@ version: "1.0"
 - Auth detectado: form
 - URL final de login: https://www.songtradr.com/
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+**ATENCIÓN: el producto de distribución de Songtradr está en transición y esta skill NO tiene un flujo verificado.**
+
+Lo que dicen las fuentes de 2026 (**de tutorial, sin probar con una cuenta**):
+- Songtradr anunció (correo de principios de junio de 2026) que cierra su marketplace y migra la distribución a
+  **MassiveMusic for Rightsholders**, con **The Source** como socio de distribución; el centro de ayuda de Songtradr
+  fija el cierre del marketplace el **1 de septiembre de 2026** (un tutorial). Los lanzamientos nuevos
+  "se crean desde el perfil de artista en la nueva plataforma de distribución" (texto visto en una captura ✓).
+- La migración es **por invitación**: no hay que registrarse a mano; llega un correo con enlace para activar la cuenta
+  y poner contraseña nueva (un tutorial). Las cuentas nuevas de The Source parecen ser **por solicitud** (un tutorial; "Request an account", pendiente de validar).
+- Cancelar la suscripción durante la migración provoca el retiro (takedown) de los lanzamientos (un tutorial).
+- Otro tutorial (nov 2026) describe Songtradr como plataforma B2B de licencias con distribución como extra, con
+  poca información de subida; no muestra el formulario.
+
+Ningún tutorial reciente muestra el formulario de subida, así que **los pasos de abajo son la plantilla antigua, sin validar** y
+puede que ya no existan. Antes de operar: `browser_open` en https://songtradr.com, `browser_screenshot`, y si redirige o avisa de
+MassiveMusic/The Source, **detente y díselo al usuario** (puede que su cuenta aún no esté migrada o requiera invitación/solicitud).
+
+Fuentes:
+1. Dillon Bunn Music, *Songtradr is Closing: What You Need to Know*, 2026-06-09 — https://www.youtube.com/watch?v=kZ3K6sQ7HUQ
+2. Alexiomar Rodríguez, *¿Qué es Songtradr? ¿Cómo funciona y cuánto cuesta?*, 2026-11-27 — https://www.youtube.com/watch?v=EYYXflo3P2c
+
+**✓** = etiqueta vista en una captura. La barra de direcciones no se ve en las capturas: dominio final de MassiveMusic/The Source **sin confirmar**.
 
 ## Regla de oro
 
@@ -47,7 +72,7 @@ presente para dar Allow, detente y pídeselo.
    - Tipo: Single / EP / Album.
    - Título del release y de cada track.
    - Género principal y secundario, idioma.
-   - Fecha de lanzamiento (mínimo 14 días; si es menos, avisa).
+   - Fecha de lanzamiento (el plazo mínimo varía por plataforma y plan; usa el primer día que permita el selector y avisa si es muy pronto).
    - Sello o "Independiente", línea © y línea ℗ (año + titular).
    - ISRC (opcional; si no hay, se asigna), UPC (si aplica).
    - Créditos: compositores, letristas, productores, intérpretes y rol.
@@ -57,10 +82,12 @@ presente para dar Allow, detente y pídeselo.
 3. Verifica que tengas **URLs públicas HTTPS** de audio y portada para
    `browser_upload`.
 
-> **Límite real:** `browser_upload` acepta archivos de **máximo 10 MB**. Un WAV
-> master casi siempre pesa más. Si el audio pesa más de 10 MB, **no intentes
-> subirlo con la tool**: pide al usuario que arrastre el WAV al campo de la página
-> y tú sigues con el resto. La portada normalmente sí cabe.
+> **`browser_upload` ya no tiene tope de 10 MB.** Con Chatmu Browser 0.1.6 o más reciente, la
+> extensión descarga el archivo y lo pasa a la página por partes, así que un WAV master grande
+> sube bien **si está en el almacenamiento de Chatmu** (`data.chatmu.io`, `*.chatmu.io` o R2). Si el
+> archivo está solo en el disco del usuario, primero hay que subirlo a Chatmu (Chatmu Desktop lo hace
+> solo; en la web, el usuario lo adjunta al chat y usas esa URL). Si la extensión es anterior, pide
+> al usuario que arrastre el WAV al campo y sigues con el resto.
 
 ### Perfil: autoservicio
 
@@ -71,8 +98,8 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://songtradr.com", "https://songtradr.com", "https://songtradr.com"]`
-   (máx. 20). Pide al usuario que apruebe en Chrome.
+1. `browser_allow_sites` con `["https://songtradr.com"]`
+   Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://songtradr.com`.
 
 ### 2. Detectar sesión (sin tocar contraseñas)
@@ -100,9 +127,10 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 'Upload' → release → metadata → audio.
 
 ### 5. Archivos
-1. Portada: `browser_upload` con la URL pública (≤10 MB).
-2. Audio: si pesa ≤10 MB, `browser_upload`; si no, pide al usuario que lo
-   arrastre manualmente y espera a que confirme.
+1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
+2. Audio: `browser_upload` con la URL pública del WAV en el almacenamiento de Chatmu (sin tope de 10 MB
+   desde Chatmu Browser 0.1.6). Si la extensión es anterior, pide al usuario que arrastre el WAV
+   manualmente y espera a que confirme.
 3. Espera a que termine el procesamiento (`browser_wait` con el texto de
    "uploaded"/"processing"/"complete").
 4. Si hay waveform/preview, verifica que el track correcto quedó asociado.
@@ -140,10 +168,15 @@ WAV, portada 3000x3000
   está en un menú lateral.
 - **Error de metadata:** lee el mensaje exacto y corrige solo ese campo.
 - **Sesión expirada:** vuelve al paso 2.
-- **Audio >10 MB:** el usuario lo sube a mano; tú continúas.
+- **El WAV no sube:** confirma que la URL esté en el almacenamiento de Chatmu (`data.chatmu.io`, `*.chatmu.io` o R2) y que Chatmu Browser sea 0.1.6 o más reciente; si es anterior o el archivo solo está en el disco del usuario, que lo arrastre él al campo y tú continúas.
 - **Pago/checkout:** si hay que pagar, **detente** y deja que el usuario pague.
   Nunca ingreses tarjetas.
 
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
+
+## Pendiente de validar con una cuenta real
+Todo el **Flujo**: si la subida sigue en songtradr.com o ya está en MassiveMusic for Rightsholders / The Source, dominio y
+login de la nueva plataforma, si el alta es por invitación o solicitud, formato y medidas de audio y portada, tiendas, extras
+de pago, y si el marketplace/distribución antiguos siguen operando tras el 1 de septiembre de 2026.

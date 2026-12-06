@@ -4,7 +4,7 @@ description: >
   Registra, reclama y reconcilia regalías en BIEM (Regalías mechanical) usando el
   navegador del artista. Úsala SIEMPRE que el usuario pida "cobrar regalías",
   "reclamar mis canciones en BIEM", "revisar si me deben", "registrar mi
-  catálogo en BIEM", "SoundExchange", "MLC", "neighboring rights", o cuando
+  catálogo en BIEM", o cuando
   haya que cruzar el catálogo de Chatmu con lo que la entidad tiene registrado,
   aunque no diga "skill".
 compatibility: claude.ai

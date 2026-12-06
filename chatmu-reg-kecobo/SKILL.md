@@ -13,15 +13,15 @@ subcategory: registries
 shortDesc: >-
   Registra obras ante KECOBO (Kenia) y entrega comprobantes.
 tags: [copyright, registration, evidence, registro-de-obra, proteger-obra, copyright-office, kecobo, ke]
-version: "1.0"
+version: "1.1"
 ---
 
 # KECOBO — Registro de obra (Kenia)
 
 **País:** Kenia
 
-- Web: https://www.kecobo.go.ke
-- Portal: https://www.kecobo.go.ke
+- Web: https://copyright.go.ke
+- Portal: https://nrr.copyright.go.ke/
 - Formularios: Copyright registration
 - Costo: consultar
 - En línea: sí
@@ -32,7 +32,6 @@ version: "1.0"
 - [Copyright registration (KECOBO)](https://copyright.go.ke/index.php/our-services/copyright-registration) (guide)
 - [eCitizen](https://copyright.ecitizen.go.ke/) (online)
 - Auth detectado: unknown
-- URL final de login: https://www.kecobo.go.ke
 
 ## Antes de empezar: qué significa registrar
 
@@ -40,6 +39,12 @@ En la mayoría de países el derecho de autor **nace con la obra** (Convenio de
 Berne); el registro **no es obligatorio**. Sirve como **prueba** de autoría y
 fecha. En EE.UU. sí conviene registrar antes de demandar (daños estatutarios).
 Díselo al artista en una frase, sin dar cátedra.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: La URL kecobo.go.ke no resuelve; el portal oficial es el National Rights Registry (nrr.copyright.go.ke). Confianza media: quién puede registrar y qué datos pide no se vio.
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 
