@@ -203,11 +203,14 @@
  },
  "alcs": {
   "country": "GB",
+  "file": "alcs.png",
   "name": "ALCS",
-  "notes": "Solo logo 92x112 (menor a 256 px).",
+  "notes": "Commons 'ALCS Primary Logo.png' (CC BY-SA 4.0), 472x520.",
   "slugs": [
    "chatmu-pro-alcs"
   ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/6/64/ALCS_Primary_Logo.png",
+  "sourceType": "wikimedia",
   "website": "https://www.alcs.co.uk"
  },
  "alter-k": {
@@ -323,11 +326,14 @@
  },
  "argentores": {
   "country": "AR",
+  "file": "argentores.png",
   "name": "ARGENTORES",
-  "notes": "Sitio tras Cloudflare; no hay logo en Commons.",
+  "notes": "Commons 'Logo Escudo ARGENTORES.png' (CC BY-SA 4.0): escudo oficial sin texto, 275x275. DUDA: es el emblema, no el logotipo con nombre.",
   "slugs": [
    "chatmu-pro-argentores"
-  ]
+  ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Logo_Escudo_ARGENTORES.png",
+  "sourceType": "wikimedia"
  },
  "armada-distribution": {
   "country": "NL",
@@ -569,11 +575,14 @@
  },
  "believe": {
   "country": "FR",
+  "file": "believe.png",
   "name": "Believe",
-  "notes": "El sitio responde 403 a descargas automatizadas (no se eludio). Logo visible en navegador: https://www.believe.com/wp-content/uploads/2025/11/logo-believe.svg. Descargar a mano.",
+  "notes": "Wikimedia Commons 'Believe Black.png' (PD textlogo, categoria Logos of music companies). 1332x297; wordmark negro.",
   "slugs": [
    "chatmu-dist-believe"
   ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/Believe_Black.png",
+  "sourceType": "wikimedia",
   "website": "https://www.believe.com"
  },
  "bgda": {
@@ -646,11 +655,14 @@
  },
  "bmi": {
   "country": "US",
+  "file": "bmi.png",
   "name": "BMI",
-  "notes": "Sitio tras Cloudflare; no se localizo logo en Commons.",
+  "notes": "Commons 'Logo bmi.jpg' (logo P154 de Broadcast Music, Inc. en Wikidata). Unica fuente es JPG 255x225: convertido a PNG con sips sin reescalar; 255 px de ancho (<256 pero >=96).",
   "slugs": [
    "chatmu-pro-bmi"
   ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Logo_bmi.jpg",
+  "sourceType": "wikimedia",
   "website": "https://www.bmi.com"
  },
  "bn-eda": {
@@ -1725,11 +1737,14 @@
  },
  "ingrooves": {
   "country": "US",
+  "file": "ingrooves.png",
   "name": "Ingrooves",
-  "notes": "ingrooves.com responde 403 a cualquier cliente automatizado; sin fuente alternativa (Wikimedia API bloqueada por limite de peticiones).",
+  "notes": "Commons 'Ingrooves Music Group Wordmark.png' (CC BY-SA 4.0). 3837x600.",
   "slugs": [
    "chatmu-dist-ingrooves"
   ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ingrooves_Music_Group_Wordmark.png",
+  "sourceType": "wikimedia",
   "website": "https://ingrooves.com"
  },
  "innercat": {
@@ -2325,11 +2340,14 @@
  },
  "nextone": {
   "country": "JP",
+  "file": "nextone.svg",
   "name": "NexTone",
-  "notes": "nextone.jp es Aichi Keiki (otra empresa); logo de NexTone en Commons bloqueado por 429.",
+  "notes": "Commons 'NexTone Linear Logo.svg'.",
   "slugs": [
    "chatmu-pro-nextone"
   ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/7/79/NexTone_Linear_Logo.svg",
+  "sourceType": "wikimedia",
   "website": "https://www.nex-tone.co.jp"
  },
  "oaza": {
@@ -2342,11 +2360,14 @@
  },
  "omsa": {
   "country": "MG",
+  "file": "omsa.png",
   "name": "OMDA",
-  "notes": "Commons (OMDA logo june 2015.png) bloqueado por 429; sitio omda.mg no resuelve.",
+  "notes": "Commons 'OMDA logo june 2015.png', 1914x849.",
   "slugs": [
    "chatmu-pro-omsa"
-  ]
+  ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/OMDA_logo_june_2015.png",
+  "sourceType": "wikimedia"
  },
  "onda": {
   "country": "DZ",
@@ -2407,11 +2428,15 @@
   ]
  },
  "pias": {
+  "country": "BE",
+  "file": "pias.svg",
   "name": "[PIAS]",
-  "notes": "pias.com responde 403 a cualquier cliente automatizado; sin fuente alternativa.",
+  "notes": "Commons 'PIAS Logo.svg' (logo P154 en Wikidata).",
   "slugs": [
    "chatmu-dist-pias"
   ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/6/6a/PIAS_Logo.svg",
+  "sourceType": "wikimedia",
   "website": "https://pias.com"
  },
  "pictoright": {
@@ -3075,11 +3100,14 @@
  },
  "sesac": {
   "country": "US",
+  "file": "sesac.svg",
   "name": "SESAC",
-  "notes": "sesac.com devuelve 403 a clientes automaticos.",
+  "notes": "Commons 'SESAC logo.svg' (logo P154 en Wikidata).",
   "slugs": [
    "chatmu-pro-sesac"
   ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/SESAC_logo.svg",
+  "sourceType": "wikimedia",
   "website": "https://www.sesac.com"
  },
  "sgacedom": {
@@ -3374,11 +3402,14 @@
  },
  "suisa": {
   "country": "CH",
+  "file": "suisa.svg",
   "name": "SUISA",
-  "notes": "Solo apple-touch-icon 152x152 en suisa.ch (resolucion insuficiente).",
+  "notes": "Commons 'Suisa Logo.svg' (P154). El SVG no traia viewBox: se anadio viewBox=\"0 0 409.7196 273.11627\" igual a width/height; sin otro cambio.",
   "slugs": [
    "chatmu-pro-suisa"
   ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Suisa_Logo.svg",
+  "sourceType": "wikimedia",
   "website": "https://www.suisa.ch"
  },
  "suissimage": {
@@ -3394,11 +3425,14 @@
  },
  "symphonic": {
   "country": "US",
+  "file": "symphonic.svg",
   "name": "Symphonic Distribution",
-  "notes": "Sitio tras Cloudflare.",
+  "notes": "Commons 'Symphonic Logo.svg' (CC BY-SA 4.0): texto blanco sobre fondo negro incluido en el propio archivo.",
   "slugs": [
    "chatmu-dist-symphonic"
   ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Symphonic_Logo.svg",
+  "sourceType": "wikimedia",
   "website": "https://symphonic.com"
  },
  "syntax-creative": {

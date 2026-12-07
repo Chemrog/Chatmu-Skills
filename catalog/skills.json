@@ -162,6 +162,7 @@
   "chatmu-dist-believe": {
    "country": "FR",
    "group": "distribution",
+   "icon": "assets/logos/believe.png",
    "title": {
     "en": "Believe",
     "es": "Believe"
@@ -462,6 +463,7 @@
   "chatmu-dist-ingrooves": {
    "country": "US",
    "group": "distribution",
+   "icon": "assets/logos/ingrooves.png",
    "title": {
     "en": "Ingrooves",
     "es": "Ingrooves"
@@ -577,7 +579,9 @@
    }
   },
   "chatmu-dist-pias": {
+   "country": "BE",
    "group": "distribution",
+   "icon": "assets/logos/pias.svg",
    "title": {
     "en": "[PIAS]",
     "es": "[PIAS]"
@@ -825,6 +829,7 @@
   "chatmu-dist-symphonic": {
    "country": "US",
    "group": "distribution",
+   "icon": "assets/logos/symphonic.svg",
    "title": {
     "en": "Symphonic Distribution",
     "es": "Symphonic Distribution"
@@ -1324,6 +1329,7 @@
   "chatmu-pro-alcs": {
    "country": "GB",
    "group": "societies",
+   "icon": "assets/logos/alcs.png",
    "title": {
     "en": "ALCS",
     "es": "ALCS"
@@ -1406,6 +1412,7 @@
   "chatmu-pro-argentores": {
    "country": "AR",
    "group": "societies",
+   "icon": "assets/logos/argentores.png",
    "title": {
     "en": "ARGENTORES",
     "es": "ARGENTORES"
@@ -1601,6 +1608,7 @@
   "chatmu-pro-bmi": {
    "country": "US",
    "group": "societies",
+   "icon": "assets/logos/bmi.png",
    "title": {
     "en": "BMI",
     "es": "BMI"
@@ -2350,6 +2358,7 @@
   "chatmu-pro-nextone": {
    "country": "JP",
    "group": "societies",
+   "icon": "assets/logos/nextone.svg",
    "title": {
     "en": "NexTone",
     "es": "NexTone"
@@ -2366,6 +2375,7 @@
   "chatmu-pro-omsa": {
    "country": "MG",
    "group": "societies",
+   "icon": "assets/logos/omsa.png",
    "title": {
     "en": "OMDA",
     "es": "OMDA"
@@ -2714,6 +2724,7 @@
   "chatmu-pro-sesac": {
    "country": "US",
    "group": "societies",
+   "icon": "assets/logos/sesac.svg",
    "title": {
     "en": "SESAC",
     "es": "SESAC"
@@ -2877,6 +2888,7 @@
   "chatmu-pro-suisa": {
    "country": "CH",
    "group": "societies",
+   "icon": "assets/logos/suisa.svg",
    "title": {
     "en": "SUISA",
     "es": "SUISA"

@@ -5,11 +5,12 @@ registro, empresas de regalías, DAW). Se usan **solo para identificar la plataf
 alterarlos; las marcas son de sus dueños y su uso no implica patrocinio ni relación con Chatmu.
 Simple Icons publica sus SVG bajo CC0 con el color oficial de cada marca, que es el que se aplica aquí.
 
-Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
+Con logo: **207** · sin logo: **176** (la app muestra un icono genérico).
 
 | Empresa | Archivo | País | Fuente |
 |---|---|---|---|
 | !K7 Music | `k7.png` | DE | official-app-icon: https://k7.com/wp-content/uploads/2026/05/cropped-k7_favicon-192x192.png |
+| [PIAS] | `pias.svg` | BE | wikimedia: https://upload.wikimedia.org/wikipedia/commons/6/6a/PIAS_Logo.svg |
 | AACIMH | `aacimh.png` | HN | official-site: https://aacimh.org/__l5e/assets-v1/ead5c926-630e-45fb-955e-83400a2a639a/aacimh-logo.png |
 | ABRAMUS | `abramus.png` | BR | official-site: https://www.abramus.org.br/wp-content/uploads/2016/04/logoslogan-abramus-e1461003478241.png |
 | Absolute Label Services | `absolute-label-services.png` | GB | official-site: https://images.squarespace-cdn.com/content/v1/67d307883e4f9235c1cdd6dc/872c49c2-b7c6-4979-962b-88857075db2f/absolute_white.png?format=1500w |
@@ -21,9 +22,11 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | AGADU | `agadu-uy.svg` | UY | official-site: https://www.agadu.org/images/logo-dark.svg |
 | AIPA | `aipa.png` | SI | official-site: https://aipa.si/api/media/file/AIPA_logotip_Barven.jpg |
 | AKM | `akm.png` | AT | official-site: https://www.akm.at/wp-content/uploads/2022/12/Favicon_AKM-300x300.png |
+| ALCS | `alcs.png` | GB | wikimedia: https://upload.wikimedia.org/wikipedia/commons/6/64/ALCS_Primary_Logo.png |
 | Alter K | `alter-k.png` | FR | official-site: https://alter-k.com/wp-content/themes/alter-k/img/logo3.png |
 | APDAYC | `apdayc.png` | PE | official-site: https://apdayc.org.pe/static/img/favicon/256.png |
 | APRA AMCOS | `apra.png` | AU | official-site: https://www.apraamcos.com.au/favicon-apra.png |
+| ARGENTORES | `argentores.png` | AR | wikimedia: https://upload.wikimedia.org/wikipedia/commons/4/4e/Logo_Escudo_ARGENTORES.png |
 | Armada Distribution | `armada-distribution.svg` | NL | official-site: https://www.armadadistribution.com/wp-content/uploads/2026/10/Armada-Logo.svg |
 | ARMAUTHOR NGO | `armauthor.png` | AM | official-app-icon: https://armauthor.am/css/images/favicons/apple-icon.png |
 | ARS (Artists Rights Society) | `ars.png` | US | official-site: https://arsny.com/wp-content/uploads/2020/05/cropped-apple-touch-icon-180x180-1-192x192.png |
@@ -38,9 +41,11 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | AUTVIS | `autvis.png` | BR | official-site: https://autvis.org.br/images/header/LogoAutvisNovaCor.png |
 | Bandcamp | `bandcamp.svg` | US | simple-icons: https://cdn.jsdelivr.net/npm/simple-icons@13/icons/bandcamp.svg |
 | Beatport | `beatport.svg` | US | simple-icons: https://cdn.jsdelivr.net/npm/simple-icons@13/icons/beatport.svg |
+| Believe | `believe.png` | FR | wikimedia: https://upload.wikimedia.org/wikipedia/commons/8/82/Believe_Black.png |
 | Bildrecht | `bildrecht.png` | AT | official-app-icon: https://bildrecht.at/apple-touch-icon.png |
 | Bildupphovsrätt | `bildupphovsratt.svg` | SE | official-site: https://bildupphovsratt.se/themes/custom/bildupphovsratt/images/favicon/icon.svg |
 | Black Hole Recordings | `black-hole-recordings.png` | NL | official-site: https://www.blackholerecordings.com/assets/logo/black-hole-logo-2023.png |
+| BMI | `bmi.png` | US | wikimedia: https://upload.wikimedia.org/wikipedia/commons/e/e4/Logo_bmi.jpg |
 | BONO | `bono.png` | NO | official-site: https://bono.no/wp-content/uploads/2022/10/logo-BONO-simple.png |
 | BUMA/STEMRA | `buma-stemra.png` | NL | official-app-icon: https://bumastemra.nl/app/themes/buma-stemra/assets/img//favicon/apple-touch-icon.png |
 | CAPASSO | `capasso.png` | ] | official-site: https://www.capasso.co.za/wp-content/uploads/2026/10/black-logo.webp |
@@ -96,6 +101,7 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | IMRO | `imro.svg` | ] | official-site: https://www.imro.ie/wp-content/uploads/2021/03/imro-logo.svg |
 | iMusician | `imusician.svg` | CH | official-app-icon: https://imusician.pro/favicon.svg |
 | INDAUTOR | `indautor.png` | MX | wikimedia: https://commons.wikimedia.org/wiki/File:Logo_INDAUTOR.png |
+| Ingrooves | `ingrooves.png` | US | wikimedia: https://upload.wikimedia.org/wikipedia/commons/f/f2/Ingrooves_Music_Group_Wordmark.png |
 | InnerCat Music Group | `innercat.png` | — | official-site: https://innercatmusic.com/wp-content/uploads/2026/04/innercatmusic_group_r_logo.png |
 | INPI | `inpi-fr.png` | FR | official-app-icon: https://www.inpi.fr/themes/custom/inpi/favicon_192x192.png |
 | InterSpace | `interspace.png` | — | official-app-icon: https://interspacemusic.com/assets/img/icon-192.png |
@@ -129,6 +135,8 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | Musicbed | `musicbed.png` | US | official-app-icon: https://cdn.musicbed.com/image/upload/v1523550146/favicons/android-icon-192x192.png |
 | NASCAM | `nascam.png` | NA | official-site: https://nascam.org.na/wp-content/uploads/2025/03/NASCAM-Logo-Transparent-background.png |
 | NCB | `ncb.png` | DK | official-site: https://www.ncb.dk/wp-content/uploads/2016/06/logga_blue.png |
+| NexTone | `nextone.svg` | JP | wikimedia: https://upload.wikimedia.org/wikipedia/commons/7/79/NexTone_Linear_Logo.svg |
+| OMDA | `omsa.png` | MG | wikimedia: https://upload.wikimedia.org/wikipedia/commons/2/21/OMDA_logo_june_2015.png |
 | ONErpm | `onerpm.png` | US | official-site: https://onerpm.com/wp-content/themes/onerpm-v2/assets/images/header-logo-dark.png |
 | OSA | `osa.svg` | CZ | official-site: https://www.osa.cz/favicon.svg |
 | ProLitteris | `prolitteris.svg` | CH | official-site: https://www.prolitteris.ch/_next/static/media/logo.258b1ix6h8i7h.svg |
@@ -164,6 +172,7 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | Secretly Distribution | `secretly-distribution.png` | US | official-site: https://secretlydistribution.com/wp-content/themes/secretly-distribution-theme/images/logo.png |
 | SEF | `sef.svg` | TR | official-site: https://www.sef.org.tr/img/logo_11278.svg |
 | SENA | `sena.svg` | NL | official-site: https://sena.nl/images/favicon/favicon.svg |
+| SESAC | `sesac.svg` | US | wikimedia: https://upload.wikimedia.org/wikipedia/commons/9/9b/SESAC_logo.svg |
 | SGACEDOM | `sgacedom.png` | DO | official-site: https://sgacedom.org/wp-content/uploads/2024/06/cropped-favicon-sgacedom-270x270.png |
 | SGAE | `sgae.svg` | ES | official-site: https://www.sgae.es/wp-content/themes/sgae/images/logo-sgae-2025_1.svg |
 | SIAE | `siae.svg` | IT | official-site: https://www.siae.it/images/siaelogoblu.svg |
@@ -180,7 +189,9 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | SPA | `spa.png` | PT | official-site: https://www.spautores.pt/wp-content/uploads/2021/09/spa-logo.png |
 | SPAC | `spac.png` | PA | official-app-icon: https://www.spac.org.pa/wp-content/uploads/fbrfg/apple-touch-icon.png |
 | SPEDIDAM | `spedidam.png` | FR | official-site: https://www.spedidam.fr/favicon.png |
+| SUISA | `suisa.svg` | CH | wikimedia: https://upload.wikimedia.org/wikipedia/commons/8/8a/Suisa_Logo.svg |
 | Suissimage | `suissimage.svg` | CH | official-site: https://www.suissimage.ch/wp-content/uploads/2023/05/suissimage_logo_RGB-blau_neu.svg |
+| Symphonic Distribution | `symphonic.svg` | US | wikimedia: https://upload.wikimedia.org/wikipedia/commons/f/f0/Symphonic_Logo.svg |
 | Taihe Music Group | `taihe.png` | CN | official-site: https://www.taihemusic.cn/static/images/taihe-logo-1.png |
 | TAKWENE | `takwene.png` | — | official-app-icon: https://www.takwene.com/Assets/img/apple-touch-icon3.png |
 | TEOSTO | `teosto.png` | FI | official-app-icon: https://www.teosto.fi/wp-content/themes/teosto/apple-touch-icon.png |
@@ -210,7 +221,6 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 
 | Empresa | key | Motivo |
 |---|---|---|
-| [PIAS] | `pias` | pias.com responde 403 a cualquier cliente automatizado; sin fuente alternativa. |
 | ACCS | `accs` | Sin sitio oficial localizable. |
 | ACDAM | `acdam` | Sin sitio oficial localizable. |
 | ADA | `ada` | El sitio responde 403 a descargas automatizadas (no se eludio). Favicon visible en navegador: https://www.ada-music.com/sites/g/files/g2000017381/files/favicon_ |
@@ -221,7 +231,6 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | AKKA-LAA | `akka-laa` | Solo existe logo en blanco sobre transparente (invisible sobre fondo claro); favicon 16 px. |
 | Alamo Records | `alamo` | alamorecords.com redirige a HugeDomains (dominio a la venta); la empresa no tiene sitio activo. |
 | ALBAUTOR | `albautor` | Sitio sin respuesta. |
-| ALCS | `alcs` | Solo logo 92x112 (menor a 256 px). |
 | AMAR | `amar` | Sitio sin respuesta. |
 | Ampsuite | `ampsuite` | ampsuite.com redirige a greenroom.beatport.com (Ampsuite fue absorbida por Beatport); el unico logo disponible es de Beatport, no de ampsuite. |
 | AMRA | `amra` | Solo favicon 160 px. |
@@ -231,7 +240,6 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | APA | `apa` | Sitio bloquea clientes automaticos (406). |
 | APG-Japan | `apg-japan` | Sitio bloquea clientes automaticos. |
 | APSAV | `apsav` | Sitio sin respuesta util (bloquea). |
-| ARGENTORES | `argentores` | Sitio tras Cloudflare; no hay logo en Commons. |
 | Artlist | `artlist` | Sitio bloquea (403); SVG en Commons bloqueado. |
 | ASC | `asc` | No identificada con certeza; sin sitio oficial localizable. |
 | ASCRL | `ascrl` | No identificada con certeza; sin sitio oficial localizable. |
@@ -242,12 +250,10 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | AzDG | `azdg` | Sin sitio oficial localizable. |
 | BBDA | `bbda` | Sin sitio oficial localizable. |
 | BCDA | `bcda` | Sin sitio oficial localizable. |
-| Believe | `believe` | El sitio responde 403 a descargas automatizadas (no se eludio). Logo visible en navegador: https://www.believe.com/wp-content/uploads/2025/11/logo-believe.svg.  |
 | BGDA | `bgda` | Sin sitio oficial localizable. |
 | BIEM | `biem` | Solo favicon.ico. |
 | BMDA | `bmda` | Sin sitio oficial localizable. |
 | BMDAV | `bmdav` | Sin sitio oficial localizable. |
-| BMI | `bmi` | Sitio tras Cloudflare; no se localizo logo en Commons. |
 | Bquate Music | `bquate` | Solo hay un logo de 129x26 y un favicon de 16x16 (muy baja resolucion). |
 | BUBEDRA | `bubedra` | Sin sitio oficial localizable. |
 | BUMDA | `bumda` | Sin sitio oficial localizable. |
@@ -298,7 +304,6 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | IDOL | `idol` | El unico icono accesible mide 135x134 (menos de 180 px); sin SVG ni mayor resolucion. |
 | iGroove | `igroove` | igroove.com esta a la venta (nameagents); empresa sin sitio activo. |
 | INDECOPI | `indecopi` | Sitio no resuelve. |
-| Ingrooves | `ingrooves` | ingrooves.com responde 403 a cualquier cliente automatizado; sin fuente alternativa (Wikimedia API bloqueada por limite de peticiones). |
 | IPOPHL | `ipophil-ph` | Solo en Commons (bloqueado por 429). |
 | IPRS | `iprs` | iprs.org tras Cloudflare. |
 | ISWC (CISAC) | `iswc-cisac` | Logo 288x83. |
@@ -321,10 +326,8 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | NCAC | `ncac-cn` | Sin fuente. |
 | NCIP | `ncip` | ncip.by devuelve 503; no se pudo obtener el logo. |
 | NEWS NV | `news-nv` | newsnv.com redirige a HugeDomains (dominio a la venta). |
-| NexTone | `nextone` | nextone.jp es Aichi Keiki (otra empresa); logo de NexTone en Commons bloqueado por 429. |
 | Nigerian Copyright Commission | `ncc-ng` | Descarga devolvió HTML. |
 | OAZA | `oaza` | oaza.cz es una tienda (Elektroaza), no la sociedad de gestion; sitio oficial no identificado. |
-| OMDA | `omsa` | Commons (OMDA logo june 2015.png) bloqueado por 429; sitio omda.mg no resuelve. |
 | ONDA | `onda` | onda.dz da timeout; Wikimedia solo muestra un Onda Logo no verificado. |
 | ONDA | `onda-do` | Logo 500x110 (<180 de lado menor). |
 | OOA-S | `ooa-s` | Solo hay PNG 180x95 en ooas.cz (resolucion insuficiente para wide). |
@@ -361,7 +364,6 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | SENADI | `senadi` | Solo favicon con escudo de Ecuador. |
 | SENAPI | `senapi` | Sin logo propio. |
 | Sentric Music | `sentric` | Solo favicon.ico. |
-| SESAC | `sesac` | sesac.com devuelve 403 a clientes automaticos. |
 | SIIP | `siip` | siip.uz es una radio (Radio Grand), no la sociedad; sitio oficial no identificado. |
 | SOBODAYCOM | `sobodaycom` | sobodaycom.com devuelve 406; no se obtuvo el logo. |
 | SOMAAP | `somaap` | Sitio oficial no identificado. |
@@ -373,8 +375,6 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | SSA | `ssa` | Solo apple-icon 152x152 en ssa.ch (resolucion insuficiente). |
 | Stem | `stem` | Sitio tras Cloudflare. |
 | STIM | `stim` | Solo hay una imagen OG (webp 1200x899) con fondo, no un logo limpio. |
-| SUISA | `suisa` | Solo apple-touch-icon 152x152 en suisa.ch (resolucion insuficiente). |
-| Symphonic Distribution | `symphonic` | Sitio tras Cloudflare. |
 | Syntax Creative | `syntax-creative` | Solo se hallaron favicon y logo de cabecera; no descargado ni revisado (sin tiempo). Reintentar: https://syntaxcreative.com/wp-content/uploads/2025/07/Syntax-Cr |
 | TALI | `tali` | tali.org.il es otra organizacion (educacion); sitio oficial no identificado. |
 | The MLC | `chatmu-mlc-audit` | Icono oficial en JPG 482x482 convertido a PNG con sips. Key chatmu-mlc-audit = skill de auditoria contra The MLC. |
