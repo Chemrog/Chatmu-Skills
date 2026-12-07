@@ -111,8 +111,8 @@
   "chatmu-dist-ampsuite": {
    "group": "distribution",
    "title": {
-    "en": "ampsuite",
-    "es": "ampsuite"
+    "en": "Ampsuite",
+    "es": "Ampsuite"
    }
   },
   "chatmu-dist-amuse": {
@@ -406,8 +406,8 @@
   "chatmu-dist-gamma": {
    "group": "distribution",
    "title": {
-    "en": "gamma.",
-    "es": "gamma."
+    "en": "Gamma",
+    "es": "Gamma"
    }
   },
   "chatmu-dist-golden-dynamic": {

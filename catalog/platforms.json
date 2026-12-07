@@ -231,7 +231,7 @@
   ]
  },
  "ampsuite": {
-  "name": "ampsuite",
+  "name": "Ampsuite",
   "notes": "ampsuite.com redirige a greenroom.beatport.com (Ampsuite fue absorbida por Beatport); el unico logo disponible es de Beatport, no de ampsuite.",
   "slugs": [
    "chatmu-dist-ampsuite"
@@ -1525,7 +1525,7 @@
   "website": "https://www.gyro.music"
  },
  "gamma": {
-  "name": "gamma.",
+  "name": "Gamma",
   "notes": "gamma.media no resuelve (DNS); gamma.com redirige a otra empresa. Sin fuente fiable.",
   "slugs": [
    "chatmu-dist-gamma"

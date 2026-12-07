@@ -223,7 +223,7 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | ALBAUTOR | `albautor` | Sitio sin respuesta. |
 | ALCS | `alcs` | Solo logo 92x112 (menor a 256 px). |
 | AMAR | `amar` | Sitio sin respuesta. |
-| ampsuite | `ampsuite` | ampsuite.com redirige a greenroom.beatport.com (Ampsuite fue absorbida por Beatport); el unico logo disponible es de Beatport, no de ampsuite. |
+| Ampsuite | `ampsuite` | ampsuite.com redirige a greenroom.beatport.com (Ampsuite fue absorbida por Beatport); el unico logo disponible es de Beatport, no de ampsuite. |
 | AMRA | `amra` | Solo favicon 160 px. |
 | AMUS | `amus` | Solo logos en blanco sobre transparente. |
 | Amuse | `amuse` | Solo hay logo incrustado en JS / imagen promocional (og-image), ningun archivo de logo descargable; favicon 96px. |
@@ -288,7 +288,7 @@ Con logo: **196** · sin logo: **187** (la app muestra un icono genérico).
 | FILSCAP | `filscap` | filscap.com.ph tras Cloudflare/no responde. |
 | Foundation | `foundation` | foundationmusic.co redirige a una pagina "lander" de dominio estacionado; sin sitio activo. |
 | Fundação Biblioteca Nacional (EDA) | `bn-eda` | Solo disponible en Commons (bloqueado por 429). |
-| gamma. | `gamma` | gamma.media no resuelve (DNS); gamma.com redirige a otra empresa. Sin fuente fiable. |
+| Gamma | `gamma` | gamma.media no resuelve (DNS); gamma.com redirige a otra empresa. Sin fuente fiable. |
 | GEDAR | `gedar` | Sin sitio oficial localizable. |
 | GHAMRO | `ghamro` | Sitio no responde. |
 | GMR | `gmr` | gmrmusic.com tras Cloudflare. |
