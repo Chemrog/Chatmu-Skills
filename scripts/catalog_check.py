@@ -61,6 +61,14 @@ def main():
                 errors.append(f"{slug}: falta el nombre en {lang}")
             elif SLUG_LIKE.match(v) or "chatmu" in v.lower():
                 errors.append(f"{slug}: nombre «{v}» parece técnico o dice Chatmu")
+        d = e.get("description")
+        if d is not None:
+            for lang in ("es", "en"):
+                v = (d.get(lang) or "").strip() if isinstance(d, dict) else ""
+                if not v or len(v) > 140:
+                    errors.append(f"{slug}: descripción {lang} vacía o de más de 140 caracteres")
+        if not isinstance(e.get("priority"), int):
+            errors.append(f"{slug}: falta priority (corre scripts/catalog_build.py)")
         icon = e.get("icon")
         if not icon:
             warns.append(f"{slug}: sin icono (se verá el genérico)")
@@ -84,6 +92,9 @@ def main():
                 errors.append(f"{icon}: no es PNG")
             elif max(s) < 96:
                 errors.append(f"{icon}: {s[0]}x{s[1]} px, mínimo 96 de lado mayor")
+    feat = sorted((e["featured"], s) for s, e in cat.items() if e.get("featured"))
+    if len(feat) > 8 or len({n for n, _ in feat}) != len(feat):
+        errors.append(f"destacadas: {len(feat)} (máximo 8, sin posiciones repetidas)")
     for w in warns[:20]:
         print("aviso:", w)
     if len(warns) > 20:

@@ -5,6 +5,8 @@ Fuentes, todas en este repo:
   catalog/own-skills.tsv       skills propias: nombre ES/EN, grupo y glifo de Lucide (o @logo para una plataforma)
   catalog/platforms.json       empresas: nombre oficial, país, archivo de logo en assets/logos/ y su fuente
   catalog/platform-titles.tsv  nombres con acción para skills de una plataforma que hacen algo concreto
+  catalog/own-descriptions.tsv descripción corta ES/EN de las skills propias (la del SKILL.md suele estar en inglés)
+  catalog/ranking.json         Destacados y las principales de cada grupo (orden)
 Uso:  python3 scripts/catalog_build.py [--icons]   (--icons vuelve a bajar los glifos de Lucide y regenera assets/icons)
 Después: python3 scripts/catalog_check.py
 """
@@ -33,6 +35,50 @@ def platform_key(slug):
     return k
 
 
+# Región para ordenar dentro de cada grupo: EE. UU., México, resto de América, España, resto del mundo.
+AMERICAS = set("AR BO BR CA CL CO CR CU DO EC SV GT HN JM MX NI PA PY PE PR UY VE BB TT LC BS BZ GY SR HT".split())
+TOP_BASE, REGION_BASE, NO_ICON = 1, 100, 1000
+
+
+def region_tier(country):
+    if country == "US":
+        return 0
+    if country == "MX":
+        return 1
+    if country in AMERICAS:
+        return 2
+    if country == "ES":
+        return 3
+    return 4
+
+
+def platform_desc(group, name):
+    """Descripción corta de una skill de plataforma sin nombre de acción (las de acción la traen del SKILL.md)."""
+    return {
+        "distribution": (f"Sube tu música a {name} desde tu navegador", f"Release your music on {name} from your browser"),
+        "societies": (f"Registra tus obras en {name} para cobrar tus derechos de autor",
+                      f"Register your works with {name} to collect your royalties"),
+        "registries": (f"Registra tus obras en {name}", f"Register your works with {name}"),
+        "royalties": (f"Cobra tus regalías con {name}", f"Collect your royalties with {name}"),
+    }.get(group)
+
+
+def apply_ranking(out, ranking):
+    featured = ranking.get("featured", [])
+    top = ranking.get("top", {})
+    for slug, e in out.items():
+        lst = top.get(e.get("group"), [])
+        if slug in lst:
+            pr = TOP_BASE + lst.index(slug)
+        else:
+            pr = REGION_BASE + region_tier(e.get("country")) * 100
+        if not e.get("icon"):
+            pr += NO_ICON
+        e["priority"] = pr
+        if slug in featured:
+            e["featured"] = featured.index(slug) + 1
+
+
 def skill_dirs():
     return sorted(d for d in os.listdir(ROOT) if d.startswith("chatmu-") and os.path.isfile(os.path.join(ROOT, d, "SKILL.md")))
 
@@ -51,6 +97,8 @@ def main():
     platforms = json.load(open(os.path.join(CAT, "platforms.json"), encoding="utf-8"))
     own = {r[0]: r for r in tsv("own-skills.tsv")}
     titled = {r[0]: r for r in tsv("platform-titles.tsv")}
+    descs = {r[0]: r for r in tsv("own-descriptions.tsv")}
+    ranking = json.load(open(os.path.join(CAT, "ranking.json"), encoding="utf-8"))
     # Las skills de las ramas sin fusionar también llevan entrada: al fusionarse ya salen bien.
     slugs = set(skill_dirs()) | set(own) | set(titled) | {s for p in platforms.values() for s in p.get("slugs", [])}
     out = {}
@@ -72,6 +120,8 @@ def main():
                         svg = r.read().decode("utf-8")
                     os.makedirs(os.path.dirname(path), exist_ok=True)
                     open(path, "w").write(own_icon_svg(svg, GROUP_COLOR[group]))
+            if slug in descs:
+                e["description"] = {"es": descs[slug][1], "en": descs[slug][2]}
             out[slug] = e
             continue
         group = next((g for pre, g in PREFIX_GROUP if slug.startswith(pre)), None)
@@ -94,7 +144,16 @@ def main():
             e["icon"] = "assets/logos/" + p["file"]
             if p.get("bg") == "dark":
                 e["iconBg"] = "dark"
+        if slug in descs:
+            e["description"] = {"es": descs[slug][1], "en": descs[slug][2]}
+        elif slug not in titled and name and platform_desc(group, name):
+            es, en = platform_desc(group, name)
+            e["description"] = {"es": es, "en": en}
         out[slug] = e
+    missing = [s for s in ranking.get("featured", []) + [x for l in ranking.get("top", {}).values() for x in l] if s not in out]
+    if missing:
+        sys.exit(f"ranking.json nombra skills que no existen: {', '.join(missing)}")
+    apply_ranking(out, ranking)
     json.dump({"version": 1, "skills": out}, open(os.path.join(CAT, "skills.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1, sort_keys=True)
     write_logos_md(platforms)

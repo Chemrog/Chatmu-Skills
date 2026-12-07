@@ -108,6 +108,7 @@
   "website": "https://www.adami.fr"
  },
  "adrev": {
+  "country": "US",
   "name": "AdRev",
   "notes": "Sitio bloquea (406).",
   "slugs": [
@@ -261,11 +262,13 @@
  },
  "amuse": {
   "country": "SE",
+  "file": "amuse.png",
   "name": "Amuse",
-  "notes": "Solo hay logo incrustado en JS / imagen promocional (og-image), ningun archivo de logo descargable; favicon 96px.",
   "slugs": [
    "chatmu-dist-amuse"
   ],
+  "source": "https://commons.wikimedia.org/wiki/File:Amuse.png",
+  "sourceType": "wikimedia-commons (CC BY-SA 4.0, icono de la app)",
   "website": "https://www.amuse.io"
  },
  "anco": {
@@ -461,6 +464,7 @@
   "website": "https://atn.cl"
  },
  "audiam": {
+  "country": "US",
   "name": "Audiam",
   "notes": "Sitio bloquea (403).",
   "slugs": [
@@ -730,7 +734,7 @@
   "website": "https://www.bunka.go.jp"
  },
  "burida": {
-  "country": "]",
+  "country": "CI",
   "name": "BURIDA",
   "notes": "No se encontró sitio oficial.",
   "slugs": [
@@ -738,7 +742,7 @@
   ]
  },
  "capasso": {
-  "country": "]",
+  "country": "ZA",
   "file": "capasso.png",
   "name": "CAPASSO",
   "notes": "Logotipo del encabezado; solo existe como WebP de 214x32 px, convertido a PNG (resolución baja).",
@@ -750,7 +754,7 @@
   "website": "https://www.capasso.co.za"
  },
  "carcc": {
-  "country": "]",
+  "country": "CA",
   "name": "CARCC",
   "notes": "Opera como Copyright Visual Arts; carcc.ca no responde y carfac.ca (matriz) tiene otro logo.",
   "slugs": [
@@ -770,7 +774,7 @@
   "website": "https://cargo-independent.co.uk"
  },
  "cash": {
-  "country": "]",
+  "country": "HK",
   "file": "cash.png",
   "name": "CASH",
   "notes": "Logotipo del encabezado con lema.",
@@ -853,7 +857,7 @@
   "website": "https://ised-isde.canada.ca"
  },
  "cmrra": {
-  "country": "]",
+  "country": "CA",
   "file": "cmrra.png",
   "name": "CMRRA",
   "notes": "Wikimedia Commons (290x68, baja resolución); el sitio oficial está tras Cloudflare. Puede ser una versión anterior del logo.",
@@ -866,7 +870,7 @@
   "website": "https://www.cmrra.ca"
  },
  "compass": {
-  "country": "]",
+  "country": "SG",
   "file": "compass.png",
   "name": "COMPASS",
   "notes": "146x143 px (baja resolución); no hay versión mayor en el sitio.",
@@ -878,7 +882,7 @@
   "website": "https://www.compass.org.sg"
  },
  "copyright-agency": {
-  "country": "]",
+  "country": "AU",
   "file": "copyright-agency.png",
   "name": "Copyright Agency",
   "notes": "Única fuente es JPG 900x104 (convertido a PNG, fondo blanco).",
@@ -899,7 +903,7 @@
   "website": "https://copyright.gov.in"
  },
  "copyswede": {
-  "country": "]",
+  "country": "SE",
   "file": "copyswede.png",
   "name": "Copyswede",
   "notes": "Icono del sitio 192x192 (entre 180 y 255 px).",
@@ -911,7 +915,7 @@
   "website": "https://www.copyswede.se"
  },
  "cosbots": {
-  "country": "]",
+  "country": "BW",
   "file": "cosbots.png",
   "name": "COSBOTS",
   "notes": "Logotipo del encabezado.",
@@ -923,7 +927,7 @@
   "website": "https://cosbots.co.bw"
  },
  "coscap": {
-  "country": "]",
+  "country": "BB",
   "name": "COSCAP",
   "notes": "coscap.org tras Cloudflare.",
   "slugs": [
@@ -931,7 +935,7 @@
   ]
  },
  "cosoma": {
-  "country": "]",
+  "country": "MW",
   "name": "COSOMA",
   "notes": "cosoma.mw tras Cloudflare.",
   "slugs": [
@@ -939,7 +943,7 @@
   ]
  },
  "cosota": {
-  "country": "]",
+  "country": "TZ",
   "file": "cosota.png",
   "name": "COSOTA",
   "notes": "Logotipo del sitio oficial (Oficina de Derechos de Autor de Tanzania).",
@@ -951,7 +955,7 @@
   "website": "https://www.cosota.go.tz"
  },
  "cott": {
-  "country": "]",
+  "country": "TT",
   "file": "cott.png",
   "name": "COTT",
   "notes": "Icono 512x512 del sitio (Copyright Music Organisation of Trinidad and Tobago).",
@@ -971,7 +975,7 @@
   ]
  },
  "cpsn": {
-  "country": "]",
+  "country": "NP",
   "name": "CPSN",
   "notes": "Sin sitio oficial localizable.",
   "slugs": [
@@ -979,7 +983,7 @@
   ]
  },
  "creaimagen": {
-  "country": "]",
+  "country": "CL",
   "file": "creaimagen.png",
   "name": "Creaimagen",
   "notes": "Logotipo del encabezado (1003x171).",
@@ -1003,7 +1007,7 @@
   "website": "https://createmusicgroup.com"
  },
  "crsea": {
-  "country": "]",
+  "country": "RU",
   "name": "CRSEA",
   "notes": "Sin sitio oficial localizable.",
   "slugs": [
@@ -1011,7 +1015,7 @@
   ]
  },
  "cscs": {
-  "country": "]",
+  "country": "CA",
   "name": "CSCS",
   "notes": "Canadian Screenwriters Collection Society: wgc.ca tras Cloudflare; cscs.ca es otra organización.",
   "slugs": [
@@ -1019,7 +1023,7 @@
   ]
  },
  "dac-ar": {
-  "country": "]",
+  "country": "AR",
   "file": "dac-ar.svg",
   "name": "DAC",
   "notes": "Directores Argentinos Cinematográficos.",
@@ -1031,7 +1035,7 @@
   "website": "https://www.dac.org.ar"
  },
  "dacin": {
-  "country": "]",
+  "country": "RO",
   "name": "DACIN",
   "notes": "Sitio no responde.",
   "slugs": [
@@ -1039,7 +1043,7 @@
   ]
  },
  "dacs": {
-  "country": "]",
+  "country": "GB",
   "name": "DACS",
   "notes": "dacs.org.uk tras Cloudflare; los archivos de Commons encontrados son de otras entidades.",
   "slugs": [
@@ -1047,7 +1051,7 @@
   ]
  },
  "dama": {
-  "country": "]",
+  "country": "ES",
   "file": "dama.svg",
   "name": "DAMA",
   "notes": "Icono (favicon SVG) del sitio; el logotipo completo solo está en versión blanca.",
@@ -1059,7 +1063,7 @@
   "website": "https://www.damautor.es"
  },
  "dasc": {
-  "country": "]",
+  "country": "CO",
   "name": "DASC",
   "notes": "Sitio dasc.co no verificado como la entidad y su logo es blanco/transparente.",
   "slugs": [
@@ -1067,7 +1071,7 @@
   ]
  },
  "dcba": {
-  "country": "]",
+  "country": "BR",
   "name": "DCBA",
   "notes": "Sin sitio oficial localizable.",
   "slugs": [
@@ -1075,7 +1079,7 @@
   ]
  },
  "deganx": {
-  "country": "]",
+  "country": "NZ",
   "file": "deganx.png",
   "name": "DEG (Directors & Editors Guild of Aotearoa NZ)",
   "notes": "Clave deganx = DEGANZ; sitio deg.nz, icono oficial 512x512.",
@@ -1087,7 +1091,7 @@
   "website": "https://www.deg.nz"
  },
  "dgj": {
-  "country": "]",
+  "country": "JP",
   "file": "dgj.png",
   "name": "DGJ (Directors Guild of Japan)",
   "notes": "Emblema del encabezado, 600x136.",
@@ -1099,7 +1103,7 @@
   "website": "https://www.dgj.or.jp"
  },
  "dgk": {
-  "country": "]",
+  "country": "KR",
   "file": "dgk.svg",
   "name": "DGK (Directors Guild of Korea)",
   "slugs": [
@@ -1110,7 +1114,7 @@
   "website": "https://www.dgk.or.kr"
  },
  "dhfa": {
-  "country": "]",
+  "country": "HR",
   "file": "dhfa.png",
   "name": "DHFR (Društvo hrvatskih filmskih redatelja)",
   "notes": "Clave dhfa pero la sociedad se llama DHFR en su sitio; icono 192x192. Verificar que sea la entidad correcta.",
@@ -1134,7 +1138,7 @@
   "website": "https://digdis.de"
  },
  "dilia": {
-  "country": "]",
+  "country": "CZ",
   "name": "DILIA",
   "notes": "Logo no accesible (SVG en línea / favicon vacío).",
   "slugs": [
@@ -1150,7 +1154,7 @@
   ]
  },
  "directores-mx": {
-  "country": "]",
+  "country": "MX",
   "name": "DIRECTORES-MX",
   "notes": "Sin sitio oficial localizable.",
   "slugs": [
@@ -1158,7 +1162,7 @@
   ]
  },
  "directors-uk": {
-  "country": "]",
+  "country": "GB",
   "name": "DIRECTORS-UK",
   "notes": "Logo del encabezado solo en SVG en línea/no accesible.",
   "slugs": [
@@ -1237,6 +1241,7 @@
   "website": "https://downtownmusic.com"
  },
  "downtown-publishing": {
+  "country": "US",
   "name": "Downtown Music Publishing",
   "notes": "Sin logo utilizable (og jpg).",
   "slugs": [
@@ -1264,7 +1269,7 @@
   "website": "https://www.dpma.de"
  },
  "drcc": {
-  "country": "]",
+  "country": "CA",
   "name": "DRCC",
   "notes": "drcc.ca resultó ser otra organización.",
   "slugs": [
@@ -1294,7 +1299,7 @@
   "website": "https://dvpperdigital.com"
  },
  "dyga": {
-  "country": "]",
+  "country": "CL",
   "file": "dyga.png",
   "name": "DYGA Chile",
   "notes": "Fuente WebP 500x300 convertida a PNG.",
@@ -1306,7 +1311,7 @@
   "website": "https://dygachile.cl"
  },
  "eau": {
-  "country": "]",
+  "country": "EE",
   "file": "eau.svg",
   "name": "EAU (Eesti Autorite Ühing)",
   "slugs": [
@@ -1317,7 +1322,7 @@
   "website": "https://eau.org"
  },
  "ecco": {
-  "country": "]",
+  "country": "LC",
   "name": "ECCO",
   "notes": "Sin sitio oficial localizable.",
   "slugs": [
@@ -1325,7 +1330,7 @@
   ]
  },
  "edem": {
-  "country": "]",
+  "country": "GR",
   "name": "EDEM",
   "notes": "edem.gr no es el sitio de la entidad.",
   "slugs": [
@@ -1333,7 +1338,7 @@
   ]
  },
  "ekki": {
-  "country": "]",
+  "country": "ES",
   "name": "EKKI",
   "notes": "ekki.es es una tienda de muebles; entidad no identificada.",
   "slugs": [
@@ -1353,7 +1358,7 @@
   "website": "https://empi.re"
  },
  "emra": {
-  "country": "]",
+  "country": "AE",
   "name": "EMRA",
   "notes": "emra.ae es otra empresa; entidad no identificada.",
   "slugs": [
@@ -1418,6 +1423,7 @@
   "website": "https://farolatino.com"
  },
  "featurefm": {
+  "country": "US",
   "file": "featurefm.svg",
   "name": "feature.fm",
   "notes": "Favicon SVG oficial (símbolo de feature.fm).",
@@ -1446,7 +1452,7 @@
   "website": "https://www.feiyr.com"
  },
  "fil-mjus": {
-  "country": "]",
+  "country": "HU",
   "file": "fil-mjus.svg",
   "name": "FilmJUS",
   "slugs": [
@@ -1457,7 +1463,7 @@
   "website": "https://www.filmjus.hu"
  },
  "filmautor": {
-  "country": "]",
+  "country": "BG",
   "name": "FILMAUTOR",
   "notes": "Sitio no localizable.",
   "slugs": [
@@ -1465,7 +1471,7 @@
   ]
  },
  "filscap": {
-  "country": "]",
+  "country": "PH",
   "name": "FILSCAP",
   "notes": "filscap.com.ph tras Cloudflare/no responde.",
   "slugs": [
@@ -1545,7 +1551,7 @@
   "website": "https://www.gamma.media"
  },
  "gedar": {
-  "country": "]",
+  "country": "BR",
   "name": "GEDAR",
   "notes": "Sin sitio oficial localizable.",
   "slugs": [
@@ -1553,7 +1559,7 @@
   ]
  },
  "gema": {
-  "country": "]",
+  "country": "DE",
   "file": "gema.png",
   "name": "GEMA",
   "notes": "Icono oficial 196x196.",
@@ -1565,7 +1571,7 @@
   "website": "https://www.gema.de"
  },
  "gestor": {
-  "country": "]",
+  "country": "CZ",
   "file": "gestor.svg",
   "name": "GESTOR",
   "notes": "Símbolo del sitio (versión solo isotipo).",
@@ -1577,7 +1583,7 @@
   "website": "https://www.gestor.cz"
  },
  "ghamro": {
-  "country": "]",
+  "country": "GH",
   "name": "GHAMRO",
   "notes": "Sitio no responde.",
   "slugs": [
@@ -1585,7 +1591,7 @@
   ]
  },
  "gmr": {
-  "country": "]",
+  "country": "US",
   "name": "GMR",
   "notes": "gmrmusic.com tras Cloudflare.",
   "slugs": [
@@ -1604,7 +1610,7 @@
   "website": "https://www.gdeasia.com"
  },
  "gvl": {
-  "country": "]",
+  "country": "DE",
   "file": "gvl.png",
   "name": "GVL",
   "notes": "152x152 px (baja resolución); no hay versión mayor.",
@@ -1617,7 +1623,7 @@
   "website": "https://www.gvl.de"
  },
  "hds": {
-  "country": "]",
+  "country": "HR",
   "file": "hds.svg",
   "name": "HDS-ZAMP",
   "slugs": [
@@ -1637,7 +1643,7 @@
   "website": "https://horusmusic.com"
  },
  "hungart": {
-  "country": "]",
+  "country": "HU",
   "name": "HUNGART",
   "notes": "hungart.hu es una empresa de transporte de arte, no la sociedad.",
   "slugs": [
@@ -1645,7 +1651,7 @@
   ]
  },
  "iaf": {
-  "country": "]",
+  "country": "GB",
   "name": "IAF",
   "notes": "Sin sitio oficial localizable.",
   "slugs": [
@@ -1653,6 +1659,7 @@
   ]
  },
  "identifyy": {
+  "country": "US",
   "file": "identifyy.png",
   "name": "Identifyy",
   "notes": "Servido como WebP; convertido a PNG con sips.",
@@ -1693,7 +1700,7 @@
   "website": "https://igroove.com"
  },
  "imro": {
-  "country": "]",
+  "country": "IE",
   "file": "imro.svg",
   "name": "IMRO",
   "slugs": [
@@ -1810,7 +1817,7 @@
   "website": "https://www.ipophil.gov.ph"
  },
  "iprs": {
-  "country": "]",
+  "country": "IN",
   "name": "IPRS",
   "notes": "iprs.org tras Cloudflare.",
   "slugs": [
@@ -1825,7 +1832,7 @@
   ]
  },
  "jacap": {
-  "country": "]",
+  "country": "JM",
   "name": "JACAP",
   "notes": "jacap.com tras Cloudflare.",
   "slugs": [
@@ -1833,7 +1840,7 @@
   ]
  },
  "jaspar": {
-  "country": "]",
+  "country": "JP",
   "file": "jaspar.png",
   "name": "JASPAR",
   "notes": "Icono del sitio 300x300.",
@@ -1845,7 +1852,7 @@
   "website": "https://jaspar.or.jp"
  },
  "jasrac": {
-  "country": "]",
+  "country": "JP",
   "file": "jasrac.svg",
   "name": "JASRAC",
   "slugs": [
@@ -1868,7 +1875,7 @@
   "website": "https://k7.com"
  },
  "kazak": {
-  "country": "]",
+  "country": "KZ",
   "name": "KAZAK",
   "notes": "Sitio solo con JS; sin logo accesible.",
   "slugs": [
@@ -1896,6 +1903,7 @@
   ]
  },
  "kobalt": {
+  "country": "GB",
   "name": "Kobalt",
   "notes": "Sitio bloquea (403).",
   "slugs": [
@@ -1903,7 +1911,7 @@
   ]
  },
  "koda": {
-  "country": "]",
+  "country": "DK",
   "name": "KODA",
   "notes": "El logo del encabezado (MenuKodaLogo.png) devuelve HTML al descargar; sin otra fuente.",
   "slugs": [
@@ -1911,7 +1919,7 @@
   ]
  },
  "kolaa": {
-  "country": "]",
+  "country": "KR",
   "name": "KOLAA",
   "notes": "Sitio no responde.",
   "slugs": [
@@ -1919,7 +1927,7 @@
   ]
  },
  "komca": {
-  "country": "]",
+  "country": "KR",
   "name": "KOMCA",
   "notes": "Sitio solo con JS; sin logo accesible.",
   "slugs": [
@@ -1939,7 +1947,7 @@
   "website": "https://kontornewmedia.com"
  },
  "kopiosto": {
-  "country": "]",
+  "country": "FI",
   "file": "kopiosto.svg",
   "name": "Kopiosto",
   "slugs": [
@@ -1950,7 +1958,7 @@
   "website": "https://www.kopiosto.fi"
  },
  "koscap": {
-  "country": "]",
+  "country": "KR",
   "file": "koscap.png",
   "name": "KOSCAP",
   "notes": "Favicon 112x117 (baja resolución, no hay otra fuente).",
@@ -1962,7 +1970,7 @@
   "website": "https://www.koscap.or.kr"
  },
  "ktrwa": {
-  "country": "]",
+  "country": "KR",
   "file": "ktrwa.png",
   "name": "KTRWA",
   "notes": "213x38 px (baja resolución).",
@@ -1986,7 +1994,7 @@
   "website": "https://kudosrecords.co.uk"
  },
  "kuvasto": {
-  "country": "]",
+  "country": "FI",
   "file": "kuvasto.svg",
   "name": "Kuvasto",
   "slugs": [
@@ -2031,7 +2039,7 @@
   "website": "https://www.landr.com"
  },
  "latga": {
-  "country": "]",
+  "country": "LT",
   "file": "latga.svg",
   "name": "LATGA",
   "slugs": [
@@ -2042,7 +2050,7 @@
   "website": "https://www.latga.lt"
  },
  "lescosaa": {
-  "country": "]",
+  "country": "LS",
   "file": "lescosaa.png",
   "name": "LESCOSAA",
   "slugs": [
@@ -2053,7 +2061,7 @@
   "website": "https://lescosaa.org.ls"
  },
  "lira": {
-  "country": "]",
+  "country": "NL",
   "file": "lira.png",
   "name": "Lira",
   "notes": "Icono 192x192.",
@@ -2065,7 +2073,7 @@
   "website": "https://www.lira.nl"
  },
  "lita": {
-  "country": "]",
+  "country": "SK",
   "file": "lita.png",
   "name": "LITA",
   "notes": "Descargado como WebP 314x248 y convertido a PNG.",
@@ -2077,7 +2085,7 @@
   "website": "https://www.lita.sk"
  },
  "literar-mechana": {
-  "country": "]",
+  "country": "AT",
   "file": "literar-mechana.png",
   "name": "Literar-Mechana",
   "notes": "Única fuente es JPG 350x118 (convertido a PNG, baja resolución).",
@@ -2089,7 +2097,7 @@
   "website": "https://www.literar.at"
  },
  "macp": {
-  "country": "]",
+  "country": "MY",
   "file": "macp.png",
   "name": "MACP",
   "notes": "250x76 px (baja resolución).",
@@ -2113,7 +2121,7 @@
   "website": "https://www.marmosetmusic.com"
  },
  "masa": {
-  "country": "]",
+  "country": "MU",
   "file": "masa.svg",
   "name": "MASA",
   "notes": "Favicon SVG del portal.",
@@ -2125,7 +2133,7 @@
   "website": "https://www.masa.mu"
  },
  "mcps": {
-  "country": "]",
+  "country": "GB",
   "file": "mcps.png",
   "name": "MCPS (PRS for Music)",
   "notes": "MCPS opera dentro de PRS for Music y comparte su sitio; se usa el logo de PRS for Music (199x148).",
@@ -2138,7 +2146,7 @@
   "website": "https://www.prsformusic.com"
  },
  "mcsc": {
-  "country": "]",
+  "country": "CN",
   "file": "mcsc.png",
   "name": "MCSC",
   "notes": "422x88 px.",
@@ -2150,7 +2158,7 @@
   "website": "https://www.mcsc.com.cn"
  },
  "mcsk": {
-  "country": "]",
+  "country": "KE",
   "name": "MCSK",
   "notes": "El dominio mcsk.or.ke sirve contenido ajeno (casino); no es fiable.",
   "slugs": [
@@ -2158,7 +2166,7 @@
   ]
  },
  "mct": {
-  "country": "]",
+  "country": "TH",
   "name": "MCT",
   "notes": "mct.or.th no responde; mct.co.th es otra empresa.",
   "slugs": [
@@ -2166,7 +2174,7 @@
   ]
  },
  "mesam": {
-  "country": "]",
+  "country": "TR",
   "name": "MESAM",
   "notes": "Solo hay un PNG blanco sobre transparente 141x40.",
   "slugs": [
@@ -2194,7 +2202,7 @@
   "website": "https://www.mogul.com"
  },
  "mrcsn": {
-  "country": "]",
+  "country": "NP",
   "file": "mrcsn.png",
   "name": "MRCSN",
   "notes": "Music Royalty Collection Society Nepal.",
@@ -2206,7 +2214,7 @@
   "website": "https://www.mrcsn.org"
  },
  "mrights": {
-  "country": "]",
+  "country": "IT",
   "file": "mrights.png",
   "name": "MRIGHTS",
   "notes": "Apple-touch-icon 180x180.",
@@ -2218,7 +2226,7 @@
   "website": "https://www.mrights.it"
  },
  "msg": {
-  "country": "]",
+  "country": "TR",
   "name": "MSG",
   "notes": "msg.org.tr tras Cloudflare.",
   "slugs": [
@@ -2660,6 +2668,7 @@
   "website": "https://www.republicofmusic.net"
  },
  "reservoir": {
+  "country": "US",
   "name": "Reservoir",
   "notes": "Solo PNG 207x128 / icono blanco.",
   "slugs": [
@@ -2668,6 +2677,7 @@
  },
  "revelator": {
   "bg": "dark",
+  "country": "US",
   "file": "revelator.svg",
   "name": "Revelator",
   "notes": "Logotipo SVG blanco (pensado para fondo oscuro).",
@@ -3092,6 +3102,7 @@
   ]
  },
  "sentric": {
+  "country": "GB",
   "name": "Sentric Music",
   "notes": "Solo favicon.ico.",
   "slugs": [
@@ -3230,6 +3241,7 @@
   ]
  },
  "songtradr": {
+  "country": "US",
   "file": "songtradr.png",
   "name": "Songtradr",
   "notes": "Icono 192x192.",
@@ -3241,6 +3253,7 @@
   "website": "https://www.songtradr.com"
  },
  "songtradr-sync": {
+  "country": "US",
   "name": "Songtradr",
   "notes": "Solo icono sin acceso.",
   "slugs": [
@@ -3248,6 +3261,7 @@
   ]
  },
  "songtrust": {
+  "country": "US",
   "file": "songtrust.png",
   "name": "Songtrust",
   "notes": "Icono (favicon) oficial del sitio, 975 px.",
@@ -3283,11 +3297,13 @@
  },
  "soundexchange": {
   "country": "US",
+  "file": "soundexchange.svg",
   "name": "SoundExchange",
-  "notes": "Sitio bloquea (403).",
   "slugs": [
    "chatmu-royalty-soundexchange"
-  ]
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:SoundExchange_logo.svg",
+  "sourceType": "wikimedia-commons (dominio público)"
  },
  "soundon": {
   "file": "soundon.png",
@@ -3301,6 +3317,7 @@
   "website": "https://www.soundon.global"
  },
  "soundrop": {
+  "country": "US",
   "name": "Soundrop",
   "notes": "Sitio tras Cloudflare (bloqueado); Commons solo tiene un icono de otra app. Sin logo fiable.",
   "slugs": [
@@ -3372,6 +3389,7 @@
   "website": "https://ssa.ch"
  },
  "stem": {
+  "country": "US",
   "name": "Stem",
   "notes": "Sitio tras Cloudflare.",
   "slugs": [
@@ -3499,6 +3517,7 @@
   "website": "https://www.themlc.com"
  },
  "the-orchard": {
+  "country": "US",
   "file": "the-orchard.svg",
   "name": "The Orchard",
   "slugs": [
@@ -3521,6 +3540,7 @@
   "website": "https://www.tono.no"
  },
  "toolost": {
+  "country": "US",
   "name": "Too Lost",
   "notes": "Sitio tras Cloudflare.",
   "slugs": [
@@ -3529,6 +3549,7 @@
   "website": "https://toolost.com"
  },
  "tunecore": {
+  "country": "US",
   "file": "tunecore.svg",
   "name": "TuneCore",
   "notes": "El logo del sitio oficial es la version blanca; se uso la version de Commons.",
@@ -3552,6 +3573,7 @@
   "website": "https://www.tunecore.co.jp"
  },
  "tunecore-publishing": {
+  "country": "US",
   "name": "TuneCore Publishing",
   "notes": "SVG oficial es blanco (invisible sobre claro).",
   "slugs": [
@@ -3720,6 +3742,7 @@
   "website": "https://www.vieent.com"
  },
  "virgin-music": {
+  "country": "US",
   "file": "virgin-music.svg",
   "name": "Virgin Music Group",
   "notes": "Logo de Commons (Virgin Music Group.svg).",
@@ -3816,6 +3839,7 @@
   "website": "https://xelon.com"
  },
  "youtube-cms": {
+  "country": "US",
   "file": "youtube-cms.svg",
   "name": "YouTube",
   "notes": "fill=#FF0000 (hex oficial de Simple Icons).",

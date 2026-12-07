@@ -1,0 +1,39 @@
+{
+ "_comment": "Orden de Habilidades. 'featured' = sección Destacados (en este orden). 'top' = las principales de cada grupo, en este orden; el resto va por región (EE. UU., México, resto de América, España, resto del mundo) y luego por nombre. Las que no tienen icono van siempre al final. Lo aplica scripts/catalog_build.py en el campo priority (menor = antes).",
+ "featured": [
+  "chatmu-dist-distrokid",
+  "chatmu-dist-ditto",
+  "chatmu-pro-bmi",
+  "chatmu-royalty-the-mlc",
+  "chatmu-artist-report",
+  "chatmu-release"
+ ],
+ "top": {
+  "distribution": [
+   "chatmu-dist-distrokid", "chatmu-dist-tunecore", "chatmu-dist-cdbaby", "chatmu-dist-ditto",
+   "chatmu-dist-onerpm", "chatmu-dist-believe", "chatmu-dist-the-orchard", "chatmu-dist-unitedmasters",
+   "chatmu-dist-empire", "chatmu-dist-symphonic", "chatmu-dist-virgin-music", "chatmu-dist-amuse",
+   "chatmu-dist-routenote", "chatmu-dist-fuga", "chatmu-dist-stem", "chatmu-dist-vydia"
+  ],
+  "societies": [
+   "chatmu-pro-ascap", "chatmu-pro-bmi", "chatmu-pro-sesac", "chatmu-pro-sacm", "chatmu-pro-sgae",
+   "chatmu-pro-prs", "chatmu-pro-socan", "chatmu-pro-sadaic", "chatmu-pro-sayco", "chatmu-pro-apdayc",
+   "chatmu-pro-ubc", "chatmu-pro-abramus", "chatmu-pro-scd", "chatmu-pro-gema", "chatmu-pro-sacem",
+   "chatmu-pro-siae", "chatmu-pro-jasrac", "chatmu-pro-apra"
+  ],
+  "royalties": [
+   "chatmu-royalty-the-mlc", "chatmu-royalty-soundexchange", "chatmu-mlc-audit",
+   "chatmu-royalty-the-mlc-correcciones", "chatmu-royalty-youtube-cms", "chatmu-royalty-songtrust",
+   "chatmu-royalty-tunecore-publishing", "chatmu-royalty-kobalt", "chatmu-royalty-ppl"
+  ],
+  "registries": [
+   "chatmu-reg-usco", "chatmu-reg-indautor", "chatmu-reg-dnda-ar", "chatmu-reg-dnda-co",
+   "chatmu-reg-indecopi", "chatmu-reg-registro-cl", "chatmu-reg-rcpi-es", "chatmu-reg-wipo"
+  ],
+  "business": [
+   "chatmu-artist-report", "chatmu-manager", "chatmu-analytics", "chatmu-fan-dna", "chatmu-market-research"
+  ],
+  "release": ["chatmu-release", "chatmu-distribution"],
+  "studio": ["chatmu-studio-make-song", "chatmu-master-check", "chatmu-studio-separate-stems"]
+ }
+}
