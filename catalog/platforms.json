@@ -1,0 +1,3846 @@
+{
+ "aacimh": {
+  "country": "HN",
+  "file": "aacimh.png",
+  "name": "AACIMH",
+  "slugs": [
+   "chatmu-pro-aacimh"
+  ],
+  "source": "https://aacimh.org/__l5e/assets-v1/ead5c926-630e-45fb-955e-83400a2a639a/aacimh-logo.png",
+  "sourceType": "official-site",
+  "website": "https://aacimh.org"
+ },
+ "abramus": {
+  "country": "BR",
+  "file": "abramus.png",
+  "name": "ABRAMUS",
+  "notes": "Logo con eslogan.",
+  "slugs": [
+   "chatmu-pro-abramus"
+  ],
+  "source": "https://www.abramus.org.br/wp-content/uploads/2016/04/logoslogan-abramus-e1461003478241.png",
+  "sourceType": "official-site",
+  "website": "https://www.abramus.org.br"
+ },
+ "absolute-label-services": {
+  "bg": "dark",
+  "country": "GB",
+  "file": "absolute-label-services.png",
+  "name": "Absolute Label Services",
+  "notes": "Variante blanca del logotipo (pensada para fondo oscuro); webp convertido a PNG. 1000x265.",
+  "slugs": [
+   "chatmu-dist-absolute-label-services"
+  ],
+  "source": "https://images.squarespace-cdn.com/content/v1/67d307883e4f9235c1cdd6dc/872c49c2-b7c6-4979-962b-88857075db2f/absolute_white.png?format=1500w",
+  "sourceType": "official-site",
+  "website": "https://www.absolutelabelservices.com"
+ },
+ "acam": {
+  "country": "CR",
+  "file": "acam.svg",
+  "name": "ACAM",
+  "slugs": [
+   "chatmu-pro-acam"
+  ],
+  "source": "https://acam.cr/acam/imagenes/logo_acam_color.svg",
+  "sourceType": "official-site",
+  "website": "https://acam.cr"
+ },
+ "accs": {
+  "country": "TT",
+  "name": "ACCS",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-accs"
+  ]
+ },
+ "acdam": {
+  "country": "CU",
+  "name": "ACDAM",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-acdam"
+  ]
+ },
+ "acum": {
+  "country": "IL",
+  "file": "acum.png",
+  "name": "ACUM",
+  "slugs": [
+   "chatmu-pro-acum"
+  ],
+  "source": "https://media.base44.com/images/public/69c4e9d9814a264636a334e3/09ab30c7b_AcumLogoB.png",
+  "sourceType": "official-site",
+  "website": "https://acum.org.il"
+ },
+ "ada": {
+  "country": "US",
+  "name": "ADA",
+  "notes": "El sitio responde 403 a descargas automatizadas (no se eludio). Favicon visible en navegador: https://www.ada-music.com/sites/g/files/g2000017381/files/favicon_0.png. Descargar a mano.",
+  "slugs": [
+   "chatmu-dist-ada"
+  ],
+  "website": "https://www.ada-music.com"
+ },
+ "adagp": {
+  "country": "FR",
+  "file": "adagp.svg",
+  "name": "ADAGP",
+  "notes": "ADAGP es sociedad de artes visuales.",
+  "slugs": [
+   "chatmu-pro-adagp"
+  ],
+  "source": "https://www.adagp.fr/themes/adagp/logo.svg",
+  "sourceType": "official-site",
+  "website": "https://www.adagp.fr"
+ },
+ "adami": {
+  "country": "FR",
+  "file": "adami.svg",
+  "name": "ADAMI",
+  "notes": "Dos skills (pro y royalty) comparten esta empresa.",
+  "slugs": [
+   "chatmu-pro-adami",
+   "chatmu-royalty-adami"
+  ],
+  "source": "https://www.adami.fr/wp-content/themes/adami/assets/icones/favicon.svg",
+  "sourceType": "official-site",
+  "website": "https://www.adami.fr"
+ },
+ "adrev": {
+  "name": "AdRev",
+  "notes": "Sitio bloquea (406).",
+  "slugs": [
+   "chatmu-royalty-adrev"
+  ]
+ },
+ "aei-guatemala": {
+  "country": "GT",
+  "name": "AEI Guatemala",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-aei-guatemala"
+  ]
+ },
+ "aepi": {
+  "country": "GR",
+  "name": "AEPI",
+  "notes": "Cerrada en 2018 tras escandalo; sin sitio ni logo.",
+  "slugs": [
+   "chatmu-pro-aepi"
+  ]
+ },
+ "agadu": {
+  "country": "UY",
+  "file": "agadu.svg",
+  "name": "AGADU",
+  "slugs": [
+   "chatmu-pro-agadu"
+  ],
+  "source": "https://www.agadu.org/images/logo-dark.svg",
+  "sourceType": "official-site",
+  "website": "https://www.agadu.org"
+ },
+ "agadu-uy": {
+  "country": "UY",
+  "file": "agadu-uy.svg",
+  "name": "AGADU",
+  "slugs": [
+   "chatmu-reg-agadu-uy"
+  ],
+  "source": "https://www.agadu.org/images/logo-dark.svg",
+  "sourceType": "official-site",
+  "website": "https://www.agadu.org"
+ },
+ "aipa": {
+  "country": "SI",
+  "file": "aipa.png",
+  "name": "AIPA",
+  "notes": "Fuente JPG 909x749 convertida a PNG con sips.",
+  "slugs": [
+   "chatmu-pro-aipa"
+  ],
+  "source": "https://aipa.si/api/media/file/AIPA_logotip_Barven.jpg",
+  "sourceType": "official-site",
+  "website": "https://aipa.si"
+ },
+ "akka-laa": {
+  "country": "LV",
+  "name": "AKKA-LAA",
+  "notes": "Solo existe logo en blanco sobre transparente (invisible sobre fondo claro); favicon 16 px.",
+  "slugs": [
+   "chatmu-pro-akka-laa"
+  ],
+  "website": "https://www.akka-laa.lv"
+ },
+ "akm": {
+  "country": "AT",
+  "file": "akm.png",
+  "name": "AKM",
+  "slugs": [
+   "chatmu-pro-akm"
+  ],
+  "source": "https://www.akm.at/wp-content/uploads/2022/12/Favicon_AKM-300x300.png",
+  "sourceType": "official-site",
+  "website": "https://www.akm.at"
+ },
+ "alamo": {
+  "country": "US",
+  "name": "Alamo Records",
+  "notes": "alamorecords.com redirige a HugeDomains (dominio a la venta); la empresa no tiene sitio activo.",
+  "slugs": [
+   "chatmu-dist-alamo"
+  ],
+  "website": "https://alamorecords.com"
+ },
+ "albautor": {
+  "country": "AL",
+  "name": "ALBAUTOR",
+  "notes": "Sitio sin respuesta.",
+  "slugs": [
+   "chatmu-pro-albautor"
+  ]
+ },
+ "alcs": {
+  "country": "GB",
+  "name": "ALCS",
+  "notes": "Solo logo 92x112 (menor a 256 px).",
+  "slugs": [
+   "chatmu-pro-alcs"
+  ],
+  "website": "https://www.alcs.co.uk"
+ },
+ "alter-k": {
+  "bg": "dark",
+  "country": "FR",
+  "file": "alter-k.png",
+  "name": "Alter K",
+  "slugs": [
+   "chatmu-dist-alter-k"
+  ],
+  "source": "https://alter-k.com/wp-content/themes/alter-k/img/logo3.png",
+  "sourceType": "official-site",
+  "website": "https://alter-k.com"
+ },
+ "amar": {
+  "country": "BR",
+  "name": "AMAR",
+  "notes": "Sitio sin respuesta.",
+  "slugs": [
+   "chatmu-pro-amar"
+  ]
+ },
+ "ampsuite": {
+  "name": "ampsuite",
+  "notes": "ampsuite.com redirige a greenroom.beatport.com (Ampsuite fue absorbida por Beatport); el unico logo disponible es de Beatport, no de ampsuite.",
+  "slugs": [
+   "chatmu-dist-ampsuite"
+  ],
+  "website": "https://ampsuite.com"
+ },
+ "amra": {
+  "country": "US",
+  "name": "AMRA",
+  "notes": "Solo favicon 160 px.",
+  "slugs": [
+   "chatmu-pro-amra"
+  ],
+  "website": "https://www.amra.com"
+ },
+ "amus": {
+  "country": "BA",
+  "name": "AMUS",
+  "notes": "Solo logos en blanco sobre transparente.",
+  "slugs": [
+   "chatmu-pro-amus"
+  ],
+  "website": "https://amus.ba"
+ },
+ "amuse": {
+  "country": "SE",
+  "name": "Amuse",
+  "notes": "Solo hay logo incrustado en JS / imagen promocional (og-image), ningun archivo de logo descargable; favicon 96px.",
+  "slugs": [
+   "chatmu-dist-amuse"
+  ],
+  "website": "https://www.amuse.io"
+ },
+ "anco": {
+  "country": "MD",
+  "name": "ANCO",
+  "notes": "Dominio anco.md pertenece a una empresa de vidrio, no a la sociedad; sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-anco"
+  ]
+ },
+ "apa": {
+  "country": "PY",
+  "name": "APA",
+  "notes": "Sitio bloquea clientes automaticos (406).",
+  "slugs": [
+   "chatmu-pro-apa"
+  ],
+  "website": "https://www.apa.org.py"
+ },
+ "apdayc": {
+  "country": "PE",
+  "file": "apdayc.png",
+  "name": "APDAYC",
+  "slugs": [
+   "chatmu-pro-apdayc"
+  ],
+  "source": "https://apdayc.org.pe/static/img/favicon/256.png",
+  "sourceType": "official-site",
+  "website": "https://apdayc.org.pe"
+ },
+ "apg-japan": {
+  "country": "JP",
+  "name": "APG-Japan",
+  "notes": "Sitio bloquea clientes automaticos.",
+  "slugs": [
+   "chatmu-pro-apg-japan"
+  ],
+  "website": "https://www.apg-japan.com"
+ },
+ "apra": {
+  "country": "AU",
+  "file": "apra.png",
+  "name": "APRA AMCOS",
+  "slugs": [
+   "chatmu-pro-apra"
+  ],
+  "source": "https://www.apraamcos.com.au/favicon-apra.png",
+  "sourceType": "official-site",
+  "website": "https://www.apraamcos.com.au"
+ },
+ "apsav": {
+  "country": "PE",
+  "name": "APSAV",
+  "notes": "Sitio sin respuesta util (bloquea).",
+  "slugs": [
+   "chatmu-pro-apsav"
+  ]
+ },
+ "argentores": {
+  "country": "AR",
+  "name": "ARGENTORES",
+  "notes": "Sitio tras Cloudflare; no hay logo en Commons.",
+  "slugs": [
+   "chatmu-pro-argentores"
+  ]
+ },
+ "armada-distribution": {
+  "country": "NL",
+  "file": "armada-distribution.svg",
+  "name": "Armada Distribution",
+  "slugs": [
+   "chatmu-dist-armada-distribution"
+  ],
+  "source": "https://www.armadadistribution.com/wp-content/uploads/2026/10/Armada-Logo.svg",
+  "sourceType": "official-site",
+  "website": "https://www.armadadistribution.com"
+ },
+ "armauthor": {
+  "country": "AM",
+  "file": "armauthor.png",
+  "name": "ARMAUTHOR NGO",
+  "notes": "Icono 192x192 (bajo 256 px).",
+  "slugs": [
+   "chatmu-pro-armauthor"
+  ],
+  "source": "https://armauthor.am/css/images/favicons/apple-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://armauthor.am"
+ },
+ "ars": {
+  "country": "US",
+  "file": "ars.png",
+  "name": "ARS (Artists Rights Society)",
+  "notes": "Icono 192x192 (bajo 256 px); el logo svg del sitio es blanco.",
+  "slugs": [
+   "chatmu-pro-ars"
+  ],
+  "source": "https://arsny.com/wp-content/uploads/2020/05/cropped-apple-touch-icon-180x180-1-192x192.png",
+  "sourceType": "official-site",
+  "website": "https://arsny.com"
+ },
+ "artisjus": {
+  "country": "HU",
+  "file": "artisjus.svg",
+  "name": "ARTISJUS",
+  "slugs": [
+   "chatmu-pro-artisjus"
+  ],
+  "source": "https://www.artisjus.hu/wp-content/themes/artisjus/img/artisjus.svg",
+  "sourceType": "official-site",
+  "website": "https://www.artisjus.hu"
+ },
+ "artisti": {
+  "country": "CA",
+  "file": "artisti.png",
+  "name": "ARTISTI",
+  "slugs": [
+   "chatmu-royalty-artisti"
+  ],
+  "source": "https://artisti.ca/wp-content/uploads/2020/12/TM_MC-CARRE.png",
+  "sourceType": "official-site",
+  "website": "https://artisti.ca"
+ },
+ "artlist": {
+  "name": "Artlist",
+  "notes": "Sitio bloquea (403); SVG en Commons bloqueado.",
+  "slugs": [
+   "chatmu-royalty-artlist"
+  ]
+ },
+ "asc": {
+  "country": "GB",
+  "name": "ASC",
+  "notes": "No identificada con certeza; sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-asc"
+  ]
+ },
+ "ascap": {
+  "country": "US",
+  "file": "ascap.svg",
+  "name": "ASCAP",
+  "slugs": [
+   "chatmu-pro-ascap"
+  ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/8/8d/ASCAP_logo.svg",
+  "sourceType": "wikimedia",
+  "website": "https://www.ascap.com"
+ },
+ "ascrl": {
+  "country": "US",
+  "name": "ASCRL",
+  "notes": "No identificada con certeza; sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-ascrl"
+  ]
+ },
+ "asdacs": {
+  "country": "AU",
+  "file": "asdacs.png",
+  "name": "ASDACS",
+  "notes": "Fuente WebP 1000x1000 convertida a PNG con sips.",
+  "slugs": [
+   "chatmu-pro-asdacs"
+  ],
+  "source": "http://static1.squarespace.com/static/67bd2934747045571935d7c2/t/67f4a9840d5be732e9530960/1744087428468/ASDACS.png",
+  "sourceType": "official-site",
+  "website": "https://www.asdacs.com.au"
+ },
+ "assim": {
+  "country": "BR",
+  "file": "assim.png",
+  "name": "ASSIM",
+  "slugs": [
+   "chatmu-pro-assim"
+  ],
+  "source": "https://static.wixstatic.com/media/c5ec8a_951a2261795e4e59b871742a73150166~mv2.png",
+  "sourceType": "official-site",
+  "website": "https://www.assim.org.br"
+ },
+ "atn": {
+  "country": "CL",
+  "file": "atn.png",
+  "name": "ATN",
+  "slugs": [
+   "chatmu-pro-atn"
+  ],
+  "source": "https://atn.cl/wp-content/uploads/2024/07/cropped-logo-web-cuadrado-270x270.png",
+  "sourceType": "official-site",
+  "website": "https://atn.cl"
+ },
+ "audiam": {
+  "name": "Audiam",
+  "notes": "Sitio bloquea (403).",
+  "slugs": [
+   "chatmu-royalty-audiam"
+  ]
+ },
+ "audiomack": {
+  "country": "US",
+  "file": "audiomack.svg",
+  "name": "Audiomack",
+  "slugs": [
+   "chatmu-dist-audiomack"
+  ],
+  "source": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/audiomack.svg",
+  "sourceType": "simple-icons",
+  "website": "https://audiomack.com"
+ },
+ "autodia": {
+  "country": "GR",
+  "file": "autodia.svg",
+  "name": "Autodia",
+  "slugs": [
+   "chatmu-pro-autodia"
+  ],
+  "source": "https://www.autodia.gr/src/img/logo.svg",
+  "sourceType": "official-site",
+  "website": "https://www.autodia.gr"
+ },
+ "autvis": {
+  "country": "BR",
+  "file": "autvis.png",
+  "name": "AUTVIS",
+  "notes": "Muy apaisado (939x68).",
+  "slugs": [
+   "chatmu-pro-autvis"
+  ],
+  "source": "https://autvis.org.br/images/header/LogoAutvisNovaCor.png",
+  "sourceType": "official-site",
+  "website": "https://autvis.org.br"
+ },
+ "avrs": {
+  "country": "NG",
+  "name": "AVRS",
+  "notes": "Sitio bloquea clientes automaticos (406).",
+  "slugs": [
+   "chatmu-pro-avrs"
+  ],
+  "website": "https://avrsnigeria.com"
+ },
+ "avte": {
+  "country": "FR",
+  "name": "AVTE",
+  "notes": "No hay sitio ni datos localizables.",
+  "slugs": [
+   "chatmu-pro-avte"
+  ]
+ },
+ "awgacs": {
+  "country": "AU",
+  "name": "AWGACS",
+  "notes": "Solo existe el logo del Australian Writers Guild (matriz), no uno propio.",
+  "slugs": [
+   "chatmu-pro-awgacs"
+  ],
+  "website": "https://awg.com.au"
+ },
+ "azdg": {
+  "country": "AZ",
+  "name": "AzDG",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-azdg"
+  ]
+ },
+ "bandcamp": {
+  "country": "US",
+  "file": "bandcamp.svg",
+  "name": "Bandcamp",
+  "slugs": [
+   "chatmu-dist-bandcamp"
+  ],
+  "source": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/bandcamp.svg",
+  "sourceType": "simple-icons",
+  "website": "https://bandcamp.com"
+ },
+ "bbda": {
+  "country": "BF",
+  "name": "BBDA",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-bbda"
+  ]
+ },
+ "bcda": {
+  "country": "CG",
+  "name": "BCDA",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-bcda"
+  ]
+ },
+ "beatport": {
+  "country": "US",
+  "file": "beatport.svg",
+  "name": "Beatport",
+  "slugs": [
+   "chatmu-dist-beatport"
+  ],
+  "source": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/beatport.svg",
+  "sourceType": "simple-icons",
+  "website": "https://www.beatport.com"
+ },
+ "believe": {
+  "country": "FR",
+  "name": "Believe",
+  "notes": "El sitio responde 403 a descargas automatizadas (no se eludio). Logo visible en navegador: https://www.believe.com/wp-content/uploads/2025/11/logo-believe.svg. Descargar a mano.",
+  "slugs": [
+   "chatmu-dist-believe"
+  ],
+  "website": "https://www.believe.com"
+ },
+ "bgda": {
+  "country": "GN",
+  "name": "BGDA",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-bgda"
+  ]
+ },
+ "biem": {
+  "name": "BIEM",
+  "notes": "Solo favicon.ico.",
+  "slugs": [
+   "chatmu-royalty-biem"
+  ]
+ },
+ "bildrecht": {
+  "country": "AT",
+  "file": "bildrecht.png",
+  "name": "Bildrecht",
+  "notes": "apple-touch-icon 180x180 (bajo 256 px).",
+  "slugs": [
+   "chatmu-pro-bildrecht"
+  ],
+  "source": "https://bildrecht.at/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://bildrecht.at"
+ },
+ "bildupphovsratt": {
+  "country": "SE",
+  "file": "bildupphovsratt.svg",
+  "name": "Bildupphovsrätt",
+  "notes": "Se anadio viewBox=\"0 0 755 756\" (el original solo tenia width/height).",
+  "slugs": [
+   "chatmu-pro-bildupphovsratt"
+  ],
+  "source": "https://bildupphovsratt.se/themes/custom/bildupphovsratt/images/favicon/icon.svg",
+  "sourceType": "official-site",
+  "website": "https://bildupphovsratt.se"
+ },
+ "black-hole-recordings": {
+  "bg": "dark",
+  "country": "NL",
+  "file": "black-hole-recordings.png",
+  "name": "Black Hole Recordings",
+  "notes": "Logotipo con texto blanco (pensado para fondo oscuro).",
+  "slugs": [
+   "chatmu-dist-black-hole-recordings"
+  ],
+  "source": "https://www.blackholerecordings.com/assets/logo/black-hole-logo-2023.png",
+  "sourceType": "official-site",
+  "website": "https://www.blackholerecordings.com"
+ },
+ "bmda": {
+  "country": "MA",
+  "name": "BMDA",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-bmda"
+  ]
+ },
+ "bmdav": {
+  "country": "MZ",
+  "name": "BMDAV",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-bmdav"
+  ]
+ },
+ "bmi": {
+  "country": "US",
+  "name": "BMI",
+  "notes": "Sitio tras Cloudflare; no se localizo logo en Commons.",
+  "slugs": [
+   "chatmu-pro-bmi"
+  ],
+  "website": "https://www.bmi.com"
+ },
+ "bn-eda": {
+  "country": "BR",
+  "name": "Fundação Biblioteca Nacional (EDA)",
+  "notes": "Solo disponible en Commons (bloqueado por 429).",
+  "slugs": [
+   "chatmu-reg-bn-eda"
+  ]
+ },
+ "bono": {
+  "country": "NO",
+  "file": "bono.png",
+  "name": "BONO",
+  "slugs": [
+   "chatmu-pro-bono"
+  ],
+  "source": "https://bono.no/wp-content/uploads/2022/10/logo-BONO-simple.png",
+  "sourceType": "official-site",
+  "website": "https://bono.no"
+ },
+ "bquate": {
+  "name": "Bquate Music",
+  "notes": "Solo hay un logo de 129x26 y un favicon de 16x16 (muy baja resolucion).",
+  "slugs": [
+   "chatmu-dist-bquate"
+  ],
+  "website": "https://bquate.com"
+ },
+ "bubedra": {
+  "country": "BJ",
+  "name": "BUBEDRA",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-bubedra"
+  ]
+ },
+ "buma-stemra": {
+  "country": "NL",
+  "file": "buma-stemra.png",
+  "name": "BUMA/STEMRA",
+  "notes": "apple-touch-icon 180x180 (bajo 256 px).",
+  "slugs": [
+   "chatmu-pro-buma-stemra"
+  ],
+  "source": "https://bumastemra.nl/app/themes/buma-stemra/assets/img//favicon/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.buma.nl"
+ },
+ "bumda": {
+  "country": "ML",
+  "name": "BUMDA",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-bumda"
+  ]
+ },
+ "bunka-jp": {
+  "country": "JP",
+  "name": "Agency for Cultural Affairs",
+  "notes": "Logo oficial 145x46, demasiado pequeño.",
+  "slugs": [
+   "chatmu-reg-bunka-jp"
+  ],
+  "website": "https://www.bunka.go.jp"
+ },
+ "burida": {
+  "country": "]",
+  "name": "BURIDA",
+  "notes": "No se encontró sitio oficial.",
+  "slugs": [
+   "chatmu-pro-burida"
+  ]
+ },
+ "capasso": {
+  "country": "]",
+  "file": "capasso.png",
+  "name": "CAPASSO",
+  "notes": "Logotipo del encabezado; solo existe como WebP de 214x32 px, convertido a PNG (resolución baja).",
+  "slugs": [
+   "chatmu-pro-capasso"
+  ],
+  "source": "https://www.capasso.co.za/wp-content/uploads/2026/10/black-logo.webp",
+  "sourceType": "official-site",
+  "website": "https://www.capasso.co.za"
+ },
+ "carcc": {
+  "country": "]",
+  "name": "CARCC",
+  "notes": "Opera como Copyright Visual Arts; carcc.ca no responde y carfac.ca (matriz) tiene otro logo.",
+  "slugs": [
+   "chatmu-pro-carcc"
+  ]
+ },
+ "cargo-records": {
+  "country": "GB",
+  "file": "cargo-records.png",
+  "name": "Cargo Records UK",
+  "notes": "Icono android-chrome 256x256 de cargo-independent.co.uk (Cargo Records UK).",
+  "slugs": [
+   "chatmu-dist-cargo-records"
+  ],
+  "source": "https://cargo-independent.co.uk/wp-content/uploads/2023/11/android-chrome-256x256-1.png",
+  "sourceType": "official-app-icon",
+  "website": "https://cargo-independent.co.uk"
+ },
+ "cash": {
+  "country": "]",
+  "file": "cash.png",
+  "name": "CASH",
+  "notes": "Logotipo del encabezado con lema.",
+  "slugs": [
+   "chatmu-pro-cash"
+  ],
+  "source": "https://cdn.cash.org.hk/wp-content/uploads/2023/10/04153821/logo-1-1.png",
+  "sourceType": "official-site",
+  "website": "https://www.cash.org.hk"
+ },
+ "catapult": {
+  "file": "catapult.png",
+  "name": "Catapult",
+  "slugs": [
+   "chatmu-dist-catapult"
+  ],
+  "source": "https://www.catapultdistribution.com/images/catapult-logo-black-on-transparent-5b0e59c3fcec637a6fa19f575e62f7fc.png",
+  "sourceType": "official-site",
+  "website": "https://www.catapultdistribution.com"
+ },
+ "cdbaby": {
+  "country": "US",
+  "file": "cdbaby.svg",
+  "name": "CD Baby",
+  "notes": "Icono SVG oficial (favicon) del sitio.",
+  "slugs": [
+   "chatmu-dist-cdbaby"
+  ],
+  "source": "https://cdbaby.com/icon.svg",
+  "sourceType": "official-app-icon",
+  "website": "https://cdbaby.com"
+ },
+ "cenda-cu": {
+  "country": "CU",
+  "name": "CENDA",
+  "notes": "Sin sitio accesible.",
+  "slugs": [
+   "chatmu-reg-cenda-cu"
+  ]
+ },
+ "chatmu-mlc-audit": {
+  "country": "US",
+  "name": "The MLC",
+  "notes": "Icono oficial en JPG 482x482 convertido a PNG con sips. Key chatmu-mlc-audit = skill de auditoria contra The MLC.",
+  "slugs": [
+   "chatmu-mlc-audit"
+  ],
+  "source": "https://www.themlc.com/hubfs/Marketing/Logos/The%20MLC%20Logos/Icon/MLC_Icon_HEX.jpg",
+  "sourceType": "official-press-kit",
+  "website": "https://www.themlc.com"
+ },
+ "cinq-music": {
+  "country": "US",
+  "file": "cinq-music.svg",
+  "name": "Cinq Music Group",
+  "notes": "Icono SVG oficial (favicon).",
+  "slugs": [
+   "chatmu-dist-cinq-music"
+  ],
+  "source": "https://cdn.prod.website-files.com/6433caecd57930c8d0461ef6/64426390659cb9344286d317_favicon.svg",
+  "sourceType": "official-app-icon",
+  "website": "https://cinqmusic.com"
+ },
+ "cipc-za": {
+  "country": "ZA",
+  "name": "CIPC",
+  "notes": "Logo 200x164 (<256).",
+  "slugs": [
+   "chatmu-reg-cipc-za"
+  ],
+  "website": "https://www.cipc.co.za"
+ },
+ "cipo": {
+  "country": "CA",
+  "name": "CIPO",
+  "notes": "Solo la firma genérica del Gobierno de Canadá.",
+  "slugs": [
+   "chatmu-reg-cipo"
+  ],
+  "website": "https://ised-isde.canada.ca"
+ },
+ "cmrra": {
+  "country": "]",
+  "file": "cmrra.png",
+  "name": "CMRRA",
+  "notes": "Wikimedia Commons (290x68, baja resolución); el sitio oficial está tras Cloudflare. Puede ser una versión anterior del logo.",
+  "slugs": [
+   "chatmu-pro-cmrra",
+   "chatmu-royalty-cmrra"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Cmrra-logo.png",
+  "sourceType": "wikimedia",
+  "website": "https://www.cmrra.ca"
+ },
+ "compass": {
+  "country": "]",
+  "file": "compass.png",
+  "name": "COMPASS",
+  "notes": "146x143 px (baja resolución); no hay versión mayor en el sitio.",
+  "slugs": [
+   "chatmu-pro-compass"
+  ],
+  "source": "https://www.compass.org.sg/wp-content/uploads/2024/04/logo.png",
+  "sourceType": "official-site",
+  "website": "https://www.compass.org.sg"
+ },
+ "copyright-agency": {
+  "country": "]",
+  "file": "copyright-agency.png",
+  "name": "Copyright Agency",
+  "notes": "Única fuente es JPG 900x104 (convertido a PNG, fondo blanco).",
+  "slugs": [
+   "chatmu-pro-copyright-agency"
+  ],
+  "source": "https://www.copyright.com.au/wp-content/themes/copyright/assets/img/logo.jpg",
+  "sourceType": "official-site",
+  "website": "https://www.copyright.com.au"
+ },
+ "copyright-in": {
+  "country": "IN",
+  "name": "Copyright Office of India",
+  "notes": "Solo logo de IP India 721x108 (no es del Copyright Office).",
+  "slugs": [
+   "chatmu-reg-copyright-in"
+  ],
+  "website": "https://copyright.gov.in"
+ },
+ "copyswede": {
+  "country": "]",
+  "file": "copyswede.png",
+  "name": "Copyswede",
+  "notes": "Icono del sitio 192x192 (entre 180 y 255 px).",
+  "slugs": [
+   "chatmu-pro-copyswede"
+  ],
+  "source": "https://www.copyswede.se/wp-content/uploads/2024/05/cropped-copyswede-favicon-192x192.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.copyswede.se"
+ },
+ "cosbots": {
+  "country": "]",
+  "file": "cosbots.png",
+  "name": "COSBOTS",
+  "notes": "Logotipo del encabezado.",
+  "slugs": [
+   "chatmu-pro-cosbots"
+  ],
+  "source": "https://cosbots.co.bw/wp-content/uploads/2026/01/cropped-Cosbots-Logo-01.png",
+  "sourceType": "official-site",
+  "website": "https://cosbots.co.bw"
+ },
+ "coscap": {
+  "country": "]",
+  "name": "COSCAP",
+  "notes": "coscap.org tras Cloudflare.",
+  "slugs": [
+   "chatmu-pro-coscap"
+  ]
+ },
+ "cosoma": {
+  "country": "]",
+  "name": "COSOMA",
+  "notes": "cosoma.mw tras Cloudflare.",
+  "slugs": [
+   "chatmu-pro-cosoma"
+  ]
+ },
+ "cosota": {
+  "country": "]",
+  "file": "cosota.png",
+  "name": "COSOTA",
+  "notes": "Logotipo del sitio oficial (Oficina de Derechos de Autor de Tanzania).",
+  "slugs": [
+   "chatmu-pro-cosota"
+  ],
+  "source": "https://www.cosota.go.tz/site/images/logo.png",
+  "sourceType": "official-site",
+  "website": "https://www.cosota.go.tz"
+ },
+ "cott": {
+  "country": "]",
+  "file": "cott.png",
+  "name": "COTT",
+  "notes": "Icono 512x512 del sitio (Copyright Music Organisation of Trinidad and Tobago).",
+  "slugs": [
+   "chatmu-pro-cott"
+  ],
+  "source": "https://i0.wp.com/cott.org.tt/wp-content/uploads/2019/06/cropped-logo_home-1.png",
+  "sourceType": "official-site",
+  "website": "https://cott.org.tt"
+ },
+ "cpra": {
+  "country": "CA",
+  "name": "Re:Sound",
+  "notes": "Solo logo jpg de baja calidad.",
+  "slugs": [
+   "chatmu-royalty-cpra"
+  ]
+ },
+ "cpsn": {
+  "country": "]",
+  "name": "CPSN",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-cpsn"
+  ]
+ },
+ "creaimagen": {
+  "country": "]",
+  "file": "creaimagen.png",
+  "name": "Creaimagen",
+  "notes": "Logotipo del encabezado (1003x171).",
+  "slugs": [
+   "chatmu-pro-creaimagen"
+  ],
+  "source": "https://static.wixstatic.com/media/e90f00_08d51f249339423d91ed34ade29e2e86~mv2.png",
+  "sourceType": "official-site",
+  "website": "https://www.creaimagen.cl"
+ },
+ "create-music-group": {
+  "country": "US",
+  "file": "create-music-group.svg",
+  "name": "Create Music Group",
+  "notes": "Isotipo SVG del encabezado del sitio.",
+  "slugs": [
+   "chatmu-dist-create-music-group"
+  ],
+  "source": "https://createmusicgroup.com/svg/desktop-logo.svg",
+  "sourceType": "official-site",
+  "website": "https://createmusicgroup.com"
+ },
+ "crsea": {
+  "country": "]",
+  "name": "CRSEA",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-crsea"
+  ]
+ },
+ "cscs": {
+  "country": "]",
+  "name": "CSCS",
+  "notes": "Canadian Screenwriters Collection Society: wgc.ca tras Cloudflare; cscs.ca es otra organización.",
+  "slugs": [
+   "chatmu-pro-cscs"
+  ]
+ },
+ "dac-ar": {
+  "country": "]",
+  "file": "dac-ar.svg",
+  "name": "DAC",
+  "notes": "Directores Argentinos Cinematográficos.",
+  "slugs": [
+   "chatmu-pro-dac-ar"
+  ],
+  "source": "https://dac.org.ar//img/logos/dac_simple.svg",
+  "sourceType": "official-site",
+  "website": "https://www.dac.org.ar"
+ },
+ "dacin": {
+  "country": "]",
+  "name": "DACIN",
+  "notes": "Sitio no responde.",
+  "slugs": [
+   "chatmu-pro-dacin"
+  ]
+ },
+ "dacs": {
+  "country": "]",
+  "name": "DACS",
+  "notes": "dacs.org.uk tras Cloudflare; los archivos de Commons encontrados son de otras entidades.",
+  "slugs": [
+   "chatmu-pro-dacs"
+  ]
+ },
+ "dama": {
+  "country": "]",
+  "file": "dama.svg",
+  "name": "DAMA",
+  "notes": "Icono (favicon SVG) del sitio; el logotipo completo solo está en versión blanca.",
+  "slugs": [
+   "chatmu-pro-dama"
+  ],
+  "source": "https://damautor.es/wp-content/uploads/2026/05/FAV.svg",
+  "sourceType": "official-site",
+  "website": "https://www.damautor.es"
+ },
+ "dasc": {
+  "country": "]",
+  "name": "DASC",
+  "notes": "Sitio dasc.co no verificado como la entidad y su logo es blanco/transparente.",
+  "slugs": [
+   "chatmu-pro-dasc"
+  ]
+ },
+ "dcba": {
+  "country": "]",
+  "name": "DCBA",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-dcba"
+  ]
+ },
+ "deganx": {
+  "country": "]",
+  "file": "deganx.png",
+  "name": "DEG (Directors & Editors Guild of Aotearoa NZ)",
+  "notes": "Clave deganx = DEGANZ; sitio deg.nz, icono oficial 512x512.",
+  "slugs": [
+   "chatmu-pro-deganx"
+  ],
+  "source": "https://deg.nz/hubfs/DEG-favicon-512.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.deg.nz"
+ },
+ "dgj": {
+  "country": "]",
+  "file": "dgj.png",
+  "name": "DGJ (Directors Guild of Japan)",
+  "notes": "Emblema del encabezado, 600x136.",
+  "slugs": [
+   "chatmu-pro-dgj"
+  ],
+  "source": "https://www.dgj.or.jp/wp-content/uploads/2024/02/H-logo.png",
+  "sourceType": "official-site",
+  "website": "https://www.dgj.or.jp"
+ },
+ "dgk": {
+  "country": "]",
+  "file": "dgk.svg",
+  "name": "DGK (Directors Guild of Korea)",
+  "slugs": [
+   "chatmu-pro-dgk"
+  ],
+  "source": "https://www.dgk.or.kr/home/assets/img/dgk_logo.svg",
+  "sourceType": "official-site",
+  "website": "https://www.dgk.or.kr"
+ },
+ "dhfa": {
+  "country": "]",
+  "file": "dhfa.png",
+  "name": "DHFR (Društvo hrvatskih filmskih redatelja)",
+  "notes": "Clave dhfa pero la sociedad se llama DHFR en su sitio; icono 192x192. Verificar que sea la entidad correcta.",
+  "slugs": [
+   "chatmu-pro-dhfa"
+  ],
+  "source": "https://dhfr.hr/wp-content/uploads/2025/09/cropped-DHFR_favicon_3-192x192.png",
+  "sourceType": "official-app-icon",
+  "website": "https://dhfr.hr"
+ },
+ "digdis": {
+  "country": "DE",
+  "file": "digdis.png",
+  "name": "dig dis!",
+  "notes": "apple-touch-icon 180x180 (no hay isotipo mayor; el logotipo mide 321x108).",
+  "slugs": [
+   "chatmu-dist-digdis"
+  ],
+  "source": "https://digdis.de/_assets/e7606f4aeaad45447e8458c8938a1501/Img/Favicon/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://digdis.de"
+ },
+ "dilia": {
+  "country": "]",
+  "name": "DILIA",
+  "notes": "Logo no accesible (SVG en línea / favicon vacío).",
+  "slugs": [
+   "chatmu-pro-dilia"
+  ]
+ },
+ "dinapi": {
+  "country": "PY",
+  "name": "DINAPI",
+  "notes": "Solo banner múltiple.",
+  "slugs": [
+   "chatmu-reg-dinapi"
+  ]
+ },
+ "directores-mx": {
+  "country": "]",
+  "name": "DIRECTORES-MX",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-directores-mx"
+  ]
+ },
+ "directors-uk": {
+  "country": "]",
+  "name": "DIRECTORS-UK",
+  "notes": "Logo del encabezado solo en SVG en línea/no accesible.",
+  "slugs": [
+   "chatmu-pro-directors-uk"
+  ]
+ },
+ "diskover": {
+  "file": "diskover.png",
+  "name": "Diskover Co.",
+  "notes": "Logotipo del sitio 895x176.",
+  "slugs": [
+   "chatmu-dist-diskover"
+  ],
+  "source": "https://diskover.co/wp-content/uploads/2019/09/diskover-1.png",
+  "sourceType": "official-site",
+  "website": "https://diskover.co"
+ },
+ "distrokid": {
+  "country": "US",
+  "file": "distrokid.svg",
+  "name": "DistroKid",
+  "slugs": [
+   "chatmu-dist-distrokid"
+  ],
+  "source": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/distrokid.svg",
+  "sourceType": "simple-icons",
+  "website": "https://distrokid.com"
+ },
+ "ditto": {
+  "country": "GB",
+  "file": "ditto.png",
+  "name": "Ditto Music",
+  "notes": "Logo oficial 1024x1024 (fondo negro, texto blanco).",
+  "slugs": [
+   "chatmu-dist-ditto"
+  ],
+  "source": "https://dittomusic.com/ditto-logo-1024.png",
+  "sourceType": "official-site",
+  "website": "https://dittomusic.com"
+ },
+ "dnda-ar": {
+  "country": "AR",
+  "name": "DNDA Argentina",
+  "notes": "Sitio gob.ar sin logo propio.",
+  "slugs": [
+   "chatmu-reg-dnda-ar"
+  ]
+ },
+ "dnda-co": {
+  "country": "CO",
+  "name": "DNDA Colombia",
+  "notes": "El logo del sitio es el del Ministerio del Interior.",
+  "slugs": [
+   "chatmu-reg-dnda-co"
+  ]
+ },
+ "dnda-pa": {
+  "country": "PA",
+  "name": "DNDA Panamá",
+  "notes": "Sitio inaccesible.",
+  "slugs": [
+   "chatmu-reg-dnda-pa"
+  ]
+ },
+ "downtown": {
+  "bg": "dark",
+  "country": "US",
+  "file": "downtown.svg",
+  "name": "Downtown Artist & Label Services",
+  "notes": "Variante blanca (DM_Horizontal_White.svg, pensada para fondo oscuro); no hay variante oscura accesible.",
+  "slugs": [
+   "chatmu-dist-downtown"
+  ],
+  "source": "https://downtownmusic.com/wp-content/themes/downtownmusic/images/DM_Horizontal_White.svg",
+  "sourceType": "official-site",
+  "website": "https://downtownmusic.com"
+ },
+ "downtown-publishing": {
+  "name": "Downtown Music Publishing",
+  "notes": "Sin logo utilizable (og jpg).",
+  "slugs": [
+   "chatmu-royalty-downtown-publishing"
+  ]
+ },
+ "dpi-hn": {
+  "country": "HN",
+  "name": "Dirección de Propiedad Intelectual Honduras",
+  "notes": "Sin fuente.",
+  "slugs": [
+   "chatmu-reg-dpi-hn"
+  ]
+ },
+ "dpma-de": {
+  "country": "DE",
+  "file": "dpma-de.svg",
+  "name": "DPMA",
+  "notes": "Favicon SVG oficial del DPMA (águila federal con bandera).",
+  "slugs": [
+   "chatmu-reg-dpma-de"
+  ],
+  "source": "https://www.dpma.de/_assets/6666cd76f96956469e7be39d750cc7d9/Favicons/favicon.svg",
+  "sourceType": "official-app-icon",
+  "website": "https://www.dpma.de"
+ },
+ "drcc": {
+  "country": "]",
+  "name": "DRCC",
+  "notes": "drcc.ca resultó ser otra organización.",
+  "slugs": [
+   "chatmu-pro-drcc"
+  ]
+ },
+ "dstro7": {
+  "file": "dstro7.png",
+  "name": "DSTRO7",
+  "notes": "apple-touch-icon 180x180.",
+  "slugs": [
+   "chatmu-dist-dstro7"
+  ],
+  "source": "https://dstro7.com/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://dstro7.com"
+ },
+ "dvpper": {
+  "file": "dvpper.png",
+  "name": "Dvpper",
+  "notes": "Logo del sitio, JPG 1440x440 convertido a PNG (unica fuente).",
+  "slugs": [
+   "chatmu-dist-dvpper"
+  ],
+  "source": "https://dvpperdigital.com/__l5e/assets-v1/d9a53401-8e3e-4070-9d84-b1de49977730/dvpper-digital-logo.jpg",
+  "sourceType": "official-site",
+  "website": "https://dvpperdigital.com"
+ },
+ "dyga": {
+  "country": "]",
+  "file": "dyga.png",
+  "name": "DYGA Chile",
+  "notes": "Fuente WebP 500x300 convertida a PNG.",
+  "slugs": [
+   "chatmu-pro-dyga"
+  ],
+  "source": "https://dygachile.cl/wp-content/uploads/2020/03/LogoDYGA300x500.png",
+  "sourceType": "official-site",
+  "website": "https://dygachile.cl"
+ },
+ "eau": {
+  "country": "]",
+  "file": "eau.svg",
+  "name": "EAU (Eesti Autorite Ühing)",
+  "slugs": [
+   "chatmu-pro-eau"
+  ],
+  "source": "https://eau.org/wp-content/uploads/EAU_logo_1.svg",
+  "sourceType": "official-site",
+  "website": "https://eau.org"
+ },
+ "ecco": {
+  "country": "]",
+  "name": "ECCO",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-ecco"
+  ]
+ },
+ "edem": {
+  "country": "]",
+  "name": "EDEM",
+  "notes": "edem.gr no es el sitio de la entidad.",
+  "slugs": [
+   "chatmu-pro-edem"
+  ]
+ },
+ "ekki": {
+  "country": "]",
+  "name": "EKKI",
+  "notes": "ekki.es es una tienda de muebles; entidad no identificada.",
+  "slugs": [
+   "chatmu-pro-ekki"
+  ]
+ },
+ "empire": {
+  "country": "US",
+  "file": "empire.png",
+  "name": "EMPIRE",
+  "notes": "Icono PNG 1500x1500 del sitio (framer).",
+  "slugs": [
+   "chatmu-dist-empire"
+  ],
+  "source": "https://framerusercontent.com/images/nlqdsj0zSixHN3V34KtvFhRzBY.png",
+  "sourceType": "official-site",
+  "website": "https://empi.re"
+ },
+ "emra": {
+  "country": "]",
+  "name": "EMRA",
+  "notes": "emra.ae es otra empresa; entidad no identificada.",
+  "slugs": [
+   "chatmu-pro-emra"
+  ]
+ },
+ "emubands": {
+  "country": "GB",
+  "file": "emubands.png",
+  "name": "EmuBands",
+  "notes": "Icono del sitio 192x192 (no hay mayor).",
+  "slugs": [
+   "chatmu-dist-emubands"
+  ],
+  "source": "https://www.emubands.com/wp-content/uploads/2017/10/cropped-emubands-site-icon-192x192.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.emubands.com"
+ },
+ "emuzyka": {
+  "country": "PL",
+  "file": "emuzyka.png",
+  "name": "e-Muzyka",
+  "slugs": [
+   "chatmu-dist-emuzyka"
+  ],
+  "source": "https://files.clickweb.home.pl/69/c5/69c5e365-a584-478a-8378-f9aa796c50c0.png",
+  "sourceType": "official-site",
+  "website": "https://e-muzyka.com"
+ },
+ "entertainment-factory": {
+  "name": "Entertainment Factory",
+  "notes": "entertainmentfactory.com esta a la venta (GoDaddy); empresa sin sitio activo.",
+  "slugs": [
+   "chatmu-dist-entertainment-factory"
+  ],
+  "website": "https://entertainmentfactory.com"
+ },
+ "euphoria": {
+  "name": "Euphoria",
+  "notes": "La skill no trae dominio y no se pudo identificar la empresa de forma fiable.",
+  "slugs": [
+   "chatmu-dist-euphoria"
+  ]
+ },
+ "ewway": {
+  "name": "EWWAY",
+  "notes": "El sitio es una SPA; solo expone favicon.ico de 32x32.",
+  "slugs": [
+   "chatmu-dist-ewway"
+  ],
+  "website": "https://ewway.com"
+ },
+ "farolatino": {
+  "file": "farolatino.png",
+  "name": "FaroLatino",
+  "notes": "webclip 256x256 del sitio.",
+  "slugs": [
+   "chatmu-dist-farolatino"
+  ],
+  "source": "https://farolatino.com/images/webclip.png",
+  "sourceType": "official-app-icon",
+  "website": "https://farolatino.com"
+ },
+ "featurefm": {
+  "file": "featurefm.svg",
+  "name": "feature.fm",
+  "notes": "Favicon SVG oficial (símbolo de feature.fm).",
+  "slugs": [
+   "chatmu-social-featurefm-audiencia",
+   "chatmu-social-featurefm-futuresave",
+   "chatmu-social-featurefm-mapa",
+   "chatmu-social-featurefm-presave",
+   "chatmu-social-featurefm-shortlink-biolink",
+   "chatmu-social-featurefm-smartlink"
+  ],
+  "source": "https://feature.fm/img/favicon.svg",
+  "sourceType": "official-app-icon",
+  "website": "https://feature.fm"
+ },
+ "feiyr": {
+  "country": "DE",
+  "file": "feiyr.png",
+  "name": "Feiyr",
+  "notes": "Icono 192x192.",
+  "slugs": [
+   "chatmu-dist-feiyr"
+  ],
+  "source": "https://www.feiyr.com/_assets/bad2555364b642682fa5bc174f31d22f/Favicons/feiyr/favicon-192x192.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.feiyr.com"
+ },
+ "fil-mjus": {
+  "country": "]",
+  "file": "fil-mjus.svg",
+  "name": "FilmJUS",
+  "slugs": [
+   "chatmu-pro-fil-mjus"
+  ],
+  "source": "https://www.filmjus.hu/assets/uploads/logo/logo.svg",
+  "sourceType": "official-site",
+  "website": "https://www.filmjus.hu"
+ },
+ "filmautor": {
+  "country": "]",
+  "name": "FILMAUTOR",
+  "notes": "Sitio no localizable.",
+  "slugs": [
+   "chatmu-pro-filmautor"
+  ]
+ },
+ "filscap": {
+  "country": "]",
+  "name": "FILSCAP",
+  "notes": "filscap.com.ph tras Cloudflare/no responde.",
+  "slugs": [
+   "chatmu-pro-filscap"
+  ]
+ },
+ "flipdistro": {
+  "file": "flipdistro.png",
+  "name": "FlipDistro",
+  "notes": "Icono de logo 3375x3375 del sitio (redimensionado a 1024).",
+  "slugs": [
+   "chatmu-dist-flipdistro"
+  ],
+  "source": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69aab524780ee9298dbd94da/23e5d27e0_logoicon.png",
+  "sourceType": "official-site",
+  "website": "https://flipdistromusic.com"
+ },
+ "fole-publishing": {
+  "file": "fole-publishing.png",
+  "name": "FOLE PUBLISHING",
+  "notes": "Icono del sitio 192x192.",
+  "slugs": [
+   "chatmu-dist-fole-publishing"
+  ],
+  "source": "https://folepublishing.com/wp-content/uploads/2020/03/cropped-fole1-1-192x192.png",
+  "sourceType": "official-app-icon",
+  "website": "https://folepublishing.com"
+ },
+ "foundation": {
+  "name": "Foundation",
+  "notes": "foundationmusic.co redirige a una pagina \"lander\" de dominio estacionado; sin sitio activo.",
+  "slugs": [
+   "chatmu-dist-foundation"
+  ],
+  "website": "https://foundationmusic.co"
+ },
+ "fresible": {
+  "file": "fresible.png",
+  "name": "Fresible",
+  "notes": "Icono del sitio 192x192.",
+  "slugs": [
+   "chatmu-dist-fresible"
+  ],
+  "source": "https://fresible.com/wp-content/uploads/2021/06/cropped-Fresible-logo-black-01-copy-192x192.png",
+  "sourceType": "official-app-icon",
+  "website": "https://fresible.com"
+ },
+ "fuga": {
+  "country": "NL",
+  "file": "fuga.svg",
+  "name": "FUGA",
+  "slugs": [
+   "chatmu-dist-fuga"
+  ],
+  "source": "https://fuga.com/wp-content/themes/fuga/images/FUGA_logo_blue.svg",
+  "sourceType": "official-site",
+  "website": "https://fuga.com"
+ },
+ "g-y-r-o": {
+  "country": "AU",
+  "file": "g-y-r-o.png",
+  "name": "G.Y.R.O.",
+  "notes": "Logotipo primario negro 7652x1500 (redimensionado a 2000 de ancho).",
+  "slugs": [
+   "chatmu-dist-g-y-r-o"
+  ],
+  "source": "https://cdn.prod.website-files.com/689f5ec22159e6b08993db24/68a6b6e2bf2a2a81b39cc81b_GYRO_Primary_Black_RGB.png",
+  "sourceType": "official-site",
+  "website": "https://www.gyro.music"
+ },
+ "gamma": {
+  "name": "gamma.",
+  "notes": "gamma.media no resuelve (DNS); gamma.com redirige a otra empresa. Sin fuente fiable.",
+  "slugs": [
+   "chatmu-dist-gamma"
+  ],
+  "website": "https://www.gamma.media"
+ },
+ "gedar": {
+  "country": "]",
+  "name": "GEDAR",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-gedar"
+  ]
+ },
+ "gema": {
+  "country": "]",
+  "file": "gema.png",
+  "name": "GEMA",
+  "notes": "Icono oficial 196x196.",
+  "slugs": [
+   "chatmu-pro-gema"
+  ],
+  "source": "https://www.gema.de/documents/20121/48242/favicon-196x196.png/1ae88da4-e8fe-eb47-706d-c9cd54eab853",
+  "sourceType": "official-app-icon",
+  "website": "https://www.gema.de"
+ },
+ "gestor": {
+  "country": "]",
+  "file": "gestor.svg",
+  "name": "GESTOR",
+  "notes": "Símbolo del sitio (versión solo isotipo).",
+  "slugs": [
+   "chatmu-pro-gestor"
+  ],
+  "source": "https://www.gestor.cz/gestor_only_logo.svg",
+  "sourceType": "official-site",
+  "website": "https://www.gestor.cz"
+ },
+ "ghamro": {
+  "country": "]",
+  "name": "GHAMRO",
+  "notes": "Sitio no responde.",
+  "slugs": [
+   "chatmu-pro-ghamro"
+  ]
+ },
+ "gmr": {
+  "country": "]",
+  "name": "GMR",
+  "notes": "gmrmusic.com tras Cloudflare.",
+  "slugs": [
+   "chatmu-pro-gmr"
+  ]
+ },
+ "golden-dynamic": {
+  "file": "golden-dynamic.png",
+  "name": "Golden Dynamic",
+  "notes": "Icono del sitio 270x270.",
+  "slugs": [
+   "chatmu-dist-golden-dynamic"
+  ],
+  "source": "https://www.gdeasia.com/wp-content/uploads/2018/10/cropped-cropped-logo-full-270x270.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.gdeasia.com"
+ },
+ "gvl": {
+  "country": "]",
+  "file": "gvl.png",
+  "name": "GVL",
+  "notes": "152x152 px (baja resolución); no hay versión mayor.",
+  "slugs": [
+   "chatmu-pro-gvl",
+   "chatmu-royalty-gvl"
+  ],
+  "source": "https://www.gvl.de/themes/custom/favicons/apple-icon-152x152.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.gvl.de"
+ },
+ "hds": {
+  "country": "]",
+  "file": "hds.svg",
+  "name": "HDS-ZAMP",
+  "slugs": [
+   "chatmu-pro-hds"
+  ],
+  "source": "https://www.hds.hr/wp-content/themes/hds/public/img/icons/logo.svg",
+  "sourceType": "official-site",
+  "website": "https://www.hds.hr"
+ },
+ "horusmusic": {
+  "country": "GB",
+  "name": "Horus Music",
+  "notes": "horusmusic.com redirige a pagina \"lander\" de dominio estacionado.",
+  "slugs": [
+   "chatmu-dist-horusmusic"
+  ],
+  "website": "https://horusmusic.com"
+ },
+ "hungart": {
+  "country": "]",
+  "name": "HUNGART",
+  "notes": "hungart.hu es una empresa de transporte de arte, no la sociedad.",
+  "slugs": [
+   "chatmu-pro-hungart"
+  ]
+ },
+ "iaf": {
+  "country": "]",
+  "name": "IAF",
+  "notes": "Sin sitio oficial localizable.",
+  "slugs": [
+   "chatmu-pro-iaf"
+  ]
+ },
+ "identifyy": {
+  "file": "identifyy.png",
+  "name": "Identifyy",
+  "notes": "Servido como WebP; convertido a PNG con sips.",
+  "slugs": [
+   "chatmu-royalty-identifyy"
+  ],
+  "source": "https://images.squarespace-cdn.com/content/v1/5f3dc06f287e216fadb647c3/1601985801054-7GW14KGBCY8YZAODPHUE/ID_logo.png?format=1500w",
+  "sourceType": "official-site",
+  "website": "https://www.identifyy.com"
+ },
+ "identity-music": {
+  "country": "GB",
+  "file": "identity-music.png",
+  "name": "Identity Music",
+  "notes": "webclip 256x256.",
+  "slugs": [
+   "chatmu-dist-identity-music"
+  ],
+  "source": "https://cdn.prod.website-files.com/682afb331fe01d04cfdd570f/6849ab7b9188eb726402d9bc_webclip.png",
+  "sourceType": "official-app-icon",
+  "website": "https://identitymusic.com"
+ },
+ "idol": {
+  "country": "FR",
+  "name": "IDOL",
+  "notes": "El unico icono accesible mide 135x134 (menos de 180 px); sin SVG ni mayor resolucion.",
+  "slugs": [
+   "chatmu-dist-idol"
+  ],
+  "website": "https://idol.io"
+ },
+ "igroove": {
+  "name": "iGroove",
+  "notes": "igroove.com esta a la venta (nameagents); empresa sin sitio activo.",
+  "slugs": [
+   "chatmu-dist-igroove"
+  ],
+  "website": "https://igroove.com"
+ },
+ "imro": {
+  "country": "]",
+  "file": "imro.svg",
+  "name": "IMRO",
+  "slugs": [
+   "chatmu-pro-imro"
+  ],
+  "source": "https://www.imro.ie/wp-content/uploads/2021/03/imro-logo.svg",
+  "sourceType": "official-site",
+  "website": "https://www.imro.ie"
+ },
+ "imusician": {
+  "country": "CH",
+  "file": "imusician.svg",
+  "name": "iMusician",
+  "notes": "Icono SVG oficial (favicon).",
+  "slugs": [
+   "chatmu-dist-imusician"
+  ],
+  "source": "https://imusician.pro/favicon.svg",
+  "sourceType": "official-app-icon",
+  "website": "https://imusician.pro"
+ },
+ "indautor": {
+  "country": "MX",
+  "file": "indautor.png",
+  "name": "INDAUTOR",
+  "notes": "PNG 925x240 (lado menor 240, en rango 180-255; sin SVG disponible). Descargado de upload.wikimedia.org (Commons).",
+  "slugs": [
+   "chatmu-reg-indautor"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_INDAUTOR.png",
+  "sourceType": "wikimedia",
+  "website": "https://www.indautor.gob.mx"
+ },
+ "indecopi": {
+  "country": "PE",
+  "name": "INDECOPI",
+  "notes": "Sitio no resuelve.",
+  "slugs": [
+   "chatmu-reg-indecopi"
+  ]
+ },
+ "ingrooves": {
+  "country": "US",
+  "name": "Ingrooves",
+  "notes": "ingrooves.com responde 403 a cualquier cliente automatizado; sin fuente alternativa (Wikimedia API bloqueada por limite de peticiones).",
+  "slugs": [
+   "chatmu-dist-ingrooves"
+  ],
+  "website": "https://ingrooves.com"
+ },
+ "innercat": {
+  "file": "innercat.png",
+  "name": "InnerCat Music Group",
+  "slugs": [
+   "chatmu-dist-innercat"
+  ],
+  "source": "https://innercatmusic.com/wp-content/uploads/2026/04/innercatmusic_group_r_logo.png",
+  "sourceType": "official-site",
+  "website": "https://innercatmusic.com"
+ },
+ "inpi-fr": {
+  "country": "FR",
+  "file": "inpi-fr.png",
+  "name": "INPI",
+  "notes": "Icono oficial del INPI, 801x800 (URL descargada: favicon_192x192.png del sitio, que sirve la imagen grande).",
+  "slugs": [
+   "chatmu-reg-inpi-fr"
+  ],
+  "source": "https://www.inpi.fr/themes/custom/inpi/favicon_192x192.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.inpi.fr"
+ },
+ "interspace": {
+  "file": "interspace.png",
+  "name": "InterSpace",
+  "notes": "Icono 192x192.",
+  "slugs": [
+   "chatmu-dist-interspace"
+  ],
+  "source": "https://interspacemusic.com/assets/img/icon-192.png",
+  "sourceType": "official-app-icon",
+  "website": "https://interspacemusic.com"
+ },
+ "ipa-au": {
+  "country": "AU",
+  "file": "ipa-au.svg",
+  "name": "IP Australia",
+  "notes": "Favicon SVG oficial (IPAus, fondo oscuro incluido).",
+  "slugs": [
+   "chatmu-reg-ipa-au"
+  ],
+  "source": "https://www.ipaustralia.gov.au/-/media/Extension-Themes/IPAustralia/images/favions/IPA---Favicon-32x32.svg",
+  "sourceType": "official-app-icon",
+  "website": "https://www.ipaustralia.gov.au"
+ },
+ "ipo-uk": {
+  "country": "GB",
+  "name": "UK IPO",
+  "notes": "Sin logo propio accesible.",
+  "slugs": [
+   "chatmu-reg-ipo-uk"
+  ]
+ },
+ "ipophil-ph": {
+  "country": "PH",
+  "name": "IPOPHL",
+  "notes": "Solo en Commons (bloqueado por 429).",
+  "slugs": [
+   "chatmu-reg-ipophil-ph"
+  ],
+  "website": "https://www.ipophil.gov.ph"
+ },
+ "iprs": {
+  "country": "]",
+  "name": "IPRS",
+  "notes": "iprs.org tras Cloudflare.",
+  "slugs": [
+   "chatmu-pro-iprs"
+  ]
+ },
+ "iswc-cisac": {
+  "name": "ISWC (CISAC)",
+  "notes": "Logo 288x83.",
+  "slugs": [
+   "chatmu-royalty-iswc-cisac"
+  ]
+ },
+ "jacap": {
+  "country": "]",
+  "name": "JACAP",
+  "notes": "jacap.com tras Cloudflare.",
+  "slugs": [
+   "chatmu-pro-jacap"
+  ]
+ },
+ "jaspar": {
+  "country": "]",
+  "file": "jaspar.png",
+  "name": "JASPAR",
+  "notes": "Icono del sitio 300x300.",
+  "slugs": [
+   "chatmu-pro-jaspar"
+  ],
+  "source": "https://jaspar.or.jp/wp-content/uploads/2026/01/J-300x300.png",
+  "sourceType": "official-app-icon",
+  "website": "https://jaspar.or.jp"
+ },
+ "jasrac": {
+  "country": "]",
+  "file": "jasrac.svg",
+  "name": "JASRAC",
+  "slugs": [
+   "chatmu-pro-jasrac"
+  ],
+  "source": "https://www.jasrac.or.jp/assets/image/site-logo.svg",
+  "sourceType": "official-site",
+  "website": "https://www.jasrac.or.jp"
+ },
+ "k7": {
+  "country": "DE",
+  "file": "k7.png",
+  "name": "!K7 Music",
+  "notes": "Icono del sitio 192x192.",
+  "slugs": [
+   "chatmu-dist-k7"
+  ],
+  "source": "https://k7.com/wp-content/uploads/2026/05/cropped-k7_favicon-192x192.png",
+  "sourceType": "official-app-icon",
+  "website": "https://k7.com"
+ },
+ "kazak": {
+  "country": "]",
+  "name": "KAZAK",
+  "notes": "Sitio solo con JS; sin logo accesible.",
+  "slugs": [
+   "chatmu-pro-kazak"
+  ]
+ },
+ "kcc-kr": {
+  "country": "KR",
+  "file": "kcc-kr.png",
+  "name": "Korea Copyright Commission",
+  "notes": "Imagen og:logo oficial, 1980x1040.",
+  "slugs": [
+   "chatmu-reg-kcc-kr"
+  ],
+  "source": "https://www.copyright.or.kr/images/logo_og.png",
+  "sourceType": "official-site",
+  "website": "https://www.copyright.or.kr"
+ },
+ "kecobo": {
+  "country": "KE",
+  "name": "KECOBO",
+  "notes": "Sitio no accesible.",
+  "slugs": [
+   "chatmu-reg-kecobo"
+  ]
+ },
+ "kobalt": {
+  "name": "Kobalt",
+  "notes": "Sitio bloquea (403).",
+  "slugs": [
+   "chatmu-royalty-kobalt"
+  ]
+ },
+ "koda": {
+  "country": "]",
+  "name": "KODA",
+  "notes": "El logo del encabezado (MenuKodaLogo.png) devuelve HTML al descargar; sin otra fuente.",
+  "slugs": [
+   "chatmu-pro-koda"
+  ]
+ },
+ "kolaa": {
+  "country": "]",
+  "name": "KOLAA",
+  "notes": "Sitio no responde.",
+  "slugs": [
+   "chatmu-pro-kolaa"
+  ]
+ },
+ "komca": {
+  "country": "]",
+  "name": "KOMCA",
+  "notes": "Sitio solo con JS; sin logo accesible.",
+  "slugs": [
+   "chatmu-pro-komca"
+  ]
+ },
+ "kontor-new-media": {
+  "country": "DE",
+  "file": "kontor-new-media.png",
+  "name": "Kontor New Media",
+  "notes": "Icono del sitio 200x200 (el SVG completo trae texto blanco).",
+  "slugs": [
+   "chatmu-dist-kontor-new-media"
+  ],
+  "source": "https://kontornewmedia.com/wp-content/uploads/2025/02/Kontor-New-Media-Website-Icon-200x200.png",
+  "sourceType": "official-app-icon",
+  "website": "https://kontornewmedia.com"
+ },
+ "kopiosto": {
+  "country": "]",
+  "file": "kopiosto.svg",
+  "name": "Kopiosto",
+  "slugs": [
+   "chatmu-pro-kopiosto"
+  ],
+  "source": "https://kopiosto.fi/wp-content/themes/kopiosto/assets/images/kopiosto_logo-tumma.svg",
+  "sourceType": "official-site",
+  "website": "https://www.kopiosto.fi"
+ },
+ "koscap": {
+  "country": "]",
+  "file": "koscap.png",
+  "name": "KOSCAP",
+  "notes": "Favicon 112x117 (baja resolución, no hay otra fuente).",
+  "slugs": [
+   "chatmu-pro-koscap"
+  ],
+  "source": "https://www.koscap.or.kr/images/favi.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.koscap.or.kr"
+ },
+ "ktrwa": {
+  "country": "]",
+  "file": "ktrwa.png",
+  "name": "KTRWA",
+  "notes": "213x38 px (baja resolución).",
+  "slugs": [
+   "chatmu-pro-ktrwa"
+  ],
+  "source": "https://www.ktrwa.or.kr/images/web/logo.png",
+  "sourceType": "official-site",
+  "website": "https://www.ktrwa.or.kr"
+ },
+ "kudos": {
+  "country": "GB",
+  "file": "kudos.png",
+  "name": "Kudos Records",
+  "notes": "Icono cuadrado 270x270.",
+  "slugs": [
+   "chatmu-dist-kudos"
+  ],
+  "source": "https://kudosrecords.co.uk/wp-content/uploads/2019/01/cropped-kudos_logo_square-270x270.png",
+  "sourceType": "official-app-icon",
+  "website": "https://kudosrecords.co.uk"
+ },
+ "kuvasto": {
+  "country": "]",
+  "file": "kuvasto.svg",
+  "name": "Kuvasto",
+  "slugs": [
+   "chatmu-pro-kuvasto"
+  ],
+  "source": "https://kuvasto.fi/hallinta/wp-content/themes/kuvasto2021/images/logo.svg",
+  "sourceType": "official-site",
+  "website": "https://www.kuvasto.fi"
+ },
+ "label-engine": {
+  "country": "NL",
+  "file": "label-engine.svg",
+  "name": "Label Engine",
+  "slugs": [
+   "chatmu-dist-label-engine"
+  ],
+  "source": "https://label-engine.com/img/Logo.svg",
+  "sourceType": "official-site",
+  "website": "https://label-engine.com"
+ },
+ "labelworx": {
+  "file": "labelworx.png",
+  "name": "LabelWorx",
+  "notes": "apple-touch-icon 180x180.",
+  "slugs": [
+   "chatmu-dist-labelworx"
+  ],
+  "source": "https://labelworx.com/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://labelworx.com"
+ },
+ "landr": {
+  "country": "CA",
+  "file": "landr.png",
+  "name": "LANDR",
+  "notes": "Icono 512x512 del sitio (JPG convertido a PNG; el SVG del logotipo es blanco).",
+  "slugs": [
+   "chatmu-dist-landr"
+  ],
+  "source": "https://cdn.prod.website-files.com/66451c84f87c605764b3d93a/6aeb8c4a56eefe4ded5d2f48_LANDR_Favicon_192%20(1).jpg",
+  "sourceType": "official-app-icon",
+  "website": "https://www.landr.com"
+ },
+ "latga": {
+  "country": "]",
+  "file": "latga.svg",
+  "name": "LATGA",
+  "slugs": [
+   "chatmu-pro-latga"
+  ],
+  "source": "https://www.latga.lt/wp-content/themes/wam/assets/images/latga-logo-black.svg",
+  "sourceType": "official-site",
+  "website": "https://www.latga.lt"
+ },
+ "lescosaa": {
+  "country": "]",
+  "file": "lescosaa.png",
+  "name": "LESCOSAA",
+  "slugs": [
+   "chatmu-pro-lescosaa"
+  ],
+  "source": "https://lescosaa.org.ls/wp-content/uploads/2026/07/lescosaa_logo-removebg-preview.png",
+  "sourceType": "official-site",
+  "website": "https://lescosaa.org.ls"
+ },
+ "lira": {
+  "country": "]",
+  "file": "lira.png",
+  "name": "Lira",
+  "notes": "Icono 192x192.",
+  "slugs": [
+   "chatmu-pro-lira"
+  ],
+  "source": "https://www.lira.nl/dist/lira/images/android-icon-192x192.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.lira.nl"
+ },
+ "lita": {
+  "country": "]",
+  "file": "lita.png",
+  "name": "LITA",
+  "notes": "Descargado como WebP 314x248 y convertido a PNG.",
+  "slugs": [
+   "chatmu-pro-lita"
+  ],
+  "source": "https://images.squarespace-cdn.com/content/v1/53bacdc8e4b0e99c83a90ee4/9c813e9a-c3a4-4542-8fc5-81f22203cbb5/lita-logo-web3.png?format=1000w",
+  "sourceType": "official-site",
+  "website": "https://www.lita.sk"
+ },
+ "literar-mechana": {
+  "country": "]",
+  "file": "literar-mechana.png",
+  "name": "Literar-Mechana",
+  "notes": "Única fuente es JPG 350x118 (convertido a PNG, baja resolución).",
+  "slugs": [
+   "chatmu-pro-literar-mechana"
+  ],
+  "source": "https://www.literar.at/images/default-source/default-album/litera_logo_4c.jpg",
+  "sourceType": "official-site",
+  "website": "https://www.literar.at"
+ },
+ "macp": {
+  "country": "]",
+  "file": "macp.png",
+  "name": "MACP",
+  "notes": "250x76 px (baja resolución).",
+  "slugs": [
+   "chatmu-pro-macp"
+  ],
+  "source": "https://www.macp.com.my/storage/logo/logo_macp_250.png",
+  "sourceType": "official-site",
+  "website": "https://www.macp.com.my"
+ },
+ "marmoset": {
+  "country": "US",
+  "file": "marmoset.png",
+  "name": "Marmoset",
+  "notes": "PNG 180x180 (único tamaño disponible, rango 180-255).",
+  "slugs": [
+   "chatmu-royalty-marmoset"
+  ],
+  "source": "https://www.marmosetmusic.com/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.marmosetmusic.com"
+ },
+ "masa": {
+  "country": "]",
+  "file": "masa.svg",
+  "name": "MASA",
+  "notes": "Favicon SVG del portal.",
+  "slugs": [
+   "chatmu-pro-masa"
+  ],
+  "source": "https://www.masa.mu/favicon.svg",
+  "sourceType": "official-site",
+  "website": "https://www.masa.mu"
+ },
+ "mcps": {
+  "country": "]",
+  "file": "mcps.png",
+  "name": "MCPS (PRS for Music)",
+  "notes": "MCPS opera dentro de PRS for Music y comparte su sitio; se usa el logo de PRS for Music (199x148).",
+  "slugs": [
+   "chatmu-pro-mcps",
+   "chatmu-royalty-mcps"
+  ],
+  "source": "https://images.eu.ctfassets.net/qxls7070rsly/1okhC4vD1UKLmVDXy0vgKI/e0930bcf221b315c378e36b7427a60bc/prs_logo.png",
+  "sourceType": "official-site",
+  "website": "https://www.prsformusic.com"
+ },
+ "mcsc": {
+  "country": "]",
+  "file": "mcsc.png",
+  "name": "MCSC",
+  "notes": "422x88 px.",
+  "slugs": [
+   "chatmu-pro-mcsc"
+  ],
+  "source": "https://www.mcsc.com.cn/static/img/bailogo.png",
+  "sourceType": "official-site",
+  "website": "https://www.mcsc.com.cn"
+ },
+ "mcsk": {
+  "country": "]",
+  "name": "MCSK",
+  "notes": "El dominio mcsk.or.ke sirve contenido ajeno (casino); no es fiable.",
+  "slugs": [
+   "chatmu-pro-mcsk"
+  ]
+ },
+ "mct": {
+  "country": "]",
+  "name": "MCT",
+  "notes": "mct.or.th no responde; mct.co.th es otra empresa.",
+  "slugs": [
+   "chatmu-pro-mct"
+  ]
+ },
+ "mesam": {
+  "country": "]",
+  "name": "MESAM",
+  "notes": "Solo hay un PNG blanco sobre transparente 141x40.",
+  "slugs": [
+   "chatmu-pro-mesam"
+  ]
+ },
+ "metropolitan-groove-merchants": {
+  "country": "AU",
+  "name": "Metropolitan Groove Merchants",
+  "notes": "mgm.com.au redirige a pagina \"lander\" de dominio estacionado.",
+  "slugs": [
+   "chatmu-dist-metropolitan-groove-merchants"
+  ],
+  "website": "https://mgm.com.au"
+ },
+ "mogul": {
+  "file": "mogul.png",
+  "name": "Mogul",
+  "notes": "webclip 256x256 (fondo negro).",
+  "slugs": [
+   "chatmu-dist-mogul"
+  ],
+  "source": "https://www.mogul.com/webclip.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.mogul.com"
+ },
+ "mrcsn": {
+  "country": "]",
+  "file": "mrcsn.png",
+  "name": "MRCSN",
+  "notes": "Music Royalty Collection Society Nepal.",
+  "slugs": [
+   "chatmu-pro-mrcsn"
+  ],
+  "source": "https://www.mrcsn.org/mrcsn-logo.png",
+  "sourceType": "official-site",
+  "website": "https://www.mrcsn.org"
+ },
+ "mrights": {
+  "country": "]",
+  "file": "mrights.png",
+  "name": "MRIGHTS",
+  "notes": "Apple-touch-icon 180x180.",
+  "slugs": [
+   "chatmu-pro-mrights"
+  ],
+  "source": "https://www.mrights.it/static/favicon/apple-icon-180x180.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.mrights.it"
+ },
+ "msg": {
+  "country": "]",
+  "name": "MSG",
+  "notes": "msg.org.tr tras Cloudflare.",
+  "slugs": [
+   "chatmu-pro-msg"
+  ]
+ },
+ "music-vine": {
+  "country": "GB",
+  "name": "Music Vine",
+  "notes": "Sin logo utilizable.",
+  "slugs": [
+   "chatmu-royalty-music-vine"
+  ]
+ },
+ "musicadders": {
+  "file": "musicadders.png",
+  "name": "MUSICADDERS",
+  "notes": "Icono 512x512.",
+  "slugs": [
+   "chatmu-dist-musicadders"
+  ],
+  "source": "https://www.musicadders.com/icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.musicadders.com"
+ },
+ "musicbed": {
+  "country": "US",
+  "file": "musicbed.png",
+  "name": "Musicbed",
+  "notes": "PNG 192x192 (único tamaño disponible, rango 180-255).",
+  "slugs": [
+   "chatmu-royalty-musicbed"
+  ],
+  "source": "https://cdn.musicbed.com/image/upload/v1523550146/favicons/android-icon-192x192.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.musicbed.com"
+ },
+ "musicnation": {
+  "country": "JO",
+  "name": "MusicNation",
+  "notes": "No se encontro sitio oficial (musicnation.org esta en venta, dominio no relacionado).",
+  "slugs": [
+   "chatmu-pro-musicnation"
+  ]
+ },
+ "must": {
+  "country": "TW",
+  "name": "MÜST",
+  "notes": "Sitio must.org.tw no expone logo descargable (SVG/PNG) en el HTML; Wikimedia sin resultado.",
+  "slugs": [
+   "chatmu-pro-must"
+  ],
+  "website": "https://www.must.org.tw"
+ },
+ "myndstef": {
+  "country": "IS",
+  "name": "Myndstef",
+  "notes": "Solo favicon de 16x16 en myndstef.is.",
+  "slugs": [
+   "chatmu-pro-myndstef"
+  ],
+  "website": "https://myndstef.is"
+ },
+ "nascam": {
+  "country": "NA",
+  "file": "nascam.png",
+  "name": "NASCAM",
+  "notes": "PNG 1254x1254 del sitio oficial nascam.org.na",
+  "slugs": [
+   "chatmu-pro-nascam"
+  ],
+  "source": "https://nascam.org.na/wp-content/uploads/2025/03/NASCAM-Logo-Transparent-background.png",
+  "sourceType": "official-site",
+  "website": "https://nascam.org.na"
+ },
+ "ncac-cn": {
+  "country": "CN",
+  "name": "NCAC",
+  "notes": "Sin fuente.",
+  "slugs": [
+   "chatmu-reg-ncac-cn"
+  ]
+ },
+ "ncb": {
+  "country": "DK",
+  "file": "ncb.png",
+  "name": "NCB",
+  "notes": "PNG 139x137 (baja resolucion; unica fuente oficial). Logo n(c)b de ncb.dk, supuesto Nordic Copyright Bureau",
+  "slugs": [
+   "chatmu-pro-ncb"
+  ],
+  "source": "https://www.ncb.dk/wp-content/uploads/2016/06/logga_blue.png",
+  "sourceType": "official-site",
+  "website": "https://www.ncb.dk"
+ },
+ "ncc-ng": {
+  "country": "NG",
+  "name": "Nigerian Copyright Commission",
+  "notes": "Descarga devolvió HTML.",
+  "slugs": [
+   "chatmu-reg-ncc-ng"
+  ]
+ },
+ "ncip": {
+  "country": "BY",
+  "name": "NCIP",
+  "notes": "ncip.by devuelve 503; no se pudo obtener el logo.",
+  "slugs": [
+   "chatmu-pro-ncip"
+  ]
+ },
+ "news-nv": {
+  "name": "NEWS NV",
+  "notes": "newsnv.com redirige a HugeDomains (dominio a la venta).",
+  "slugs": [
+   "chatmu-dist-news-nv"
+  ],
+  "website": "https://newsnv.com"
+ },
+ "nextone": {
+  "country": "JP",
+  "name": "NexTone",
+  "notes": "nextone.jp es Aichi Keiki (otra empresa); logo de NexTone en Commons bloqueado por 429.",
+  "slugs": [
+   "chatmu-pro-nextone"
+  ],
+  "website": "https://www.nex-tone.co.jp"
+ },
+ "oaza": {
+  "country": "CZ",
+  "name": "OAZA",
+  "notes": "oaza.cz es una tienda (Elektroaza), no la sociedad de gestion; sitio oficial no identificado.",
+  "slugs": [
+   "chatmu-pro-oaza"
+  ]
+ },
+ "omsa": {
+  "country": "MG",
+  "name": "OMDA",
+  "notes": "Commons (OMDA logo june 2015.png) bloqueado por 429; sitio omda.mg no resuelve.",
+  "slugs": [
+   "chatmu-pro-omsa"
+  ]
+ },
+ "onda": {
+  "country": "DZ",
+  "name": "ONDA",
+  "notes": "onda.dz da timeout; Wikimedia solo muestra un Onda Logo no verificado.",
+  "slugs": [
+   "chatmu-pro-onda"
+  ]
+ },
+ "onda-do": {
+  "country": "DO",
+  "name": "ONDA",
+  "notes": "Logo 500x110 (<180 de lado menor).",
+  "slugs": [
+   "chatmu-reg-onda-do"
+  ],
+  "website": "https://onda.gob.do"
+ },
+ "onerpm": {
+  "country": "US",
+  "file": "onerpm.png",
+  "name": "ONErpm",
+  "notes": "Logotipo 563x200.",
+  "slugs": [
+   "chatmu-dist-onerpm"
+  ],
+  "source": "https://onerpm.com/wp-content/themes/onerpm-v2/assets/images/header-logo-dark.png",
+  "sourceType": "official-site",
+  "website": "https://onerpm.com"
+ },
+ "ooa-s": {
+  "country": "CZ",
+  "name": "OOA-S",
+  "notes": "Solo hay PNG 180x95 en ooas.cz (resolucion insuficiente para wide).",
+  "slugs": [
+   "chatmu-pro-ooa-s"
+  ],
+  "website": "https://www.ooas.cz"
+ },
+ "osa": {
+  "country": "CZ",
+  "file": "osa.svg",
+  "name": "OSA",
+  "notes": "Icono oficial (favicon SVG) de osa.cz",
+  "slugs": [
+   "chatmu-pro-osa"
+  ],
+  "source": "https://www.osa.cz/favicon.svg",
+  "sourceType": "official-site",
+  "website": "https://www.osa.cz"
+ },
+ "pam-cg": {
+  "country": "ME",
+  "name": "PAM CG",
+  "notes": "pam.me responde pero sin logo accesible.",
+  "slugs": [
+   "chatmu-pro-pam-cg"
+  ]
+ },
+ "pias": {
+  "name": "[PIAS]",
+  "notes": "pias.com responde 403 a cualquier cliente automatizado; sin fuente alternativa.",
+  "slugs": [
+   "chatmu-dist-pias"
+  ],
+  "website": "https://pias.com"
+ },
+ "pictoright": {
+  "country": "NL",
+  "name": "Pictoright",
+  "notes": "Sitio solo ofrece iconos tiles/favicon sin logotipo utilizable.",
+  "slugs": [
+   "chatmu-pro-pictoright"
+  ],
+  "website": "https://www.pictoright.nl"
+ },
+ "pirames": {
+  "name": "Pirames International",
+  "notes": "pirames.com falla en TLS/conexion; sin fuente alternativa.",
+  "slugs": [
+   "chatmu-dist-pirames"
+  ],
+  "website": "https://pirames.com"
+ },
+ "ppca": {
+  "country": "AU",
+  "name": "PPCA",
+  "notes": "Commons (PPCA Branding Logo.png) bloqueado por 429; sitio sin logo accesible.",
+  "slugs": [
+   "chatmu-pro-ppca"
+  ],
+  "website": "https://www.ppca.com.au"
+ },
+ "ppl": {
+  "country": "GB",
+  "name": "PPL",
+  "notes": "ppluk.com devuelve 403; Commons bloqueado por 429.",
+  "slugs": [
+   "chatmu-pro-ppl",
+   "chatmu-royalty-ppl"
+  ],
+  "website": "https://www.ppluk.com"
+ },
+ "pra-india": {
+  "country": "IN",
+  "name": "PPL India",
+  "notes": "pplindia.org devuelve 403.",
+  "slugs": [
+   "chatmu-pro-pra-india"
+  ],
+  "website": "https://www.pplindia.org"
+ },
+ "precise-digital": {
+  "country": "GB",
+  "name": "Precise Digital",
+  "notes": "precisedigital.com responde error 500 / sin respuesta.",
+  "slugs": [
+   "chatmu-dist-precise-digital"
+  ],
+  "website": "https://precisedigital.com"
+ },
+ "prolitteris": {
+  "country": "CH",
+  "file": "prolitteris.svg",
+  "name": "ProLitteris",
+  "notes": "Logotipo SVG del encabezado de prolitteris.ch",
+  "slugs": [
+   "chatmu-pro-prolitteris"
+  ],
+  "source": "https://www.prolitteris.ch/_next/static/media/logo.258b1ix6h8i7h.svg",
+  "sourceType": "official-site",
+  "website": "https://www.prolitteris.ch"
+ },
+ "proton": {
+  "file": "proton.png",
+  "name": "Proton Radio",
+  "notes": "Logo de SoundSystem, el servicio de distribucion de Proton Radio (soundsystem.protonradio.com); 512x79.",
+  "slugs": [
+   "chatmu-dist-proton"
+  ],
+  "source": "https://soundsystem.protonradio.com/images/logo_soundsystem.png",
+  "sourceType": "official-site",
+  "website": "https://protonradio.com"
+ },
+ "prs": {
+  "country": "GB",
+  "file": "prs.png",
+  "name": "PRS for Music",
+  "notes": "apple-touch-icon 180x180 (no hay SVG publico en el sitio); existe prs_logo.png 199x148 pero menor",
+  "slugs": [
+   "chatmu-pro-prs"
+  ],
+  "source": "https://www.prsformusic.com/favicon/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.prsformusic.com"
+ },
+ "ra-nz": {
+  "country": "NZ",
+  "file": "ra-nz.svg",
+  "name": "Recorded Music NZ",
+  "notes": "Icono SVG oficial de Recorded Music NZ",
+  "slugs": [
+   "chatmu-pro-ra-nz"
+  ],
+  "source": "https://www.recordedmusic.co.nz/icon/rmnz-favicon.svg",
+  "sourceType": "official-site",
+  "website": "https://www.recordedmusic.co.nz"
+ },
+ "random-sounds": {
+  "file": "random-sounds.png",
+  "name": "Random Sounds",
+  "notes": "Icono 256x256.",
+  "slugs": [
+   "chatmu-dist-random-sounds"
+  ],
+  "source": "https://cdn.prod.website-files.com/6214119534c06869bfc165b0/66f1ca9535175bc41e1e75e2_logo-icon-256.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.sounds.co"
+ },
+ "rao": {
+  "country": "RU",
+  "name": "RAO",
+  "notes": "Solo hay PNG 144x62 (o icono 87x87) en rao.ru; resolucion insuficiente.",
+  "slugs": [
+   "chatmu-pro-rao"
+  ],
+  "website": "https://rao.ru"
+ },
+ "rcpi-es": {
+  "country": "ES",
+  "name": "Registro Central de la Propiedad Intelectual",
+  "notes": "Sin fuente.",
+  "slugs": [
+   "chatmu-reg-rcpi-es"
+  ]
+ },
+ "reaper": {
+  "file": "reaper.png",
+  "name": "REAPER",
+  "notes": "JPG 276x314 convertido a PNG (única fuente; Commons bloqueado por 429). Calidad modesta.",
+  "slugs": [
+   "chatmu-reaper-compose-core",
+   "chatmu-reaper-genre-guide",
+   "chatmu-reaper-make-song",
+   "chatmu-reaper-mix",
+   "chatmu-reaper-render"
+  ],
+  "source": "https://www.reaper.fm/v5img/logo.jpg",
+  "sourceType": "official-site",
+  "website": "https://www.reaper.fm"
+ },
+ "rebeat": {
+  "country": "DE",
+  "file": "rebeat.png",
+  "name": "Rebeat Digital",
+  "notes": "Icono 512x512.",
+  "slugs": [
+   "chatmu-dist-rebeat"
+  ],
+  "source": "https://www.rebeat.com/wp-content/uploads/sites/5/2026/10/cropped-favicon-bunt.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.rebeat.com"
+ },
+ "recordjet": {
+  "country": "DE",
+  "file": "recordjet.png",
+  "name": "recordJet",
+  "notes": "apple-touch-icon 180x180.",
+  "slugs": [
+   "chatmu-dist-recordjet"
+  ],
+  "source": "https://recordjet.com/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.recordjet.com"
+ },
+ "recordunion": {
+  "country": "SE",
+  "file": "recordunion.png",
+  "name": "Record Union",
+  "notes": "Icono 384x384.",
+  "slugs": [
+   "chatmu-dist-recordunion"
+  ],
+  "source": "https://www.recordunion.com/icons/icon-384x384.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.recordunion.com"
+ },
+ "redes-sgc": {
+  "country": "CO",
+  "name": "REDES SGC",
+  "notes": "No se identifico sitio oficial; el SGC de Commons es otra entidad.",
+  "slugs": [
+   "chatmu-pro-redes-sgc"
+  ]
+ },
+ "redeye": {
+  "country": "US",
+  "file": "redeye.png",
+  "name": "Redeye Worldwide",
+  "notes": "Logo del sitio, WebP 1500x529 convertido a PNG (unica fuente).",
+  "slugs": [
+   "chatmu-dist-redeye"
+  ],
+  "source": "https://images.squarespace-cdn.com/content/v1/5e3840dedeb28a1f33cd6a94/1580745080467-OYF8DM7NHVIZ1KZ63HAA/Redeye_logo_No_WW.png?format=1500w",
+  "sourceType": "official-site",
+  "website": "https://www.redeyeworldwide.com"
+ },
+ "registro-cl": {
+  "country": "CL",
+  "name": "Registro de Propiedad Intelectual Chile",
+  "notes": "Sitio no resuelve.",
+  "slugs": [
+   "chatmu-reg-registro-cl"
+  ]
+ },
+ "republic-of-music": {
+  "country": "GB",
+  "file": "republic-of-music.png",
+  "name": "Republic of Music",
+  "notes": "Favicon 256x256.",
+  "slugs": [
+   "chatmu-dist-republic-of-music"
+  ],
+  "source": "https://cdn.prod.website-files.com/64f4f4c15bfe585e2737423f/64f4f4c15bfe585e2737428b_Favicon%20256.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.republicofmusic.net"
+ },
+ "reservoir": {
+  "name": "Reservoir",
+  "notes": "Solo PNG 207x128 / icono blanco.",
+  "slugs": [
+   "chatmu-royalty-reservoir"
+  ]
+ },
+ "revelator": {
+  "bg": "dark",
+  "file": "revelator.svg",
+  "name": "Revelator",
+  "notes": "Logotipo SVG blanco (pensado para fondo oscuro).",
+  "slugs": [
+   "chatmu-dist-revelator",
+   "chatmu-dist-revelator-alta-release",
+   "chatmu-dist-revelator-distribucion",
+   "chatmu-dist-revelator-fechas",
+   "chatmu-dist-revelator-impersonate",
+   "chatmu-dist-revelator-mapa",
+   "chatmu-dist-revelator-metadatos",
+   "chatmu-dist-revelator-migracion",
+   "chatmu-dist-revelator-takedown"
+  ],
+  "source": "https://revelator.com/svg/logo.svg",
+  "sourceType": "official-site",
+  "website": "https://revelator.com"
+ },
+ "riaa-isrc": {
+  "country": "US",
+  "name": "RIAA (US ISRC Agency)",
+  "notes": "Sitio bloquea (403).",
+  "slugs": [
+   "chatmu-royalty-riaa-isrc"
+  ]
+ },
+ "rock-mobile": {
+  "file": "rock-mobile.png",
+  "name": "Rock Mobile",
+  "notes": "Baja resolucion (346x80), unica fuente.",
+  "slugs": [
+   "chatmu-dist-rock-mobile"
+  ],
+  "source": "https://rockmobile.com/images/logo_rockmobile.png",
+  "sourceType": "official-site",
+  "website": "https://rockmobile.com"
+ },
+ "rocnation-distribution": {
+  "country": "US",
+  "file": "rocnation-distribution.png",
+  "name": "ROC Nation Distribution",
+  "notes": "apple-touch-icon 180x180 (R negra sobre transparente).",
+  "slugs": [
+   "chatmu-dist-rocnation-distribution"
+  ],
+  "source": "https://www.rocnationdistro.com/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.rocnationdistro.com"
+ },
+ "rospatent": {
+  "country": "RU",
+  "name": "Rospatent",
+  "notes": "Escudo 180x128 (<180).",
+  "slugs": [
+   "chatmu-reg-rospatent"
+  ],
+  "website": "https://rospatent.gov.ru"
+ },
+ "routenote": {
+  "country": "GB",
+  "file": "routenote.png",
+  "name": "RouteNote",
+  "notes": "apple-touch-icon 180x180.",
+  "slugs": [
+   "chatmu-dist-routenote"
+  ],
+  "source": "https://routenote.com/_assets/icons/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://routenote.com"
+ },
+ "rpi-cr": {
+  "country": "CR",
+  "name": "RPI Costa Rica",
+  "notes": "Sin fuente.",
+  "slugs": [
+   "chatmu-reg-rpi-cr"
+  ]
+ },
+ "rpi-gt": {
+  "country": "GT",
+  "name": "RPI Guatemala",
+  "notes": "Sin fuente.",
+  "slugs": [
+   "chatmu-reg-rpi-gt"
+  ]
+ },
+ "rpi-ni": {
+  "country": "NI",
+  "name": "RPI Nicaragua",
+  "notes": "Sin fuente.",
+  "slugs": [
+   "chatmu-reg-rpi-ni"
+  ]
+ },
+ "rpi-sv": {
+  "country": "SV",
+  "name": "RPI El Salvador",
+  "notes": "Sitio bloquea (403).",
+  "slugs": [
+   "chatmu-reg-rpi-sv"
+  ]
+ },
+ "rra": {
+  "country": "NZ",
+  "name": "RRA",
+  "notes": "Sin sitio/logo identificable de la sociedad (rra.nz y rra.co.nz son empresas no relacionadas).",
+  "slugs": [
+   "chatmu-pro-rra"
+  ]
+ },
+ "sabam": {
+  "country": "BE",
+  "file": "sabam.svg",
+  "name": "SABAM",
+  "slugs": [
+   "chatmu-pro-sabam"
+  ],
+  "source": "https://www.sabam.be/hubfs/Sabam-color-rgb.svg",
+  "sourceType": "official-site",
+  "website": "https://www.sabam.be"
+ },
+ "sacd": {
+  "country": "FR",
+  "file": "sacd.png",
+  "name": "SACD",
+  "notes": "PNG 320x104 (el sitio no publica version mayor)",
+  "slugs": [
+   "chatmu-pro-sacd"
+  ],
+  "source": "https://www.sacd.fr/themes/sacd/logo.png",
+  "sourceType": "official-site",
+  "website": "https://www.sacd.fr"
+ },
+ "sacem": {
+  "country": "FR",
+  "file": "sacem.svg",
+  "name": "SACEM",
+  "notes": "Logo 2025 de Wikimedia Commons",
+  "slugs": [
+   "chatmu-pro-sacem"
+  ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/LOGO_SACEM_2025.svg",
+  "sourceType": "wikimedia",
+  "website": "https://www.sacem.fr"
+ },
+ "sacemlux": {
+  "country": "LU",
+  "file": "sacemlux.png",
+  "name": "SACEM Luxembourg",
+  "notes": "apple-touch-icon 180x180 de sacem.lu (sociedad luxemburguesa distinta de SACEM Francia)",
+  "slugs": [
+   "chatmu-pro-sacemlux"
+  ],
+  "source": "https://sacem.lu/images/favicon/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://sacem.lu"
+ },
+ "sacenc": {
+  "country": "FR",
+  "name": "SACENC",
+  "notes": "No se encontro sitio oficial.",
+  "slugs": [
+   "chatmu-pro-sacenc"
+  ]
+ },
+ "sacim": {
+  "country": "SV",
+  "name": "SACIM",
+  "notes": "Dominio sacim.org.sv no resuelve.",
+  "slugs": [
+   "chatmu-pro-sacim"
+  ]
+ },
+ "sack": {
+  "country": "KR",
+  "name": "SACK",
+  "notes": "sack.or.kr rechaza la conexion.",
+  "slugs": [
+   "chatmu-pro-sack"
+  ]
+ },
+ "sacm": {
+  "country": "MX",
+  "file": "sacm.png",
+  "name": "SACM",
+  "notes": "Fuente oficial es JPEG 522x385 (el .gif es en realidad JPEG); convertido a PNG sin alterar",
+  "slugs": [
+   "chatmu-pro-sacm"
+  ],
+  "source": "https://www.sacm.org.mx/Images/archive/logo-sacm.gif",
+  "sourceType": "official-site",
+  "website": "https://www.sacm.org.mx"
+ },
+ "sacven": {
+  "country": "VE",
+  "file": "sacven.png",
+  "name": "SACVEN",
+  "notes": "Icono oficial 270x270 (el logotipo completo solo mide 135x35)",
+  "slugs": [
+   "chatmu-pro-sacven"
+  ],
+  "source": "https://sacven.org/wp/wp-content/uploads/2020/12/cropped-sacven-favicon-270x270.png",
+  "sourceType": "official-site",
+  "website": "https://sacven.org"
+ },
+ "sadaic": {
+  "country": "AR",
+  "name": "SADAIC",
+  "notes": "Solo hay logo JPG 229x72 en sadaic.org.ar (JPEG y baja resolucion).",
+  "slugs": [
+   "chatmu-pro-sadaic"
+  ],
+  "website": "https://sadaic.org.ar"
+ },
+ "said": {
+  "country": "FR",
+  "name": "SAID",
+  "notes": "said.fr resuelve a una plantilla ajena (Shape FS); sitio oficial de SAID no identificado.",
+  "slugs": [
+   "chatmu-pro-said"
+  ]
+ },
+ "samro": {
+  "country": "ZA",
+  "file": "samro.svg",
+  "name": "SAMRO",
+  "notes": "Simbolo SVG del sitio oficial",
+  "slugs": [
+   "chatmu-pro-samro"
+  ],
+  "source": "https://cdn.prod.website-files.com/641d55c4d3455bd939321315/641d7133159108670557350a_samro-logoondark.svg",
+  "sourceType": "official-site",
+  "website": "https://www.samro.org.za"
+ },
+ "sanasto": {
+  "country": "FI",
+  "file": "sanasto.png",
+  "name": "SANASTO",
+  "notes": "PNG 1133x214",
+  "slugs": [
+   "chatmu-pro-sanasto"
+  ],
+  "source": "https://sanasto.fi/wp-content/uploads/2026/04/paalogo-petrooli-rgb.png",
+  "sourceType": "official-site",
+  "website": "https://sanasto.fi"
+ },
+ "sapi-ve": {
+  "country": "VE",
+  "file": "sapi-ve.png",
+  "name": "SAPI",
+  "notes": "Favicon oficial 270 px.",
+  "slugs": [
+   "chatmu-reg-sapi-ve"
+  ],
+  "source": "https://sapi.gob.ve/wp-content/uploads/2024/08/cropped-sapi_favicon-270x270.png",
+  "sourceType": "official-app-icon",
+  "website": "https://sapi.gob.ve"
+ },
+ "sar-ro": {
+  "country": "RO",
+  "name": "SAR",
+  "notes": "Dominio sar.ro no resuelve.",
+  "slugs": [
+   "chatmu-pro-sar-ro"
+  ]
+ },
+ "sartec": {
+  "country": "CA",
+  "file": "sartec.png",
+  "name": "SARTEC",
+  "notes": "PNG 1200x600",
+  "slugs": [
+   "chatmu-pro-sartec"
+  ],
+  "source": "https://www.sartec.qc.ca/medias/setting/main_logo_image/fr_logo_sartec_site.png",
+  "sourceType": "official-site",
+  "website": "https://www.sartec.qc.ca"
+ },
+ "sasur": {
+  "country": "SR",
+  "name": "SASUR",
+  "notes": "No se encontro sitio oficial.",
+  "slugs": [
+   "chatmu-pro-sasur"
+  ]
+ },
+ "sayce": {
+  "country": "EC",
+  "name": "SAYCE",
+  "notes": "Solo hay PNG 118x118 en sayce.com.ec (resolucion insuficiente).",
+  "slugs": [
+   "chatmu-pro-sayce"
+  ],
+  "website": "https://sayce.com.ec"
+ },
+ "sayco": {
+  "country": "CO",
+  "file": "sayco.png",
+  "name": "SAYCO",
+  "notes": "PNG 447x135",
+  "slugs": [
+   "chatmu-pro-sayco"
+  ],
+  "source": "https://static.wixstatic.com/media/733ded_6a8f52d80a614ba0a1fb41b9becb5db3~mv2.png",
+  "sourceType": "official-site",
+  "website": "https://www.sayco.org"
+ },
+ "sazas": {
+  "country": "SI",
+  "file": "sazas.png",
+  "name": "SAZAS",
+  "notes": "PNG 234x80 (baja resolucion; unica fuente)",
+  "slugs": [
+   "chatmu-pro-sazas"
+  ],
+  "source": "https://www.sazas.org/portals/0/Images/zdruzenje_SAZAS_logo.png",
+  "sourceType": "official-site",
+  "website": "https://www.sazas.org"
+ },
+ "sbacem": {
+  "country": "BR",
+  "name": "SBACEM",
+  "notes": "El logo del sitio (sbacem.org.br) solo se ve como favicon recortado; el original da 404.",
+  "slugs": [
+   "chatmu-pro-sbacem"
+  ],
+  "website": "https://sbacem.org.br"
+ },
+ "scam": {
+  "country": "FR",
+  "file": "scam.svg",
+  "name": "SCAM",
+  "slugs": [
+   "chatmu-pro-scam"
+  ],
+  "source": "https://www.scam.fr/themes/scam/assets/images/logos/la-scam.svg",
+  "sourceType": "official-site",
+  "website": "https://www.scam.fr"
+ },
+ "scd": {
+  "country": "CL",
+  "file": "scd.svg",
+  "name": "SCD",
+  "slugs": [
+   "chatmu-pro-scd"
+  ],
+  "source": "https://scd.cl/sitio/wp-content/uploads/2025/06/Logo.svg",
+  "sourceType": "official-site",
+  "website": "https://scd.cl"
+ },
+ "sdadv": {
+  "country": "AD",
+  "file": "sdadv.png",
+  "name": "SDADV",
+  "notes": "Icono oficial 300x300 (los logos SVG del sitio son blancos)",
+  "slugs": [
+   "chatmu-pro-sdadv"
+  ],
+  "source": "https://www.sdadv.ad/wp-content/uploads/2026/02/favicon-300x300.png",
+  "sourceType": "official-site",
+  "website": "https://www.sdadv.ad"
+ },
+ "secretly-distribution": {
+  "country": "US",
+  "file": "secretly-distribution.png",
+  "name": "Secretly Distribution",
+  "notes": "Baja resolucion (413x86), unica fuente.",
+  "slugs": [
+   "chatmu-dist-secretly-distribution"
+  ],
+  "source": "https://secretlydistribution.com/wp-content/themes/secretly-distribution-theme/images/logo.png",
+  "sourceType": "official-site",
+  "website": "https://secretlydistribution.com"
+ },
+ "seda": {
+  "country": "ES",
+  "name": "SEDA",
+  "notes": "seda.es con error de certificado SSL; no se obtuvo el logo.",
+  "slugs": [
+   "chatmu-pro-seda"
+  ]
+ },
+ "sef": {
+  "country": "TR",
+  "file": "sef.svg",
+  "name": "SEF",
+  "notes": "SEF = Sinema Eseri Sahipleri Federasyonu (Turquia)",
+  "slugs": [
+   "chatmu-pro-sef"
+  ],
+  "source": "https://www.sef.org.tr/img/logo_11278.svg",
+  "sourceType": "official-site",
+  "website": "https://www.sef.org.tr"
+ },
+ "sena": {
+  "country": "NL",
+  "file": "sena.svg",
+  "name": "SENA",
+  "notes": "Icono SVG oficial",
+  "slugs": [
+   "chatmu-pro-sena",
+   "chatmu-royalty-sena"
+  ],
+  "source": "https://sena.nl/images/favicon/favicon.svg",
+  "sourceType": "official-site",
+  "website": "https://www.sena.nl"
+ },
+ "senadi": {
+  "country": "EC",
+  "name": "SENADI",
+  "notes": "Solo favicon con escudo de Ecuador.",
+  "slugs": [
+   "chatmu-reg-senadi"
+  ]
+ },
+ "senapi": {
+  "country": "BO",
+  "name": "SENAPI",
+  "notes": "Sin logo propio.",
+  "slugs": [
+   "chatmu-reg-senapi"
+  ]
+ },
+ "sentric": {
+  "name": "Sentric Music",
+  "notes": "Solo favicon.ico.",
+  "slugs": [
+   "chatmu-royalty-sentric"
+  ]
+ },
+ "sesac": {
+  "country": "US",
+  "name": "SESAC",
+  "notes": "sesac.com devuelve 403 a clientes automaticos.",
+  "slugs": [
+   "chatmu-pro-sesac"
+  ],
+  "website": "https://www.sesac.com"
+ },
+ "sgacedom": {
+  "country": "DO",
+  "file": "sgacedom.png",
+  "name": "SGACEDOM",
+  "notes": "Icono oficial 270x270",
+  "slugs": [
+   "chatmu-pro-sgacedom"
+  ],
+  "source": "https://sgacedom.org/wp-content/uploads/2024/06/cropped-favicon-sgacedom-270x270.png",
+  "sourceType": "official-site",
+  "website": "https://sgacedom.org"
+ },
+ "sgae": {
+  "country": "ES",
+  "file": "sgae.svg",
+  "name": "SGAE",
+  "slugs": [
+   "chatmu-pro-sgae"
+  ],
+  "source": "https://www.sgae.es/wp-content/themes/sgae/images/logo-sgae-2025_1.svg",
+  "sourceType": "official-site",
+  "website": "https://www.sgae.es"
+ },
+ "siae": {
+  "country": "IT",
+  "file": "siae.svg",
+  "name": "SIAE",
+  "notes": "Incluye el lema \"Dalla parte di chi crea\"",
+  "slugs": [
+   "chatmu-pro-siae"
+  ],
+  "source": "https://www.siae.it/images/siaelogoblu.svg",
+  "sourceType": "official-site",
+  "website": "https://www.siae.it"
+ },
+ "sicam": {
+  "country": "BR",
+  "file": "sicam.png",
+  "name": "SICAM",
+  "notes": "PNG 1135x643",
+  "slugs": [
+   "chatmu-pro-sicam"
+  ],
+  "source": "https://sicam.org.br/wp-content/uploads/2021/04/logo.png",
+  "sourceType": "official-site",
+  "website": "https://sicam.org.br"
+ },
+ "siip": {
+  "country": "UZ",
+  "name": "SIIP",
+  "notes": "siip.uz es una radio (Radio Grand), no la sociedad; sitio oficial no identificado.",
+  "slugs": [
+   "chatmu-pro-siip"
+  ]
+ },
+ "sobodaycom": {
+  "country": "BO",
+  "name": "SOBODAYCOM",
+  "notes": "sobodaycom.com devuelve 406; no se obtuvo el logo.",
+  "slugs": [
+   "chatmu-pro-sobodaycom"
+  ]
+ },
+ "socan": {
+  "country": "CA",
+  "file": "socan.svg",
+  "name": "SOCAN",
+  "notes": "Version negra del logotipo",
+  "slugs": [
+   "chatmu-pro-socan"
+  ],
+  "source": "https://www.socan.com/wp-content/uploads/2019/11/logo-black.svg",
+  "sourceType": "official-site",
+  "website": "https://www.socan.com"
+ },
+ "socinpro": {
+  "country": "BR",
+  "file": "socinpro.svg",
+  "name": "SOCINPRO",
+  "notes": "Icono SVG oficial (el logotipo del sitio es blanco)",
+  "slugs": [
+   "chatmu-pro-socinpro"
+  ],
+  "source": "https://www.socinpro.org.br/favicon.svg",
+  "sourceType": "official-site",
+  "website": "https://www.socinpro.org.br"
+ },
+ "sodav": {
+  "country": "SN",
+  "file": "sodav.png",
+  "name": "SODAV",
+  "notes": "PNG 800x200",
+  "slugs": [
+   "chatmu-pro-sodav"
+  ],
+  "source": "https://sodav.sn/wp-content/uploads/2024/07/sodav_logo_noir-removebg-preview.png",
+  "sourceType": "official-site",
+  "website": "https://sodav.sn"
+ },
+ "sokoj": {
+  "country": "RS",
+  "file": "sokoj.png",
+  "name": "SOKOJ",
+  "notes": "PNG 648x226",
+  "slugs": [
+   "chatmu-pro-sokoj"
+  ],
+  "source": "https://www.sokoj.rs/wp-content/uploads/2021/02/sokoj-logo-latinica.png",
+  "sourceType": "official-site",
+  "website": "https://www.sokoj.rs"
+ },
+ "somaap": {
+  "country": "MX",
+  "name": "SOMAAP",
+  "notes": "Sitio oficial no identificado.",
+  "slugs": [
+   "chatmu-pro-somaap"
+  ]
+ },
+ "songtradr": {
+  "file": "songtradr.png",
+  "name": "Songtradr",
+  "notes": "Icono 192x192.",
+  "slugs": [
+   "chatmu-dist-songtradr"
+  ],
+  "source": "https://www.songtradr.com/favicon/logo192.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.songtradr.com"
+ },
+ "songtradr-sync": {
+  "name": "Songtradr",
+  "notes": "Solo icono sin acceso.",
+  "slugs": [
+   "chatmu-royalty-songtradr-sync"
+  ]
+ },
+ "songtrust": {
+  "file": "songtrust.png",
+  "name": "Songtrust",
+  "notes": "Icono (favicon) oficial del sitio, 975 px.",
+  "slugs": [
+   "chatmu-royalty-songtrust"
+  ],
+  "source": "https://www.songtrust.com/hubfs/pink-01%20(1).png",
+  "sourceType": "official-site",
+  "website": "https://www.songtrust.com"
+ },
+ "soulspazm": {
+  "country": "US",
+  "file": "soulspazm.png",
+  "name": "Soulspazm",
+  "notes": "Baja resolucion (189x67), unica fuente.",
+  "slugs": [
+   "chatmu-dist-soulspazm"
+  ],
+  "source": "https://www.soulspazm.com/soulspazm-logo.png",
+  "sourceType": "official-site",
+  "website": "https://www.soulspazm.com"
+ },
+ "soundcloud-for-artists": {
+  "file": "soundcloud-for-artists.svg",
+  "name": "SoundCloud for Artists",
+  "notes": "Logo de SoundCloud (Simple Icons) con fill oficial #FF5500; SoundCloud for Artists es el producto de SoundCloud.",
+  "slugs": [
+   "chatmu-dist-soundcloud-for-artists"
+  ],
+  "source": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/soundcloud.svg",
+  "sourceType": "simple-icons",
+  "website": "https://artists.soundcloud.com"
+ },
+ "soundexchange": {
+  "country": "US",
+  "name": "SoundExchange",
+  "notes": "Sitio bloquea (403).",
+  "slugs": [
+   "chatmu-royalty-soundexchange"
+  ]
+ },
+ "soundon": {
+  "file": "soundon.png",
+  "name": "SoundOn",
+  "notes": "Favicon oficial 200x200 (bajo 256 px); no hay otra fuente.",
+  "slugs": [
+   "chatmu-dist-soundon"
+  ],
+  "source": "https://sf16-sg.tiktokcdn.com/obj/eden-sg/wvh_lm_zlp/ljhwZthlaukjlkulzlp/images/brands/soundon_favicon_black_200x200.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.soundon.global"
+ },
+ "soundrop": {
+  "name": "Soundrop",
+  "notes": "Sitio tras Cloudflare (bloqueado); Commons solo tiene un icono de otra app. Sin logo fiable.",
+  "slugs": [
+   "chatmu-dist-soundrop"
+  ],
+  "website": "https://soundrop.com"
+ },
+ "soza": {
+  "country": "SK",
+  "name": "SOZA",
+  "notes": "Solo hay apple-touch-icon 144x144 en soza.sk (resolucion insuficiente).",
+  "slugs": [
+   "chatmu-pro-soza"
+  ],
+  "website": "https://www.soza.sk"
+ },
+ "spa": {
+  "country": "PT",
+  "file": "spa.png",
+  "name": "SPA",
+  "notes": "PNG 447x71",
+  "slugs": [
+   "chatmu-pro-spa"
+  ],
+  "source": "https://www.spautores.pt/wp-content/uploads/2021/09/spa-logo.png",
+  "sourceType": "official-site",
+  "website": "https://www.spautores.pt"
+ },
+ "spac": {
+  "country": "PA",
+  "file": "spac.png",
+  "name": "SPAC",
+  "notes": "apple-touch-icon 180x180",
+  "slugs": [
+   "chatmu-pro-spac"
+  ],
+  "source": "https://www.spac.org.pa/wp-content/uploads/fbrfg/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://spac.org.pa"
+ },
+ "spacq": {
+  "country": "CA",
+  "name": "SPACQ-AE",
+  "notes": "spacq.qc.ca da timeout.",
+  "slugs": [
+   "chatmu-pro-spacq"
+  ]
+ },
+ "spedidam": {
+  "country": "FR",
+  "file": "spedidam.png",
+  "name": "SPEDIDAM",
+  "notes": "Icono oficial 216x216",
+  "slugs": [
+   "chatmu-pro-spedidam",
+   "chatmu-royalty-spedidam"
+  ],
+  "source": "https://www.spedidam.fr/favicon.png",
+  "sourceType": "official-site",
+  "website": "https://www.spedidam.fr"
+ },
+ "ssa": {
+  "country": "CH",
+  "name": "SSA",
+  "notes": "Solo apple-icon 152x152 en ssa.ch (resolucion insuficiente).",
+  "slugs": [
+   "chatmu-pro-ssa"
+  ],
+  "website": "https://ssa.ch"
+ },
+ "stem": {
+  "name": "Stem",
+  "notes": "Sitio tras Cloudflare.",
+  "slugs": [
+   "chatmu-dist-stem"
+  ],
+  "website": "https://stem.is"
+ },
+ "stim": {
+  "country": "SE",
+  "name": "STIM",
+  "notes": "Solo hay una imagen OG (webp 1200x899) con fondo, no un logo limpio.",
+  "slugs": [
+   "chatmu-pro-stim"
+  ],
+  "website": "https://stim.se"
+ },
+ "studiopro": {
+  "name": "Fender Studio Pro",
+  "notes": "Sin fuente accesible.",
+  "slugs": [
+   "chatmu-studiopro-compose-core",
+   "chatmu-studiopro-export",
+   "chatmu-studiopro-genre-guide",
+   "chatmu-studiopro-make-song",
+   "chatmu-studiopro-mix",
+   "chatmu-studiopro-session"
+  ]
+ },
+ "suisa": {
+  "country": "CH",
+  "name": "SUISA",
+  "notes": "Solo apple-touch-icon 152x152 en suisa.ch (resolucion insuficiente).",
+  "slugs": [
+   "chatmu-pro-suisa"
+  ],
+  "website": "https://www.suisa.ch"
+ },
+ "suissimage": {
+  "country": "CH",
+  "file": "suissimage.svg",
+  "name": "Suissimage",
+  "slugs": [
+   "chatmu-pro-suissimage"
+  ],
+  "source": "https://www.suissimage.ch/wp-content/uploads/2023/05/suissimage_logo_RGB-blau_neu.svg",
+  "sourceType": "official-site",
+  "website": "https://www.suissimage.ch"
+ },
+ "symphonic": {
+  "country": "US",
+  "name": "Symphonic Distribution",
+  "notes": "Sitio tras Cloudflare.",
+  "slugs": [
+   "chatmu-dist-symphonic"
+  ],
+  "website": "https://symphonic.com"
+ },
+ "syntax-creative": {
+  "country": "US",
+  "name": "Syntax Creative",
+  "notes": "Solo se hallaron favicon y logo de cabecera; no descargado ni revisado (sin tiempo). Reintentar: https://syntaxcreative.com/wp-content/uploads/2025/07/Syntax-Creative-logo-header-Aug2021.png",
+  "slugs": [
+   "chatmu-dist-syntax-creative"
+  ],
+  "website": "https://syntaxcreative.com"
+ },
+ "taihe": {
+  "country": "CN",
+  "file": "taihe.png",
+  "name": "Taihe Music Group",
+  "slugs": [
+   "chatmu-dist-taihe"
+  ],
+  "source": "https://www.taihemusic.cn/static/images/taihe-logo-1.png",
+  "sourceType": "official-site",
+  "website": "https://www.taihemusic.cn"
+ },
+ "takwene": {
+  "file": "takwene.png",
+  "name": "TAKWENE",
+  "slugs": [
+   "chatmu-dist-takwene"
+  ],
+  "source": "https://www.takwene.com/Assets/img/apple-touch-icon3.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.takwene.com"
+ },
+ "tali": {
+  "country": "IL",
+  "name": "TALI",
+  "notes": "tali.org.il es otra organizacion (educacion); sitio oficial no identificado.",
+  "slugs": [
+   "chatmu-pro-tali"
+  ]
+ },
+ "teosto": {
+  "country": "FI",
+  "file": "teosto.png",
+  "name": "TEOSTO",
+  "notes": "apple-touch-icon 180x180",
+  "slugs": [
+   "chatmu-pro-teosto"
+  ],
+  "source": "https://www.teosto.fi/wp-content/themes/teosto/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.teosto.fi"
+ },
+ "the-mlc": {
+  "country": "US",
+  "file": "the-mlc.png",
+  "name": "The MLC",
+  "notes": "Icono oficial en JPG 482 px convertido a PNG (única fuente accesible; el SVG de Commons estaba bloqueado por límite de peticiones).",
+  "slugs": [
+   "chatmu-royalty-the-mlc",
+   "chatmu-royalty-the-mlc-correcciones"
+  ],
+  "source": "https://www.themlc.com/hubfs/Marketing/Logos/The%20MLC%20Logos/Icon/MLC_Icon_HEX.jpg",
+  "sourceType": "official-site",
+  "website": "https://www.themlc.com"
+ },
+ "the-orchard": {
+  "file": "the-orchard.svg",
+  "name": "The Orchard",
+  "slugs": [
+   "chatmu-dist-the-orchard"
+  ],
+  "source": "https://res.cloudinary.com/dmxgostd9/image/upload/v1/web-assets/orchard-logo-dark.svg",
+  "sourceType": "official-site",
+  "website": "https://orchard.com"
+ },
+ "tono": {
+  "country": "NO",
+  "file": "tono.png",
+  "name": "TONO",
+  "notes": "PNG 800x486",
+  "slugs": [
+   "chatmu-pro-tono"
+  ],
+  "source": "https://www.tono.no/wp-content/uploads/2025/04/TONO_Logo_RGB-1.png",
+  "sourceType": "official-site",
+  "website": "https://www.tono.no"
+ },
+ "toolost": {
+  "name": "Too Lost",
+  "notes": "Sitio tras Cloudflare.",
+  "slugs": [
+   "chatmu-dist-toolost"
+  ],
+  "website": "https://toolost.com"
+ },
+ "tunecore": {
+  "file": "tunecore.svg",
+  "name": "TuneCore",
+  "notes": "El logo del sitio oficial es la version blanca; se uso la version de Commons.",
+  "slugs": [
+   "chatmu-dist-tunecore"
+  ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/0/02/Tunecore_Logo.svg",
+  "sourceType": "wikimedia",
+  "website": "https://www.tunecore.com"
+ },
+ "tunecore-japan": {
+  "country": "JP",
+  "file": "tunecore-japan.png",
+  "name": "TuneCore Japan",
+  "notes": "Icono oficial 180x180 (bajo 256 px); no hay otra fuente.",
+  "slugs": [
+   "chatmu-dist-tunecore-japan"
+  ],
+  "source": "https://www.tunecore.co.jp/assets/icons/ios/180.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.tunecore.co.jp"
+ },
+ "tunecore-publishing": {
+  "name": "TuneCore Publishing",
+  "notes": "SVG oficial es blanco (invisible sobre claro).",
+  "slugs": [
+   "chatmu-royalty-tunecore-publishing"
+  ]
+ },
+ "uacrr": {
+  "country": "UA",
+  "name": "UACRR",
+  "notes": "uacrr.org devuelve 429.",
+  "slugs": [
+   "chatmu-pro-uacrr"
+  ],
+  "website": "https://uacrr.org"
+ },
+ "ubc": {
+  "country": "BR",
+  "name": "UBC",
+  "notes": "ubc.org.br no expone logo descargable en el HTML.",
+  "slugs": [
+   "chatmu-pro-ubc"
+  ],
+  "website": "https://www.ubc.org.br"
+ },
+ "ucmr-ada": {
+  "country": "RO",
+  "name": "UCMR-ADA",
+  "notes": "El unico logo (logo.png) es blanco/contorno para fondo oscuro.",
+  "slugs": [
+   "chatmu-pro-ucmr-ada"
+  ],
+  "website": "https://ucmr-ada.ro"
+ },
+ "unac-sa": {
+  "country": "AO",
+  "name": "UNAC-SA",
+  "notes": "No se encontro sitio oficial.",
+  "slugs": [
+   "chatmu-pro-unac-sa"
+  ]
+ },
+ "unitedmasters": {
+  "country": "US",
+  "file": "unitedmasters.svg",
+  "name": "UnitedMasters",
+  "slugs": [
+   "chatmu-dist-unitedmasters"
+  ],
+  "source": "https://v.fastcdn.co/u/2676f833/63414244-0-favicon.svg",
+  "sourceType": "official-site",
+  "website": "https://unitedmasters.com"
+ },
+ "uprs": {
+  "country": "UG",
+  "file": "uprs.png",
+  "name": "UPRS",
+  "notes": "Logo del encabezado de uprs.go.ug (uprs.org es una página Coming Soon).",
+  "slugs": [
+   "chatmu-pro-uprs"
+  ],
+  "source": "https://uprs.go.ug/api/assets/uprs/assets/f41619d15b5361860388abadaba910b8801f71778c0e91f28c7fbffa82cff3a0/logo.png",
+  "sourceType": "official-site",
+  "website": "https://uprs.go.ug"
+ },
+ "usco": {
+  "country": "US",
+  "name": "U.S. Copyright Office",
+  "notes": "Logo oficial con ancho 288 px y poco usable.",
+  "slugs": [
+   "chatmu-reg-usco"
+  ],
+  "website": "https://www.copyright.gov"
+ },
+ "vapic": {
+  "country": "XK",
+  "name": "VAPIC",
+  "notes": "No se encontró sitio oficial.",
+  "slugs": [
+   "chatmu-pro-vapic"
+  ]
+ },
+ "vcpmc": {
+  "country": "VN",
+  "name": "VCPMC",
+  "notes": "Solo favicon pequeño.",
+  "slugs": [
+   "chatmu-pro-vcpmc"
+  ],
+  "website": "https://www.vcpmc.org"
+ },
+ "vdfs": {
+  "country": "AT",
+  "file": "vdfs.png",
+  "name": "VdFS",
+  "notes": "Icono 512 px del webmanifest oficial.",
+  "slugs": [
+   "chatmu-pro-vdfs"
+  ],
+  "source": "https://www.vdfs.at/resources/img/favicons/android-chrome-512x512.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.vdfs.at"
+ },
+ "vegap": {
+  "country": "ES",
+  "file": "vegap.png",
+  "name": "VEGAP",
+  "notes": "Icono oficial 512 px del sitio; se ve algo pixelado (calidad baja de origen).",
+  "slugs": [
+   "chatmu-pro-vegap"
+  ],
+  "source": "https://vegap.es/wp-content/uploads/2022/09/cropped-favicon-1.png",
+  "sourceType": "official-site",
+  "website": "https://vegap.es"
+ },
+ "venice-music": {
+  "country": "US",
+  "file": "venice-music.png",
+  "name": "Venice Music",
+  "slugs": [
+   "chatmu-dist-venice-music"
+  ],
+  "source": "https://cdn.prod.website-files.com/65e12e6c4bb75ca8948e148c/66e4585b188bb617a9eda55b_retina.png",
+  "sourceType": "official-site",
+  "website": "https://www.venicemusic.co"
+ },
+ "vevam": {
+  "country": "NL",
+  "name": "VEVAM",
+  "notes": "Sitio no accesible.",
+  "slugs": [
+   "chatmu-pro-vevam"
+  ]
+ },
+ "vg-bild-kunst": {
+  "country": "DE",
+  "file": "vg-bild-kunst.svg",
+  "name": "VG Bild-Kunst",
+  "slugs": [
+   "chatmu-pro-vg-bild-kunst"
+  ],
+  "source": "https://www.bildkunst.de/Ressource/Graphic/Bild-Kunst_Logo_RGB.svg",
+  "sourceType": "official-site",
+  "website": "https://www.bildkunst.de"
+ },
+ "vg-wort": {
+  "country": "DE",
+  "file": "vg-wort.png",
+  "name": "VG WORT",
+  "notes": "Icono 512 px del webmanifest oficial.",
+  "slugs": [
+   "chatmu-pro-vg-wort"
+  ],
+  "source": "https://vgwort.de/assets/img/favicons/web-app-manifest-512x512.png?v=4",
+  "sourceType": "official-app-icon",
+  "website": "https://vgwort.de"
+ },
+ "vieent": {
+  "file": "vieent.png",
+  "name": "VIEENT",
+  "notes": "Icono del sitio (1000x1000).",
+  "slugs": [
+   "chatmu-dist-vieent"
+  ],
+  "source": "https://static.wixstatic.com/media/1d86f5_3a3448ca3c40400b93e9b36b1c68070b~mv2.png",
+  "sourceType": "official-site",
+  "website": "https://www.vieent.com"
+ },
+ "virgin-music": {
+  "file": "virgin-music.svg",
+  "name": "Virgin Music Group",
+  "notes": "Logo de Commons (Virgin Music Group.svg).",
+  "slugs": [
+   "chatmu-dist-virgin-music"
+  ],
+  "source": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Virgin_Music_Group.svg",
+  "sourceType": "wikimedia",
+  "website": "https://virginmusic.com"
+ },
+ "visarta": {
+  "country": "RO",
+  "name": "VISARTA",
+  "notes": "Solo favicon recortado.",
+  "slugs": [
+   "chatmu-pro-visarta"
+  ]
+ },
+ "visda": {
+  "country": "DK",
+  "file": "visda.png",
+  "name": "VISDA",
+  "notes": "Versión cuadrada 960 px (fondo blanco) publicada por VISDA.",
+  "slugs": [
+   "chatmu-pro-visda"
+  ],
+  "source": "https://www.visda.dk/wp-content/uploads/2021/03/visda_logo_sort-hvid_social_960x960.png",
+  "sourceType": "official-site",
+  "website": "https://www.visda.dk"
+ },
+ "vydia": {
+  "country": "US",
+  "name": "Vydia",
+  "notes": "Sitio tras Cloudflare.",
+  "slugs": [
+   "chatmu-dist-vydia"
+  ],
+  "website": "https://vydia.com"
+ },
+ "wami": {
+  "country": "ID",
+  "file": "wami.png",
+  "name": "WAMI",
+  "notes": "Icono del sitio wami.id (Wix), 1008 px.",
+  "slugs": [
+   "chatmu-pro-wami"
+  ],
+  "source": "https://static.wixstatic.com/media/1ab1b3_5c425920211a47aea64068753f8ed1fa~mv2.png",
+  "sourceType": "official-site",
+  "website": "https://www.wami.id"
+ },
+ "watary": {
+  "name": "Watary",
+  "notes": "Solo se encontro el logo de Glava Holding (matriz) en blanco, no el de Watary.",
+  "slugs": [
+   "chatmu-dist-watary"
+  ],
+  "website": "https://watary.com"
+ },
+ "wide-awake-music": {
+  "name": "Wide Awake Music",
+  "notes": "El sitio no responde contenido.",
+  "slugs": [
+   "chatmu-dist-wide-awake-music"
+  ],
+  "website": "https://wideawakemusic.com"
+ },
+ "wipo": {
+  "name": "WIPO",
+  "notes": "SVG solo en Commons (bloqueado por 429).",
+  "slugs": [
+   "chatmu-reg-wipo"
+  ],
+  "website": "https://www.wipo.int"
+ },
+ "wiseband": {
+  "file": "wiseband.png",
+  "name": "Wiseband",
+  "notes": "apple-touch-icon 180x180 (bajo 256 px).",
+  "slugs": [
+   "chatmu-dist-wiseband"
+  ],
+  "source": "https://www.wiseband.com/apple-touch-icon.png",
+  "sourceType": "official-app-icon",
+  "website": "https://www.wiseband.com"
+ },
+ "xelon": {
+  "country": "AU",
+  "name": "Xelon Digital",
+  "notes": "El dominio xelon.com redirige a una pagina \"lander\" (parece no ser ya el sitio de la empresa).",
+  "slugs": [
+   "chatmu-dist-xelon"
+  ],
+  "website": "https://xelon.com"
+ },
+ "youtube-cms": {
+  "file": "youtube-cms.svg",
+  "name": "YouTube",
+  "notes": "fill=#FF0000 (hex oficial de Simple Icons).",
+  "slugs": [
+   "chatmu-royalty-youtube-cms"
+  ],
+  "source": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/youtube.svg",
+  "sourceType": "simple-icons",
+  "website": "https://www.youtube.com"
+ },
+ "zaiks": {
+  "country": "PL",
+  "name": "ZAiKS",
+  "notes": "Solo favicon azul dudoso; SVG en Commons bloqueado.",
+  "slugs": [
+   "chatmu-pro-zaiks"
+  ],
+  "website": "https://www.zaiks.org.pl"
+ },
+ "zapa": {
+  "country": "PL",
+  "file": "zapa.png",
+  "name": "ZAPA",
+  "notes": "Icono 512 px del webmanifest oficial.",
+  "slugs": [
+   "chatmu-pro-zapa"
+  ],
+  "source": "https://zapa.org.pl/local/images/favicons/android-chrome-512x512.png",
+  "sourceType": "official-app-icon",
+  "website": "https://zapa.org.pl"
+ },
+ "zebralution": {
+  "country": "DE",
+  "file": "zebralution.svg",
+  "name": "ZEBRALUTION",
+  "slugs": [
+   "chatmu-dist-zebralution"
+  ],
+  "source": "https://zebralution.com/assets/template/Medien/Bilder/zebra-logo.svg",
+  "sourceType": "official-site",
+  "website": "https://zebralution.com"
+ },
+ "zimura": {
+  "country": "ZW",
+  "name": "ZIMURA",
+  "notes": "Sin sitio accesible.",
+  "slugs": [
+   "chatmu-pro-zimura"
+  ]
+ },
+ "zvonko": {
+  "file": "zvonko.svg",
+  "name": "ZVONKO digital",
+  "notes": "Simbolo (favicon svg).",
+  "slugs": [
+   "chatmu-dist-zvonko"
+  ],
+  "source": "https://zvonkodigital.com/favicon.svg",
+  "sourceType": "official-site",
+  "website": "https://zvonkodigital.com"
+ }
+}

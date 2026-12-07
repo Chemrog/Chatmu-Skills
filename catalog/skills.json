@@ -1,0 +1,4290 @@
+{
+ "skills": {
+  "chatmu-analytics": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-analytics.svg",
+   "title": {
+    "en": "Artist analytics",
+    "es": "Analítica del artista"
+   }
+  },
+  "chatmu-anr": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-anr.svg",
+   "title": {
+    "en": "A&R and talent scouting",
+    "es": "A&R y búsqueda de talento"
+   }
+  },
+  "chatmu-artist-report": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-artist-report.svg",
+   "title": {
+    "en": "Artist report",
+    "es": "Reporte del artista"
+   }
+  },
+  "chatmu-booking": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-booking.svg",
+   "title": {
+    "en": "Show booking",
+    "es": "Booking de shows"
+   }
+  },
+  "chatmu-brand-partnerships": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-brand-partnerships.svg",
+   "title": {
+    "en": "Brand partnerships",
+    "es": "Alianzas con marcas"
+   }
+  },
+  "chatmu-career-roadmap": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-career-roadmap.svg",
+   "title": {
+    "en": "Career roadmap",
+    "es": "Plan de carrera"
+   }
+  },
+  "chatmu-content-strategy": {
+   "group": "promotion",
+   "icon": "assets/icons/chatmu-content-strategy.svg",
+   "title": {
+    "en": "Content strategy",
+    "es": "Estrategia de contenido"
+   }
+  },
+  "chatmu-contract-drafting": {
+   "group": "legal",
+   "icon": "assets/icons/chatmu-contract-drafting.svg",
+   "title": {
+    "en": "Contract drafting",
+    "es": "Redacción de contratos"
+   }
+  },
+  "chatmu-contracts": {
+   "group": "legal",
+   "icon": "assets/icons/chatmu-contracts.svg",
+   "title": {
+    "en": "Contract templates",
+    "es": "Plantillas de contratos"
+   }
+  },
+  "chatmu-dist-absolute-label-services": {
+   "country": "GB",
+   "group": "distribution",
+   "icon": "assets/logos/absolute-label-services.png",
+   "iconBg": "dark",
+   "title": {
+    "en": "Absolute Label Services",
+    "es": "Absolute Label Services"
+   }
+  },
+  "chatmu-dist-ada": {
+   "country": "US",
+   "group": "distribution",
+   "title": {
+    "en": "ADA",
+    "es": "ADA"
+   }
+  },
+  "chatmu-dist-alamo": {
+   "country": "US",
+   "group": "distribution",
+   "title": {
+    "en": "Alamo Records",
+    "es": "Alamo Records"
+   }
+  },
+  "chatmu-dist-alter-k": {
+   "country": "FR",
+   "group": "distribution",
+   "icon": "assets/logos/alter-k.png",
+   "iconBg": "dark",
+   "title": {
+    "en": "Alter K",
+    "es": "Alter K"
+   }
+  },
+  "chatmu-dist-ampsuite": {
+   "group": "distribution",
+   "title": {
+    "en": "ampsuite",
+    "es": "ampsuite"
+   }
+  },
+  "chatmu-dist-amuse": {
+   "country": "SE",
+   "group": "distribution",
+   "title": {
+    "en": "Amuse",
+    "es": "Amuse"
+   }
+  },
+  "chatmu-dist-armada-distribution": {
+   "country": "NL",
+   "group": "distribution",
+   "icon": "assets/logos/armada-distribution.svg",
+   "title": {
+    "en": "Armada Distribution",
+    "es": "Armada Distribution"
+   }
+  },
+  "chatmu-dist-audiomack": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/audiomack.svg",
+   "title": {
+    "en": "Audiomack",
+    "es": "Audiomack"
+   }
+  },
+  "chatmu-dist-bandcamp": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/bandcamp.svg",
+   "title": {
+    "en": "Bandcamp",
+    "es": "Bandcamp"
+   }
+  },
+  "chatmu-dist-beatport": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/beatport.svg",
+   "title": {
+    "en": "Beatport",
+    "es": "Beatport"
+   }
+  },
+  "chatmu-dist-believe": {
+   "country": "FR",
+   "group": "distribution",
+   "title": {
+    "en": "Believe",
+    "es": "Believe"
+   }
+  },
+  "chatmu-dist-black-hole-recordings": {
+   "country": "NL",
+   "group": "distribution",
+   "icon": "assets/logos/black-hole-recordings.png",
+   "iconBg": "dark",
+   "title": {
+    "en": "Black Hole Recordings",
+    "es": "Black Hole Recordings"
+   }
+  },
+  "chatmu-dist-bquate": {
+   "group": "distribution",
+   "title": {
+    "en": "Bquate Music",
+    "es": "Bquate Music"
+   }
+  },
+  "chatmu-dist-cargo-records": {
+   "country": "GB",
+   "group": "distribution",
+   "icon": "assets/logos/cargo-records.png",
+   "title": {
+    "en": "Cargo Records UK",
+    "es": "Cargo Records UK"
+   }
+  },
+  "chatmu-dist-catapult": {
+   "group": "distribution",
+   "icon": "assets/logos/catapult.png",
+   "title": {
+    "en": "Catapult",
+    "es": "Catapult"
+   }
+  },
+  "chatmu-dist-cdbaby": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/cdbaby.svg",
+   "title": {
+    "en": "CD Baby",
+    "es": "CD Baby"
+   }
+  },
+  "chatmu-dist-cinq-music": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/cinq-music.svg",
+   "title": {
+    "en": "Cinq Music Group",
+    "es": "Cinq Music Group"
+   }
+  },
+  "chatmu-dist-create-music-group": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/create-music-group.svg",
+   "title": {
+    "en": "Create Music Group",
+    "es": "Create Music Group"
+   }
+  },
+  "chatmu-dist-digdis": {
+   "country": "DE",
+   "group": "distribution",
+   "icon": "assets/logos/digdis.png",
+   "title": {
+    "en": "dig dis!",
+    "es": "dig dis!"
+   }
+  },
+  "chatmu-dist-diskover": {
+   "group": "distribution",
+   "icon": "assets/logos/diskover.png",
+   "title": {
+    "en": "Diskover Co.",
+    "es": "Diskover Co."
+   }
+  },
+  "chatmu-dist-distrokid": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/distrokid.svg",
+   "title": {
+    "en": "DistroKid",
+    "es": "DistroKid"
+   }
+  },
+  "chatmu-dist-ditto": {
+   "country": "GB",
+   "group": "distribution",
+   "icon": "assets/logos/ditto.png",
+   "title": {
+    "en": "Ditto Music",
+    "es": "Ditto Music"
+   }
+  },
+  "chatmu-dist-downtown": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/downtown.svg",
+   "iconBg": "dark",
+   "title": {
+    "en": "Downtown Artist & Label Services",
+    "es": "Downtown Artist & Label Services"
+   }
+  },
+  "chatmu-dist-dstro7": {
+   "group": "distribution",
+   "icon": "assets/logos/dstro7.png",
+   "title": {
+    "en": "DSTRO7",
+    "es": "DSTRO7"
+   }
+  },
+  "chatmu-dist-dvpper": {
+   "group": "distribution",
+   "icon": "assets/logos/dvpper.png",
+   "title": {
+    "en": "Dvpper",
+    "es": "Dvpper"
+   }
+  },
+  "chatmu-dist-empire": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/empire.png",
+   "title": {
+    "en": "EMPIRE",
+    "es": "EMPIRE"
+   }
+  },
+  "chatmu-dist-emubands": {
+   "country": "GB",
+   "group": "distribution",
+   "icon": "assets/logos/emubands.png",
+   "title": {
+    "en": "EmuBands",
+    "es": "EmuBands"
+   }
+  },
+  "chatmu-dist-emuzyka": {
+   "country": "PL",
+   "group": "distribution",
+   "icon": "assets/logos/emuzyka.png",
+   "title": {
+    "en": "e-Muzyka",
+    "es": "e-Muzyka"
+   }
+  },
+  "chatmu-dist-entertainment-factory": {
+   "group": "distribution",
+   "title": {
+    "en": "Entertainment Factory",
+    "es": "Entertainment Factory"
+   }
+  },
+  "chatmu-dist-euphoria": {
+   "group": "distribution",
+   "title": {
+    "en": "Euphoria",
+    "es": "Euphoria"
+   }
+  },
+  "chatmu-dist-ewway": {
+   "group": "distribution",
+   "title": {
+    "en": "EWWAY",
+    "es": "EWWAY"
+   }
+  },
+  "chatmu-dist-farolatino": {
+   "group": "distribution",
+   "icon": "assets/logos/farolatino.png",
+   "title": {
+    "en": "FaroLatino",
+    "es": "FaroLatino"
+   }
+  },
+  "chatmu-dist-feiyr": {
+   "country": "DE",
+   "group": "distribution",
+   "icon": "assets/logos/feiyr.png",
+   "title": {
+    "en": "Feiyr",
+    "es": "Feiyr"
+   }
+  },
+  "chatmu-dist-flipdistro": {
+   "group": "distribution",
+   "icon": "assets/logos/flipdistro.png",
+   "title": {
+    "en": "FlipDistro",
+    "es": "FlipDistro"
+   }
+  },
+  "chatmu-dist-fole-publishing": {
+   "group": "distribution",
+   "icon": "assets/logos/fole-publishing.png",
+   "title": {
+    "en": "FOLE PUBLISHING",
+    "es": "FOLE PUBLISHING"
+   }
+  },
+  "chatmu-dist-foundation": {
+   "group": "distribution",
+   "title": {
+    "en": "Foundation",
+    "es": "Foundation"
+   }
+  },
+  "chatmu-dist-fresible": {
+   "group": "distribution",
+   "icon": "assets/logos/fresible.png",
+   "title": {
+    "en": "Fresible",
+    "es": "Fresible"
+   }
+  },
+  "chatmu-dist-fuga": {
+   "country": "NL",
+   "group": "distribution",
+   "icon": "assets/logos/fuga.svg",
+   "title": {
+    "en": "FUGA",
+    "es": "FUGA"
+   }
+  },
+  "chatmu-dist-g-y-r-o": {
+   "country": "AU",
+   "group": "distribution",
+   "icon": "assets/logos/g-y-r-o.png",
+   "title": {
+    "en": "G.Y.R.O.",
+    "es": "G.Y.R.O."
+   }
+  },
+  "chatmu-dist-gamma": {
+   "group": "distribution",
+   "title": {
+    "en": "gamma.",
+    "es": "gamma."
+   }
+  },
+  "chatmu-dist-golden-dynamic": {
+   "group": "distribution",
+   "icon": "assets/logos/golden-dynamic.png",
+   "title": {
+    "en": "Golden Dynamic",
+    "es": "Golden Dynamic"
+   }
+  },
+  "chatmu-dist-horusmusic": {
+   "country": "GB",
+   "group": "distribution",
+   "title": {
+    "en": "Horus Music",
+    "es": "Horus Music"
+   }
+  },
+  "chatmu-dist-identity-music": {
+   "country": "GB",
+   "group": "distribution",
+   "icon": "assets/logos/identity-music.png",
+   "title": {
+    "en": "Identity Music",
+    "es": "Identity Music"
+   }
+  },
+  "chatmu-dist-idol": {
+   "country": "FR",
+   "group": "distribution",
+   "title": {
+    "en": "IDOL",
+    "es": "IDOL"
+   }
+  },
+  "chatmu-dist-igroove": {
+   "group": "distribution",
+   "title": {
+    "en": "iGroove",
+    "es": "iGroove"
+   }
+  },
+  "chatmu-dist-imusician": {
+   "country": "CH",
+   "group": "distribution",
+   "icon": "assets/logos/imusician.svg",
+   "title": {
+    "en": "iMusician",
+    "es": "iMusician"
+   }
+  },
+  "chatmu-dist-ingrooves": {
+   "country": "US",
+   "group": "distribution",
+   "title": {
+    "en": "Ingrooves",
+    "es": "Ingrooves"
+   }
+  },
+  "chatmu-dist-innercat": {
+   "group": "distribution",
+   "icon": "assets/logos/innercat.png",
+   "title": {
+    "en": "InnerCat Music Group",
+    "es": "InnerCat Music Group"
+   }
+  },
+  "chatmu-dist-interspace": {
+   "group": "distribution",
+   "icon": "assets/logos/interspace.png",
+   "title": {
+    "en": "InterSpace",
+    "es": "InterSpace"
+   }
+  },
+  "chatmu-dist-k7": {
+   "country": "DE",
+   "group": "distribution",
+   "icon": "assets/logos/k7.png",
+   "title": {
+    "en": "!K7 Music",
+    "es": "!K7 Music"
+   }
+  },
+  "chatmu-dist-kontor-new-media": {
+   "country": "DE",
+   "group": "distribution",
+   "icon": "assets/logos/kontor-new-media.png",
+   "title": {
+    "en": "Kontor New Media",
+    "es": "Kontor New Media"
+   }
+  },
+  "chatmu-dist-kudos": {
+   "country": "GB",
+   "group": "distribution",
+   "icon": "assets/logos/kudos.png",
+   "title": {
+    "en": "Kudos Records",
+    "es": "Kudos Records"
+   }
+  },
+  "chatmu-dist-label-engine": {
+   "country": "NL",
+   "group": "distribution",
+   "icon": "assets/logos/label-engine.svg",
+   "title": {
+    "en": "Label Engine",
+    "es": "Label Engine"
+   }
+  },
+  "chatmu-dist-labelworx": {
+   "group": "distribution",
+   "icon": "assets/logos/labelworx.png",
+   "title": {
+    "en": "LabelWorx",
+    "es": "LabelWorx"
+   }
+  },
+  "chatmu-dist-landr": {
+   "country": "CA",
+   "group": "distribution",
+   "icon": "assets/logos/landr.png",
+   "title": {
+    "en": "LANDR",
+    "es": "LANDR"
+   }
+  },
+  "chatmu-dist-metropolitan-groove-merchants": {
+   "country": "AU",
+   "group": "distribution",
+   "title": {
+    "en": "Metropolitan Groove Merchants",
+    "es": "Metropolitan Groove Merchants"
+   }
+  },
+  "chatmu-dist-mogul": {
+   "group": "distribution",
+   "icon": "assets/logos/mogul.png",
+   "title": {
+    "en": "Mogul",
+    "es": "Mogul"
+   }
+  },
+  "chatmu-dist-musicadders": {
+   "group": "distribution",
+   "icon": "assets/logos/musicadders.png",
+   "title": {
+    "en": "MUSICADDERS",
+    "es": "MUSICADDERS"
+   }
+  },
+  "chatmu-dist-news-nv": {
+   "group": "distribution",
+   "title": {
+    "en": "NEWS NV",
+    "es": "NEWS NV"
+   }
+  },
+  "chatmu-dist-onerpm": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/onerpm.png",
+   "title": {
+    "en": "ONErpm",
+    "es": "ONErpm"
+   }
+  },
+  "chatmu-dist-pias": {
+   "group": "distribution",
+   "title": {
+    "en": "[PIAS]",
+    "es": "[PIAS]"
+   }
+  },
+  "chatmu-dist-pirames": {
+   "group": "distribution",
+   "title": {
+    "en": "Pirames International",
+    "es": "Pirames International"
+   }
+  },
+  "chatmu-dist-precise-digital": {
+   "country": "GB",
+   "group": "distribution",
+   "title": {
+    "en": "Precise Digital",
+    "es": "Precise Digital"
+   }
+  },
+  "chatmu-dist-proton": {
+   "group": "distribution",
+   "icon": "assets/logos/proton.png",
+   "title": {
+    "en": "Proton Radio",
+    "es": "Proton Radio"
+   }
+  },
+  "chatmu-dist-random-sounds": {
+   "group": "distribution",
+   "icon": "assets/logos/random-sounds.png",
+   "title": {
+    "en": "Random Sounds",
+    "es": "Random Sounds"
+   }
+  },
+  "chatmu-dist-rebeat": {
+   "country": "DE",
+   "group": "distribution",
+   "icon": "assets/logos/rebeat.png",
+   "title": {
+    "en": "Rebeat Digital",
+    "es": "Rebeat Digital"
+   }
+  },
+  "chatmu-dist-recordjet": {
+   "country": "DE",
+   "group": "distribution",
+   "icon": "assets/logos/recordjet.png",
+   "title": {
+    "en": "recordJet",
+    "es": "recordJet"
+   }
+  },
+  "chatmu-dist-recordunion": {
+   "country": "SE",
+   "group": "distribution",
+   "icon": "assets/logos/recordunion.png",
+   "title": {
+    "en": "Record Union",
+    "es": "Record Union"
+   }
+  },
+  "chatmu-dist-redeye": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/redeye.png",
+   "title": {
+    "en": "Redeye Worldwide",
+    "es": "Redeye Worldwide"
+   }
+  },
+  "chatmu-dist-republic-of-music": {
+   "country": "GB",
+   "group": "distribution",
+   "icon": "assets/logos/republic-of-music.png",
+   "title": {
+    "en": "Republic of Music",
+    "es": "Republic of Music"
+   }
+  },
+  "chatmu-dist-revelator": {
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "title": {
+    "en": "Revelator",
+    "es": "Revelator"
+   }
+  },
+  "chatmu-dist-revelator-alta-release": {
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "title": {
+    "en": "Revelator: new release",
+    "es": "Revelator: alta de release"
+   }
+  },
+  "chatmu-dist-revelator-distribucion": {
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "title": {
+    "en": "Revelator: distribute",
+    "es": "Revelator: distribuir"
+   }
+  },
+  "chatmu-dist-revelator-fechas": {
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "title": {
+    "en": "Revelator: dates and territories",
+    "es": "Revelator: fechas y territorios"
+   }
+  },
+  "chatmu-dist-revelator-impersonate": {
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "title": {
+    "en": "Revelator: act as a client",
+    "es": "Revelator: entrar como cliente"
+   }
+  },
+  "chatmu-dist-revelator-mapa": {
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "title": {
+    "en": "Revelator: console map",
+    "es": "Revelator: mapa de la consola"
+   }
+  },
+  "chatmu-dist-revelator-metadatos": {
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "title": {
+    "en": "Revelator: fix metadata",
+    "es": "Revelator: corregir metadatos"
+   }
+  },
+  "chatmu-dist-revelator-migracion": {
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "title": {
+    "en": "Revelator: migrate catalog",
+    "es": "Revelator: migrar catálogo"
+   }
+  },
+  "chatmu-dist-revelator-takedown": {
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "title": {
+    "en": "Revelator: takedown and close",
+    "es": "Revelator: takedown y cierre"
+   }
+  },
+  "chatmu-dist-rock-mobile": {
+   "group": "distribution",
+   "icon": "assets/logos/rock-mobile.png",
+   "title": {
+    "en": "Rock Mobile",
+    "es": "Rock Mobile"
+   }
+  },
+  "chatmu-dist-rocnation-distribution": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/rocnation-distribution.png",
+   "title": {
+    "en": "ROC Nation Distribution",
+    "es": "ROC Nation Distribution"
+   }
+  },
+  "chatmu-dist-routenote": {
+   "country": "GB",
+   "group": "distribution",
+   "icon": "assets/logos/routenote.png",
+   "title": {
+    "en": "RouteNote",
+    "es": "RouteNote"
+   }
+  },
+  "chatmu-dist-secretly-distribution": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/secretly-distribution.png",
+   "title": {
+    "en": "Secretly Distribution",
+    "es": "Secretly Distribution"
+   }
+  },
+  "chatmu-dist-songtradr": {
+   "group": "distribution",
+   "icon": "assets/logos/songtradr.png",
+   "title": {
+    "en": "Songtradr",
+    "es": "Songtradr"
+   }
+  },
+  "chatmu-dist-soulspazm": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/soulspazm.png",
+   "title": {
+    "en": "Soulspazm",
+    "es": "Soulspazm"
+   }
+  },
+  "chatmu-dist-soundcloud-for-artists": {
+   "group": "distribution",
+   "icon": "assets/logos/soundcloud-for-artists.svg",
+   "title": {
+    "en": "SoundCloud for Artists",
+    "es": "SoundCloud for Artists"
+   }
+  },
+  "chatmu-dist-soundon": {
+   "group": "distribution",
+   "icon": "assets/logos/soundon.png",
+   "title": {
+    "en": "SoundOn",
+    "es": "SoundOn"
+   }
+  },
+  "chatmu-dist-soundrop": {
+   "group": "distribution",
+   "title": {
+    "en": "Soundrop",
+    "es": "Soundrop"
+   }
+  },
+  "chatmu-dist-stem": {
+   "group": "distribution",
+   "title": {
+    "en": "Stem",
+    "es": "Stem"
+   }
+  },
+  "chatmu-dist-symphonic": {
+   "country": "US",
+   "group": "distribution",
+   "title": {
+    "en": "Symphonic Distribution",
+    "es": "Symphonic Distribution"
+   }
+  },
+  "chatmu-dist-syntax-creative": {
+   "country": "US",
+   "group": "distribution",
+   "title": {
+    "en": "Syntax Creative",
+    "es": "Syntax Creative"
+   }
+  },
+  "chatmu-dist-taihe": {
+   "country": "CN",
+   "group": "distribution",
+   "icon": "assets/logos/taihe.png",
+   "title": {
+    "en": "Taihe Music Group",
+    "es": "Taihe Music Group"
+   }
+  },
+  "chatmu-dist-takwene": {
+   "group": "distribution",
+   "icon": "assets/logos/takwene.png",
+   "title": {
+    "en": "TAKWENE",
+    "es": "TAKWENE"
+   }
+  },
+  "chatmu-dist-the-orchard": {
+   "group": "distribution",
+   "icon": "assets/logos/the-orchard.svg",
+   "title": {
+    "en": "The Orchard",
+    "es": "The Orchard"
+   }
+  },
+  "chatmu-dist-toolost": {
+   "group": "distribution",
+   "title": {
+    "en": "Too Lost",
+    "es": "Too Lost"
+   }
+  },
+  "chatmu-dist-tunecore": {
+   "group": "distribution",
+   "icon": "assets/logos/tunecore.svg",
+   "title": {
+    "en": "TuneCore",
+    "es": "TuneCore"
+   }
+  },
+  "chatmu-dist-tunecore-japan": {
+   "country": "JP",
+   "group": "distribution",
+   "icon": "assets/logos/tunecore-japan.png",
+   "title": {
+    "en": "TuneCore Japan",
+    "es": "TuneCore Japan"
+   }
+  },
+  "chatmu-dist-unitedmasters": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/unitedmasters.svg",
+   "title": {
+    "en": "UnitedMasters",
+    "es": "UnitedMasters"
+   }
+  },
+  "chatmu-dist-venice-music": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/venice-music.png",
+   "title": {
+    "en": "Venice Music",
+    "es": "Venice Music"
+   }
+  },
+  "chatmu-dist-vieent": {
+   "group": "distribution",
+   "icon": "assets/logos/vieent.png",
+   "title": {
+    "en": "VIEENT",
+    "es": "VIEENT"
+   }
+  },
+  "chatmu-dist-virgin-music": {
+   "group": "distribution",
+   "icon": "assets/logos/virgin-music.svg",
+   "title": {
+    "en": "Virgin Music Group",
+    "es": "Virgin Music Group"
+   }
+  },
+  "chatmu-dist-vydia": {
+   "country": "US",
+   "group": "distribution",
+   "title": {
+    "en": "Vydia",
+    "es": "Vydia"
+   }
+  },
+  "chatmu-dist-watary": {
+   "group": "distribution",
+   "title": {
+    "en": "Watary",
+    "es": "Watary"
+   }
+  },
+  "chatmu-dist-wide-awake-music": {
+   "group": "distribution",
+   "title": {
+    "en": "Wide Awake Music",
+    "es": "Wide Awake Music"
+   }
+  },
+  "chatmu-dist-wiseband": {
+   "group": "distribution",
+   "icon": "assets/logos/wiseband.png",
+   "title": {
+    "en": "Wiseband",
+    "es": "Wiseband"
+   }
+  },
+  "chatmu-dist-xelon": {
+   "country": "AU",
+   "group": "distribution",
+   "title": {
+    "en": "Xelon Digital",
+    "es": "Xelon Digital"
+   }
+  },
+  "chatmu-dist-zebralution": {
+   "country": "DE",
+   "group": "distribution",
+   "icon": "assets/logos/zebralution.svg",
+   "title": {
+    "en": "ZEBRALUTION",
+    "es": "ZEBRALUTION"
+   }
+  },
+  "chatmu-dist-zvonko": {
+   "group": "distribution",
+   "icon": "assets/logos/zvonko.svg",
+   "title": {
+    "en": "ZVONKO digital",
+    "es": "ZVONKO digital"
+   }
+  },
+  "chatmu-distribution": {
+   "group": "release",
+   "icon": "assets/icons/chatmu-distribution.svg",
+   "title": {
+    "en": "Digital distribution",
+    "es": "Distribución digital"
+   }
+  },
+  "chatmu-emerging-artist": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-emerging-artist.svg",
+   "title": {
+    "en": "Launch a new artist",
+    "es": "Lanzar a un artista nuevo"
+   }
+  },
+  "chatmu-fan-dna": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-fan-dna.svg",
+   "title": {
+    "en": "Fan DNA",
+    "es": "ADN de tus fans"
+   }
+  },
+  "chatmu-flow-capture": {
+   "group": "release",
+   "icon": "assets/icons/chatmu-flow-capture.svg",
+   "title": {
+    "en": "Capture a flow",
+    "es": "Capturar un flujo"
+   }
+  },
+  "chatmu-label-roster": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-label-roster.svg",
+   "title": {
+    "en": "Label rosters",
+    "es": "Roster de sellos"
+   }
+  },
+  "chatmu-legal-cesion-vs-licencia": {
+   "group": "legal",
+   "icon": "assets/icons/chatmu-legal-cesion-vs-licencia.svg",
+   "title": {
+    "en": "Assignment or license",
+    "es": "Cesión o licencia"
+   }
+  },
+  "chatmu-legal-dmca-takedown": {
+   "group": "legal",
+   "icon": "assets/icons/chatmu-legal-dmca-takedown.svg",
+   "title": {
+    "en": "DMCA notice",
+    "es": "Aviso DMCA"
+   }
+  },
+  "chatmu-legal-licencia-exclusiva-vs-no-exclusiva": {
+   "group": "legal",
+   "icon": "assets/icons/chatmu-legal-licencia-exclusiva-vs-no-exclusiva.svg",
+   "title": {
+    "en": "Exclusive or nonexclusive license",
+    "es": "Licencia exclusiva o no"
+   }
+  },
+  "chatmu-legal-mapa-de-contratos": {
+   "group": "legal",
+   "icon": "assets/icons/chatmu-legal-mapa-de-contratos.svg",
+   "title": {
+    "en": "Contract map",
+    "es": "Mapa de contratos"
+   }
+  },
+  "chatmu-legal-reversion-y-terminacion": {
+   "group": "legal",
+   "icon": "assets/icons/chatmu-legal-reversion-y-terminacion.svg",
+   "title": {
+    "en": "Get your rights back",
+    "es": "Recuperar tus derechos"
+   }
+  },
+  "chatmu-legal-split-sheet-reglas": {
+   "group": "legal",
+   "icon": "assets/icons/chatmu-legal-split-sheet-reglas.svg",
+   "title": {
+    "en": "Split sheet",
+    "es": "Split sheet"
+   }
+  },
+  "chatmu-manager": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-manager.svg",
+   "title": {
+    "en": "Artist manager",
+    "es": "Manager del artista"
+   }
+  },
+  "chatmu-market-research": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-market-research.svg",
+   "title": {
+    "en": "Market research",
+    "es": "Investigación de mercado"
+   }
+  },
+  "chatmu-master-chain": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-master-chain.svg",
+   "title": {
+    "en": "Mastering chain",
+    "es": "Cadena de masterización"
+   }
+  },
+  "chatmu-master-check": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-master-check.svg",
+   "title": {
+    "en": "Master check",
+    "es": "Revisar el máster"
+   }
+  },
+  "chatmu-merch": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-merch.svg",
+   "title": {
+    "en": "Merch",
+    "es": "Merch"
+   }
+  },
+  "chatmu-mix-by-genre": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-mix-by-genre.svg",
+   "title": {
+    "en": "Mix by genre",
+    "es": "Mezcla por género"
+   }
+  },
+  "chatmu-mix-compression": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-mix-compression.svg",
+   "title": {
+    "en": "Compression",
+    "es": "Compresión"
+   }
+  },
+  "chatmu-mix-effects": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-mix-effects.svg",
+   "title": {
+    "en": "Mix effects",
+    "es": "Efectos de mezcla"
+   }
+  },
+  "chatmu-mix-eq": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-mix-eq.svg",
+   "title": {
+    "en": "EQ",
+    "es": "Ecualización"
+   }
+  },
+  "chatmu-mixing-progressive": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-mixing-progressive.svg",
+   "title": {
+    "en": "Mix step by step",
+    "es": "Mezcla paso a paso"
+   }
+  },
+  "chatmu-mlc-audit": {
+   "group": "royalties",
+   "icon": "assets/logos/the-mlc.png",
+   "title": {
+    "en": "The MLC audit",
+    "es": "Auditoría en The MLC"
+   }
+  },
+  "chatmu-music-browser": {
+   "group": "release",
+   "icon": "assets/icons/chatmu-music-browser.svg",
+   "title": {
+    "en": "Pick the right platform",
+    "es": "Elegir la plataforma correcta"
+   }
+  },
+  "chatmu-music-supervision": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-music-supervision.svg",
+   "title": {
+    "en": "Music supervision",
+    "es": "Supervisión musical"
+   }
+  },
+  "chatmu-onboarding": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-onboarding.svg",
+   "title": {
+    "en": "Getting started",
+    "es": "Primeros pasos"
+   }
+  },
+  "chatmu-playlist-pitching": {
+   "group": "promotion",
+   "icon": "assets/icons/chatmu-playlist-pitching.svg",
+   "title": {
+    "en": "Playlist pitching",
+    "es": "Pitch a playlists"
+   }
+  },
+  "chatmu-pr-presskit": {
+   "group": "promotion",
+   "icon": "assets/icons/chatmu-pr-presskit.svg",
+   "title": {
+    "en": "Press and press kit",
+    "es": "Prensa y press kit"
+   }
+  },
+  "chatmu-pro-aacimh": {
+   "country": "HN",
+   "group": "societies",
+   "icon": "assets/logos/aacimh.png",
+   "title": {
+    "en": "AACIMH",
+    "es": "AACIMH"
+   }
+  },
+  "chatmu-pro-abramus": {
+   "country": "BR",
+   "group": "societies",
+   "icon": "assets/logos/abramus.png",
+   "title": {
+    "en": "ABRAMUS",
+    "es": "ABRAMUS"
+   }
+  },
+  "chatmu-pro-acam": {
+   "country": "CR",
+   "group": "societies",
+   "icon": "assets/logos/acam.svg",
+   "title": {
+    "en": "ACAM",
+    "es": "ACAM"
+   }
+  },
+  "chatmu-pro-accs": {
+   "country": "TT",
+   "group": "societies",
+   "title": {
+    "en": "ACCS",
+    "es": "ACCS"
+   }
+  },
+  "chatmu-pro-acdam": {
+   "country": "CU",
+   "group": "societies",
+   "title": {
+    "en": "ACDAM",
+    "es": "ACDAM"
+   }
+  },
+  "chatmu-pro-acum": {
+   "country": "IL",
+   "group": "societies",
+   "icon": "assets/logos/acum.png",
+   "title": {
+    "en": "ACUM",
+    "es": "ACUM"
+   }
+  },
+  "chatmu-pro-adagp": {
+   "country": "FR",
+   "group": "societies",
+   "icon": "assets/logos/adagp.svg",
+   "title": {
+    "en": "ADAGP",
+    "es": "ADAGP"
+   }
+  },
+  "chatmu-pro-adami": {
+   "country": "FR",
+   "group": "societies",
+   "icon": "assets/logos/adami.svg",
+   "title": {
+    "en": "ADAMI",
+    "es": "ADAMI"
+   }
+  },
+  "chatmu-pro-aei-guatemala": {
+   "country": "GT",
+   "group": "societies",
+   "title": {
+    "en": "AEI Guatemala",
+    "es": "AEI Guatemala"
+   }
+  },
+  "chatmu-pro-aepi": {
+   "country": "GR",
+   "group": "societies",
+   "title": {
+    "en": "AEPI",
+    "es": "AEPI"
+   }
+  },
+  "chatmu-pro-agadu": {
+   "country": "UY",
+   "group": "societies",
+   "icon": "assets/logos/agadu.svg",
+   "title": {
+    "en": "AGADU",
+    "es": "AGADU"
+   }
+  },
+  "chatmu-pro-aipa": {
+   "country": "SI",
+   "group": "societies",
+   "icon": "assets/logos/aipa.png",
+   "title": {
+    "en": "AIPA",
+    "es": "AIPA"
+   }
+  },
+  "chatmu-pro-akka-laa": {
+   "country": "LV",
+   "group": "societies",
+   "title": {
+    "en": "AKKA-LAA",
+    "es": "AKKA-LAA"
+   }
+  },
+  "chatmu-pro-akm": {
+   "country": "AT",
+   "group": "societies",
+   "icon": "assets/logos/akm.png",
+   "title": {
+    "en": "AKM",
+    "es": "AKM"
+   }
+  },
+  "chatmu-pro-albautor": {
+   "country": "AL",
+   "group": "societies",
+   "title": {
+    "en": "ALBAUTOR",
+    "es": "ALBAUTOR"
+   }
+  },
+  "chatmu-pro-alcs": {
+   "country": "GB",
+   "group": "societies",
+   "title": {
+    "en": "ALCS",
+    "es": "ALCS"
+   }
+  },
+  "chatmu-pro-amar": {
+   "country": "BR",
+   "group": "societies",
+   "title": {
+    "en": "AMAR",
+    "es": "AMAR"
+   }
+  },
+  "chatmu-pro-amra": {
+   "country": "US",
+   "group": "societies",
+   "title": {
+    "en": "AMRA",
+    "es": "AMRA"
+   }
+  },
+  "chatmu-pro-amus": {
+   "country": "BA",
+   "group": "societies",
+   "title": {
+    "en": "AMUS",
+    "es": "AMUS"
+   }
+  },
+  "chatmu-pro-anco": {
+   "country": "MD",
+   "group": "societies",
+   "title": {
+    "en": "ANCO",
+    "es": "ANCO"
+   }
+  },
+  "chatmu-pro-apa": {
+   "country": "PY",
+   "group": "societies",
+   "title": {
+    "en": "APA",
+    "es": "APA"
+   }
+  },
+  "chatmu-pro-apdayc": {
+   "country": "PE",
+   "group": "societies",
+   "icon": "assets/logos/apdayc.png",
+   "title": {
+    "en": "APDAYC",
+    "es": "APDAYC"
+   }
+  },
+  "chatmu-pro-apg-japan": {
+   "country": "JP",
+   "group": "societies",
+   "title": {
+    "en": "APG-Japan",
+    "es": "APG-Japan"
+   }
+  },
+  "chatmu-pro-apra": {
+   "country": "AU",
+   "group": "societies",
+   "icon": "assets/logos/apra.png",
+   "title": {
+    "en": "APRA AMCOS",
+    "es": "APRA AMCOS"
+   }
+  },
+  "chatmu-pro-apsav": {
+   "country": "PE",
+   "group": "societies",
+   "title": {
+    "en": "APSAV",
+    "es": "APSAV"
+   }
+  },
+  "chatmu-pro-argentores": {
+   "country": "AR",
+   "group": "societies",
+   "title": {
+    "en": "ARGENTORES",
+    "es": "ARGENTORES"
+   }
+  },
+  "chatmu-pro-armauthor": {
+   "country": "AM",
+   "group": "societies",
+   "icon": "assets/logos/armauthor.png",
+   "title": {
+    "en": "ARMAUTHOR NGO",
+    "es": "ARMAUTHOR NGO"
+   }
+  },
+  "chatmu-pro-ars": {
+   "country": "US",
+   "group": "societies",
+   "icon": "assets/logos/ars.png",
+   "title": {
+    "en": "ARS (Artists Rights Society)",
+    "es": "ARS (Artists Rights Society)"
+   }
+  },
+  "chatmu-pro-artisjus": {
+   "country": "HU",
+   "group": "societies",
+   "icon": "assets/logos/artisjus.svg",
+   "title": {
+    "en": "ARTISJUS",
+    "es": "ARTISJUS"
+   }
+  },
+  "chatmu-pro-asc": {
+   "country": "GB",
+   "group": "societies",
+   "title": {
+    "en": "ASC",
+    "es": "ASC"
+   }
+  },
+  "chatmu-pro-ascap": {
+   "country": "US",
+   "group": "societies",
+   "icon": "assets/logos/ascap.svg",
+   "title": {
+    "en": "ASCAP",
+    "es": "ASCAP"
+   }
+  },
+  "chatmu-pro-ascrl": {
+   "country": "US",
+   "group": "societies",
+   "title": {
+    "en": "ASCRL",
+    "es": "ASCRL"
+   }
+  },
+  "chatmu-pro-asdacs": {
+   "country": "AU",
+   "group": "societies",
+   "icon": "assets/logos/asdacs.png",
+   "title": {
+    "en": "ASDACS",
+    "es": "ASDACS"
+   }
+  },
+  "chatmu-pro-assim": {
+   "country": "BR",
+   "group": "societies",
+   "icon": "assets/logos/assim.png",
+   "title": {
+    "en": "ASSIM",
+    "es": "ASSIM"
+   }
+  },
+  "chatmu-pro-atn": {
+   "country": "CL",
+   "group": "societies",
+   "icon": "assets/logos/atn.png",
+   "title": {
+    "en": "ATN",
+    "es": "ATN"
+   }
+  },
+  "chatmu-pro-autodia": {
+   "country": "GR",
+   "group": "societies",
+   "icon": "assets/logos/autodia.svg",
+   "title": {
+    "en": "Autodia",
+    "es": "Autodia"
+   }
+  },
+  "chatmu-pro-autvis": {
+   "country": "BR",
+   "group": "societies",
+   "icon": "assets/logos/autvis.png",
+   "title": {
+    "en": "AUTVIS",
+    "es": "AUTVIS"
+   }
+  },
+  "chatmu-pro-avrs": {
+   "country": "NG",
+   "group": "societies",
+   "title": {
+    "en": "AVRS",
+    "es": "AVRS"
+   }
+  },
+  "chatmu-pro-avte": {
+   "country": "FR",
+   "group": "societies",
+   "title": {
+    "en": "AVTE",
+    "es": "AVTE"
+   }
+  },
+  "chatmu-pro-awgacs": {
+   "country": "AU",
+   "group": "societies",
+   "title": {
+    "en": "AWGACS",
+    "es": "AWGACS"
+   }
+  },
+  "chatmu-pro-azdg": {
+   "country": "AZ",
+   "group": "societies",
+   "title": {
+    "en": "AzDG",
+    "es": "AzDG"
+   }
+  },
+  "chatmu-pro-bbda": {
+   "country": "BF",
+   "group": "societies",
+   "title": {
+    "en": "BBDA",
+    "es": "BBDA"
+   }
+  },
+  "chatmu-pro-bcda": {
+   "country": "CG",
+   "group": "societies",
+   "title": {
+    "en": "BCDA",
+    "es": "BCDA"
+   }
+  },
+  "chatmu-pro-bgda": {
+   "country": "GN",
+   "group": "societies",
+   "title": {
+    "en": "BGDA",
+    "es": "BGDA"
+   }
+  },
+  "chatmu-pro-bildrecht": {
+   "country": "AT",
+   "group": "societies",
+   "icon": "assets/logos/bildrecht.png",
+   "title": {
+    "en": "Bildrecht",
+    "es": "Bildrecht"
+   }
+  },
+  "chatmu-pro-bildupphovsratt": {
+   "country": "SE",
+   "group": "societies",
+   "icon": "assets/logos/bildupphovsratt.svg",
+   "title": {
+    "en": "Bildupphovsrätt",
+    "es": "Bildupphovsrätt"
+   }
+  },
+  "chatmu-pro-bmda": {
+   "country": "MA",
+   "group": "societies",
+   "title": {
+    "en": "BMDA",
+    "es": "BMDA"
+   }
+  },
+  "chatmu-pro-bmdav": {
+   "country": "MZ",
+   "group": "societies",
+   "title": {
+    "en": "BMDAV",
+    "es": "BMDAV"
+   }
+  },
+  "chatmu-pro-bmi": {
+   "country": "US",
+   "group": "societies",
+   "title": {
+    "en": "BMI",
+    "es": "BMI"
+   }
+  },
+  "chatmu-pro-bono": {
+   "country": "NO",
+   "group": "societies",
+   "icon": "assets/logos/bono.png",
+   "title": {
+    "en": "BONO",
+    "es": "BONO"
+   }
+  },
+  "chatmu-pro-bubedra": {
+   "country": "BJ",
+   "group": "societies",
+   "title": {
+    "en": "BUBEDRA",
+    "es": "BUBEDRA"
+   }
+  },
+  "chatmu-pro-buma-stemra": {
+   "country": "NL",
+   "group": "societies",
+   "icon": "assets/logos/buma-stemra.png",
+   "title": {
+    "en": "BUMA/STEMRA",
+    "es": "BUMA/STEMRA"
+   }
+  },
+  "chatmu-pro-bumda": {
+   "country": "ML",
+   "group": "societies",
+   "title": {
+    "en": "BUMDA",
+    "es": "BUMDA"
+   }
+  },
+  "chatmu-pro-burida": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "BURIDA",
+    "es": "BURIDA"
+   }
+  },
+  "chatmu-pro-capasso": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/capasso.png",
+   "title": {
+    "en": "CAPASSO",
+    "es": "CAPASSO"
+   }
+  },
+  "chatmu-pro-carcc": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "CARCC",
+    "es": "CARCC"
+   }
+  },
+  "chatmu-pro-cash": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/cash.png",
+   "title": {
+    "en": "CASH",
+    "es": "CASH"
+   }
+  },
+  "chatmu-pro-cmrra": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/cmrra.png",
+   "title": {
+    "en": "CMRRA",
+    "es": "CMRRA"
+   }
+  },
+  "chatmu-pro-compass": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/compass.png",
+   "title": {
+    "en": "COMPASS",
+    "es": "COMPASS"
+   }
+  },
+  "chatmu-pro-copyright-agency": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/copyright-agency.png",
+   "title": {
+    "en": "Copyright Agency",
+    "es": "Copyright Agency"
+   }
+  },
+  "chatmu-pro-copyswede": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/copyswede.png",
+   "title": {
+    "en": "Copyswede",
+    "es": "Copyswede"
+   }
+  },
+  "chatmu-pro-cosbots": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/cosbots.png",
+   "title": {
+    "en": "COSBOTS",
+    "es": "COSBOTS"
+   }
+  },
+  "chatmu-pro-coscap": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "COSCAP",
+    "es": "COSCAP"
+   }
+  },
+  "chatmu-pro-cosoma": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "COSOMA",
+    "es": "COSOMA"
+   }
+  },
+  "chatmu-pro-cosota": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/cosota.png",
+   "title": {
+    "en": "COSOTA",
+    "es": "COSOTA"
+   }
+  },
+  "chatmu-pro-cott": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/cott.png",
+   "title": {
+    "en": "COTT",
+    "es": "COTT"
+   }
+  },
+  "chatmu-pro-cpsn": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "CPSN",
+    "es": "CPSN"
+   }
+  },
+  "chatmu-pro-creaimagen": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/creaimagen.png",
+   "title": {
+    "en": "Creaimagen",
+    "es": "Creaimagen"
+   }
+  },
+  "chatmu-pro-crsea": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "CRSEA",
+    "es": "CRSEA"
+   }
+  },
+  "chatmu-pro-cscs": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "CSCS",
+    "es": "CSCS"
+   }
+  },
+  "chatmu-pro-dac-ar": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/dac-ar.svg",
+   "title": {
+    "en": "DAC",
+    "es": "DAC"
+   }
+  },
+  "chatmu-pro-dacin": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "DACIN",
+    "es": "DACIN"
+   }
+  },
+  "chatmu-pro-dacs": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "DACS",
+    "es": "DACS"
+   }
+  },
+  "chatmu-pro-dama": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/dama.svg",
+   "title": {
+    "en": "DAMA",
+    "es": "DAMA"
+   }
+  },
+  "chatmu-pro-dasc": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "DASC",
+    "es": "DASC"
+   }
+  },
+  "chatmu-pro-dcba": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "DCBA",
+    "es": "DCBA"
+   }
+  },
+  "chatmu-pro-deganx": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/deganx.png",
+   "title": {
+    "en": "DEG (Directors & Editors Guild of Aotearoa NZ)",
+    "es": "DEG (Directors & Editors Guild of Aotearoa NZ)"
+   }
+  },
+  "chatmu-pro-dgj": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/dgj.png",
+   "title": {
+    "en": "DGJ (Directors Guild of Japan)",
+    "es": "DGJ (Directors Guild of Japan)"
+   }
+  },
+  "chatmu-pro-dgk": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/dgk.svg",
+   "title": {
+    "en": "DGK (Directors Guild of Korea)",
+    "es": "DGK (Directors Guild of Korea)"
+   }
+  },
+  "chatmu-pro-dhfa": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/dhfa.png",
+   "title": {
+    "en": "DHFR (Društvo hrvatskih filmskih redatelja)",
+    "es": "DHFR (Društvo hrvatskih filmskih redatelja)"
+   }
+  },
+  "chatmu-pro-dilia": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "DILIA",
+    "es": "DILIA"
+   }
+  },
+  "chatmu-pro-directores-mx": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "DIRECTORES-MX",
+    "es": "DIRECTORES-MX"
+   }
+  },
+  "chatmu-pro-directors-uk": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "DIRECTORS-UK",
+    "es": "DIRECTORS-UK"
+   }
+  },
+  "chatmu-pro-drcc": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "DRCC",
+    "es": "DRCC"
+   }
+  },
+  "chatmu-pro-dyga": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/dyga.png",
+   "title": {
+    "en": "DYGA Chile",
+    "es": "DYGA Chile"
+   }
+  },
+  "chatmu-pro-eau": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/eau.svg",
+   "title": {
+    "en": "EAU (Eesti Autorite Ühing)",
+    "es": "EAU (Eesti Autorite Ühing)"
+   }
+  },
+  "chatmu-pro-ecco": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "ECCO",
+    "es": "ECCO"
+   }
+  },
+  "chatmu-pro-edem": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "EDEM",
+    "es": "EDEM"
+   }
+  },
+  "chatmu-pro-ekki": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "EKKI",
+    "es": "EKKI"
+   }
+  },
+  "chatmu-pro-emra": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "EMRA",
+    "es": "EMRA"
+   }
+  },
+  "chatmu-pro-fil-mjus": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/fil-mjus.svg",
+   "title": {
+    "en": "FilmJUS",
+    "es": "FilmJUS"
+   }
+  },
+  "chatmu-pro-filmautor": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "FILMAUTOR",
+    "es": "FILMAUTOR"
+   }
+  },
+  "chatmu-pro-filscap": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "FILSCAP",
+    "es": "FILSCAP"
+   }
+  },
+  "chatmu-pro-gedar": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "GEDAR",
+    "es": "GEDAR"
+   }
+  },
+  "chatmu-pro-gema": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/gema.png",
+   "title": {
+    "en": "GEMA",
+    "es": "GEMA"
+   }
+  },
+  "chatmu-pro-gestor": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/gestor.svg",
+   "title": {
+    "en": "GESTOR",
+    "es": "GESTOR"
+   }
+  },
+  "chatmu-pro-ghamro": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "GHAMRO",
+    "es": "GHAMRO"
+   }
+  },
+  "chatmu-pro-gmr": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "GMR",
+    "es": "GMR"
+   }
+  },
+  "chatmu-pro-gvl": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/gvl.png",
+   "title": {
+    "en": "GVL",
+    "es": "GVL"
+   }
+  },
+  "chatmu-pro-hds": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/hds.svg",
+   "title": {
+    "en": "HDS-ZAMP",
+    "es": "HDS-ZAMP"
+   }
+  },
+  "chatmu-pro-hungart": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "HUNGART",
+    "es": "HUNGART"
+   }
+  },
+  "chatmu-pro-iaf": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "IAF",
+    "es": "IAF"
+   }
+  },
+  "chatmu-pro-imro": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/imro.svg",
+   "title": {
+    "en": "IMRO",
+    "es": "IMRO"
+   }
+  },
+  "chatmu-pro-iprs": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "IPRS",
+    "es": "IPRS"
+   }
+  },
+  "chatmu-pro-jacap": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "JACAP",
+    "es": "JACAP"
+   }
+  },
+  "chatmu-pro-jaspar": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/jaspar.png",
+   "title": {
+    "en": "JASPAR",
+    "es": "JASPAR"
+   }
+  },
+  "chatmu-pro-jasrac": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/jasrac.svg",
+   "title": {
+    "en": "JASRAC",
+    "es": "JASRAC"
+   }
+  },
+  "chatmu-pro-kazak": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "KAZAK",
+    "es": "KAZAK"
+   }
+  },
+  "chatmu-pro-koda": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "KODA",
+    "es": "KODA"
+   }
+  },
+  "chatmu-pro-kolaa": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "KOLAA",
+    "es": "KOLAA"
+   }
+  },
+  "chatmu-pro-komca": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "KOMCA",
+    "es": "KOMCA"
+   }
+  },
+  "chatmu-pro-kopiosto": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/kopiosto.svg",
+   "title": {
+    "en": "Kopiosto",
+    "es": "Kopiosto"
+   }
+  },
+  "chatmu-pro-koscap": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/koscap.png",
+   "title": {
+    "en": "KOSCAP",
+    "es": "KOSCAP"
+   }
+  },
+  "chatmu-pro-ktrwa": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/ktrwa.png",
+   "title": {
+    "en": "KTRWA",
+    "es": "KTRWA"
+   }
+  },
+  "chatmu-pro-kuvasto": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/kuvasto.svg",
+   "title": {
+    "en": "Kuvasto",
+    "es": "Kuvasto"
+   }
+  },
+  "chatmu-pro-latga": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/latga.svg",
+   "title": {
+    "en": "LATGA",
+    "es": "LATGA"
+   }
+  },
+  "chatmu-pro-lescosaa": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/lescosaa.png",
+   "title": {
+    "en": "LESCOSAA",
+    "es": "LESCOSAA"
+   }
+  },
+  "chatmu-pro-lira": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/lira.png",
+   "title": {
+    "en": "Lira",
+    "es": "Lira"
+   }
+  },
+  "chatmu-pro-lita": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/lita.png",
+   "title": {
+    "en": "LITA",
+    "es": "LITA"
+   }
+  },
+  "chatmu-pro-literar-mechana": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/literar-mechana.png",
+   "title": {
+    "en": "Literar-Mechana",
+    "es": "Literar-Mechana"
+   }
+  },
+  "chatmu-pro-macp": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/macp.png",
+   "title": {
+    "en": "MACP",
+    "es": "MACP"
+   }
+  },
+  "chatmu-pro-masa": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/masa.svg",
+   "title": {
+    "en": "MASA",
+    "es": "MASA"
+   }
+  },
+  "chatmu-pro-mcps": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/mcps.png",
+   "title": {
+    "en": "MCPS (PRS for Music)",
+    "es": "MCPS (PRS for Music)"
+   }
+  },
+  "chatmu-pro-mcsc": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/mcsc.png",
+   "title": {
+    "en": "MCSC",
+    "es": "MCSC"
+   }
+  },
+  "chatmu-pro-mcsk": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "MCSK",
+    "es": "MCSK"
+   }
+  },
+  "chatmu-pro-mct": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "MCT",
+    "es": "MCT"
+   }
+  },
+  "chatmu-pro-mesam": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "MESAM",
+    "es": "MESAM"
+   }
+  },
+  "chatmu-pro-mrcsn": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/mrcsn.png",
+   "title": {
+    "en": "MRCSN",
+    "es": "MRCSN"
+   }
+  },
+  "chatmu-pro-mrights": {
+   "country": "]",
+   "group": "societies",
+   "icon": "assets/logos/mrights.png",
+   "title": {
+    "en": "MRIGHTS",
+    "es": "MRIGHTS"
+   }
+  },
+  "chatmu-pro-msg": {
+   "country": "]",
+   "group": "societies",
+   "title": {
+    "en": "MSG",
+    "es": "MSG"
+   }
+  },
+  "chatmu-pro-musicnation": {
+   "country": "JO",
+   "group": "societies",
+   "title": {
+    "en": "MusicNation",
+    "es": "MusicNation"
+   }
+  },
+  "chatmu-pro-must": {
+   "country": "TW",
+   "group": "societies",
+   "title": {
+    "en": "MÜST",
+    "es": "MÜST"
+   }
+  },
+  "chatmu-pro-myndstef": {
+   "country": "IS",
+   "group": "societies",
+   "title": {
+    "en": "Myndstef",
+    "es": "Myndstef"
+   }
+  },
+  "chatmu-pro-nascam": {
+   "country": "NA",
+   "group": "societies",
+   "icon": "assets/logos/nascam.png",
+   "title": {
+    "en": "NASCAM",
+    "es": "NASCAM"
+   }
+  },
+  "chatmu-pro-ncb": {
+   "country": "DK",
+   "group": "societies",
+   "icon": "assets/logos/ncb.png",
+   "title": {
+    "en": "NCB",
+    "es": "NCB"
+   }
+  },
+  "chatmu-pro-ncip": {
+   "country": "BY",
+   "group": "societies",
+   "title": {
+    "en": "NCIP",
+    "es": "NCIP"
+   }
+  },
+  "chatmu-pro-nextone": {
+   "country": "JP",
+   "group": "societies",
+   "title": {
+    "en": "NexTone",
+    "es": "NexTone"
+   }
+  },
+  "chatmu-pro-oaza": {
+   "country": "CZ",
+   "group": "societies",
+   "title": {
+    "en": "OAZA",
+    "es": "OAZA"
+   }
+  },
+  "chatmu-pro-omsa": {
+   "country": "MG",
+   "group": "societies",
+   "title": {
+    "en": "OMDA",
+    "es": "OMDA"
+   }
+  },
+  "chatmu-pro-onda": {
+   "country": "DZ",
+   "group": "societies",
+   "title": {
+    "en": "ONDA",
+    "es": "ONDA"
+   }
+  },
+  "chatmu-pro-ooa-s": {
+   "country": "CZ",
+   "group": "societies",
+   "title": {
+    "en": "OOA-S",
+    "es": "OOA-S"
+   }
+  },
+  "chatmu-pro-osa": {
+   "country": "CZ",
+   "group": "societies",
+   "icon": "assets/logos/osa.svg",
+   "title": {
+    "en": "OSA",
+    "es": "OSA"
+   }
+  },
+  "chatmu-pro-pam-cg": {
+   "country": "ME",
+   "group": "societies",
+   "title": {
+    "en": "PAM CG",
+    "es": "PAM CG"
+   }
+  },
+  "chatmu-pro-pictoright": {
+   "country": "NL",
+   "group": "societies",
+   "title": {
+    "en": "Pictoright",
+    "es": "Pictoright"
+   }
+  },
+  "chatmu-pro-ppca": {
+   "country": "AU",
+   "group": "societies",
+   "title": {
+    "en": "PPCA",
+    "es": "PPCA"
+   }
+  },
+  "chatmu-pro-ppl": {
+   "country": "GB",
+   "group": "societies",
+   "title": {
+    "en": "PPL",
+    "es": "PPL"
+   }
+  },
+  "chatmu-pro-pra-india": {
+   "country": "IN",
+   "group": "societies",
+   "title": {
+    "en": "PPL India",
+    "es": "PPL India"
+   }
+  },
+  "chatmu-pro-prolitteris": {
+   "country": "CH",
+   "group": "societies",
+   "icon": "assets/logos/prolitteris.svg",
+   "title": {
+    "en": "ProLitteris",
+    "es": "ProLitteris"
+   }
+  },
+  "chatmu-pro-prs": {
+   "country": "GB",
+   "group": "societies",
+   "icon": "assets/logos/prs.png",
+   "title": {
+    "en": "PRS for Music",
+    "es": "PRS for Music"
+   }
+  },
+  "chatmu-pro-ra-nz": {
+   "country": "NZ",
+   "group": "societies",
+   "icon": "assets/logos/ra-nz.svg",
+   "title": {
+    "en": "Recorded Music NZ",
+    "es": "Recorded Music NZ"
+   }
+  },
+  "chatmu-pro-rao": {
+   "country": "RU",
+   "group": "societies",
+   "title": {
+    "en": "RAO",
+    "es": "RAO"
+   }
+  },
+  "chatmu-pro-redes-sgc": {
+   "country": "CO",
+   "group": "societies",
+   "title": {
+    "en": "REDES SGC",
+    "es": "REDES SGC"
+   }
+  },
+  "chatmu-pro-rra": {
+   "country": "NZ",
+   "group": "societies",
+   "title": {
+    "en": "RRA",
+    "es": "RRA"
+   }
+  },
+  "chatmu-pro-sabam": {
+   "country": "BE",
+   "group": "societies",
+   "icon": "assets/logos/sabam.svg",
+   "title": {
+    "en": "SABAM",
+    "es": "SABAM"
+   }
+  },
+  "chatmu-pro-sacd": {
+   "country": "FR",
+   "group": "societies",
+   "icon": "assets/logos/sacd.png",
+   "title": {
+    "en": "SACD",
+    "es": "SACD"
+   }
+  },
+  "chatmu-pro-sacem": {
+   "country": "FR",
+   "group": "societies",
+   "icon": "assets/logos/sacem.svg",
+   "title": {
+    "en": "SACEM",
+    "es": "SACEM"
+   }
+  },
+  "chatmu-pro-sacemlux": {
+   "country": "LU",
+   "group": "societies",
+   "icon": "assets/logos/sacemlux.png",
+   "title": {
+    "en": "SACEM Luxembourg",
+    "es": "SACEM Luxembourg"
+   }
+  },
+  "chatmu-pro-sacenc": {
+   "country": "FR",
+   "group": "societies",
+   "title": {
+    "en": "SACENC",
+    "es": "SACENC"
+   }
+  },
+  "chatmu-pro-sacim": {
+   "country": "SV",
+   "group": "societies",
+   "title": {
+    "en": "SACIM",
+    "es": "SACIM"
+   }
+  },
+  "chatmu-pro-sack": {
+   "country": "KR",
+   "group": "societies",
+   "title": {
+    "en": "SACK",
+    "es": "SACK"
+   }
+  },
+  "chatmu-pro-sacm": {
+   "country": "MX",
+   "group": "societies",
+   "icon": "assets/logos/sacm.png",
+   "title": {
+    "en": "SACM",
+    "es": "SACM"
+   }
+  },
+  "chatmu-pro-sacven": {
+   "country": "VE",
+   "group": "societies",
+   "icon": "assets/logos/sacven.png",
+   "title": {
+    "en": "SACVEN",
+    "es": "SACVEN"
+   }
+  },
+  "chatmu-pro-sadaic": {
+   "country": "AR",
+   "group": "societies",
+   "title": {
+    "en": "SADAIC",
+    "es": "SADAIC"
+   }
+  },
+  "chatmu-pro-said": {
+   "country": "FR",
+   "group": "societies",
+   "title": {
+    "en": "SAID",
+    "es": "SAID"
+   }
+  },
+  "chatmu-pro-samro": {
+   "country": "ZA",
+   "group": "societies",
+   "icon": "assets/logos/samro.svg",
+   "title": {
+    "en": "SAMRO",
+    "es": "SAMRO"
+   }
+  },
+  "chatmu-pro-sanasto": {
+   "country": "FI",
+   "group": "societies",
+   "icon": "assets/logos/sanasto.png",
+   "title": {
+    "en": "SANASTO",
+    "es": "SANASTO"
+   }
+  },
+  "chatmu-pro-sar-ro": {
+   "country": "RO",
+   "group": "societies",
+   "title": {
+    "en": "SAR",
+    "es": "SAR"
+   }
+  },
+  "chatmu-pro-sartec": {
+   "country": "CA",
+   "group": "societies",
+   "icon": "assets/logos/sartec.png",
+   "title": {
+    "en": "SARTEC",
+    "es": "SARTEC"
+   }
+  },
+  "chatmu-pro-sasur": {
+   "country": "SR",
+   "group": "societies",
+   "title": {
+    "en": "SASUR",
+    "es": "SASUR"
+   }
+  },
+  "chatmu-pro-sayce": {
+   "country": "EC",
+   "group": "societies",
+   "title": {
+    "en": "SAYCE",
+    "es": "SAYCE"
+   }
+  },
+  "chatmu-pro-sayco": {
+   "country": "CO",
+   "group": "societies",
+   "icon": "assets/logos/sayco.png",
+   "title": {
+    "en": "SAYCO",
+    "es": "SAYCO"
+   }
+  },
+  "chatmu-pro-sazas": {
+   "country": "SI",
+   "group": "societies",
+   "icon": "assets/logos/sazas.png",
+   "title": {
+    "en": "SAZAS",
+    "es": "SAZAS"
+   }
+  },
+  "chatmu-pro-sbacem": {
+   "country": "BR",
+   "group": "societies",
+   "title": {
+    "en": "SBACEM",
+    "es": "SBACEM"
+   }
+  },
+  "chatmu-pro-scam": {
+   "country": "FR",
+   "group": "societies",
+   "icon": "assets/logos/scam.svg",
+   "title": {
+    "en": "SCAM",
+    "es": "SCAM"
+   }
+  },
+  "chatmu-pro-scd": {
+   "country": "CL",
+   "group": "societies",
+   "icon": "assets/logos/scd.svg",
+   "title": {
+    "en": "SCD",
+    "es": "SCD"
+   }
+  },
+  "chatmu-pro-sdadv": {
+   "country": "AD",
+   "group": "societies",
+   "icon": "assets/logos/sdadv.png",
+   "title": {
+    "en": "SDADV",
+    "es": "SDADV"
+   }
+  },
+  "chatmu-pro-seda": {
+   "country": "ES",
+   "group": "societies",
+   "title": {
+    "en": "SEDA",
+    "es": "SEDA"
+   }
+  },
+  "chatmu-pro-sef": {
+   "country": "TR",
+   "group": "societies",
+   "icon": "assets/logos/sef.svg",
+   "title": {
+    "en": "SEF",
+    "es": "SEF"
+   }
+  },
+  "chatmu-pro-sena": {
+   "country": "NL",
+   "group": "societies",
+   "icon": "assets/logos/sena.svg",
+   "title": {
+    "en": "SENA",
+    "es": "SENA"
+   }
+  },
+  "chatmu-pro-sesac": {
+   "country": "US",
+   "group": "societies",
+   "title": {
+    "en": "SESAC",
+    "es": "SESAC"
+   }
+  },
+  "chatmu-pro-sgacedom": {
+   "country": "DO",
+   "group": "societies",
+   "icon": "assets/logos/sgacedom.png",
+   "title": {
+    "en": "SGACEDOM",
+    "es": "SGACEDOM"
+   }
+  },
+  "chatmu-pro-sgae": {
+   "country": "ES",
+   "group": "societies",
+   "icon": "assets/logos/sgae.svg",
+   "title": {
+    "en": "SGAE",
+    "es": "SGAE"
+   }
+  },
+  "chatmu-pro-siae": {
+   "country": "IT",
+   "group": "societies",
+   "icon": "assets/logos/siae.svg",
+   "title": {
+    "en": "SIAE",
+    "es": "SIAE"
+   }
+  },
+  "chatmu-pro-sicam": {
+   "country": "BR",
+   "group": "societies",
+   "icon": "assets/logos/sicam.png",
+   "title": {
+    "en": "SICAM",
+    "es": "SICAM"
+   }
+  },
+  "chatmu-pro-siip": {
+   "country": "UZ",
+   "group": "societies",
+   "title": {
+    "en": "SIIP",
+    "es": "SIIP"
+   }
+  },
+  "chatmu-pro-sobodaycom": {
+   "country": "BO",
+   "group": "societies",
+   "title": {
+    "en": "SOBODAYCOM",
+    "es": "SOBODAYCOM"
+   }
+  },
+  "chatmu-pro-socan": {
+   "country": "CA",
+   "group": "societies",
+   "icon": "assets/logos/socan.svg",
+   "title": {
+    "en": "SOCAN",
+    "es": "SOCAN"
+   }
+  },
+  "chatmu-pro-socinpro": {
+   "country": "BR",
+   "group": "societies",
+   "icon": "assets/logos/socinpro.svg",
+   "title": {
+    "en": "SOCINPRO",
+    "es": "SOCINPRO"
+   }
+  },
+  "chatmu-pro-sodav": {
+   "country": "SN",
+   "group": "societies",
+   "icon": "assets/logos/sodav.png",
+   "title": {
+    "en": "SODAV",
+    "es": "SODAV"
+   }
+  },
+  "chatmu-pro-sokoj": {
+   "country": "RS",
+   "group": "societies",
+   "icon": "assets/logos/sokoj.png",
+   "title": {
+    "en": "SOKOJ",
+    "es": "SOKOJ"
+   }
+  },
+  "chatmu-pro-somaap": {
+   "country": "MX",
+   "group": "societies",
+   "title": {
+    "en": "SOMAAP",
+    "es": "SOMAAP"
+   }
+  },
+  "chatmu-pro-soza": {
+   "country": "SK",
+   "group": "societies",
+   "title": {
+    "en": "SOZA",
+    "es": "SOZA"
+   }
+  },
+  "chatmu-pro-spa": {
+   "country": "PT",
+   "group": "societies",
+   "icon": "assets/logos/spa.png",
+   "title": {
+    "en": "SPA",
+    "es": "SPA"
+   }
+  },
+  "chatmu-pro-spac": {
+   "country": "PA",
+   "group": "societies",
+   "icon": "assets/logos/spac.png",
+   "title": {
+    "en": "SPAC",
+    "es": "SPAC"
+   }
+  },
+  "chatmu-pro-spacq": {
+   "country": "CA",
+   "group": "societies",
+   "title": {
+    "en": "SPACQ-AE",
+    "es": "SPACQ-AE"
+   }
+  },
+  "chatmu-pro-spedidam": {
+   "country": "FR",
+   "group": "societies",
+   "icon": "assets/logos/spedidam.png",
+   "title": {
+    "en": "SPEDIDAM",
+    "es": "SPEDIDAM"
+   }
+  },
+  "chatmu-pro-ssa": {
+   "country": "CH",
+   "group": "societies",
+   "title": {
+    "en": "SSA",
+    "es": "SSA"
+   }
+  },
+  "chatmu-pro-stim": {
+   "country": "SE",
+   "group": "societies",
+   "title": {
+    "en": "STIM",
+    "es": "STIM"
+   }
+  },
+  "chatmu-pro-suisa": {
+   "country": "CH",
+   "group": "societies",
+   "title": {
+    "en": "SUISA",
+    "es": "SUISA"
+   }
+  },
+  "chatmu-pro-suissimage": {
+   "country": "CH",
+   "group": "societies",
+   "icon": "assets/logos/suissimage.svg",
+   "title": {
+    "en": "Suissimage",
+    "es": "Suissimage"
+   }
+  },
+  "chatmu-pro-tali": {
+   "country": "IL",
+   "group": "societies",
+   "title": {
+    "en": "TALI",
+    "es": "TALI"
+   }
+  },
+  "chatmu-pro-teosto": {
+   "country": "FI",
+   "group": "societies",
+   "icon": "assets/logos/teosto.png",
+   "title": {
+    "en": "TEOSTO",
+    "es": "TEOSTO"
+   }
+  },
+  "chatmu-pro-tono": {
+   "country": "NO",
+   "group": "societies",
+   "icon": "assets/logos/tono.png",
+   "title": {
+    "en": "TONO",
+    "es": "TONO"
+   }
+  },
+  "chatmu-pro-uacrr": {
+   "country": "UA",
+   "group": "societies",
+   "title": {
+    "en": "UACRR",
+    "es": "UACRR"
+   }
+  },
+  "chatmu-pro-ubc": {
+   "country": "BR",
+   "group": "societies",
+   "title": {
+    "en": "UBC",
+    "es": "UBC"
+   }
+  },
+  "chatmu-pro-ucmr-ada": {
+   "country": "RO",
+   "group": "societies",
+   "title": {
+    "en": "UCMR-ADA",
+    "es": "UCMR-ADA"
+   }
+  },
+  "chatmu-pro-unac-sa": {
+   "country": "AO",
+   "group": "societies",
+   "title": {
+    "en": "UNAC-SA",
+    "es": "UNAC-SA"
+   }
+  },
+  "chatmu-pro-uprs": {
+   "country": "UG",
+   "group": "societies",
+   "icon": "assets/logos/uprs.png",
+   "title": {
+    "en": "UPRS",
+    "es": "UPRS"
+   }
+  },
+  "chatmu-pro-vapic": {
+   "country": "XK",
+   "group": "societies",
+   "title": {
+    "en": "VAPIC",
+    "es": "VAPIC"
+   }
+  },
+  "chatmu-pro-vcpmc": {
+   "country": "VN",
+   "group": "societies",
+   "title": {
+    "en": "VCPMC",
+    "es": "VCPMC"
+   }
+  },
+  "chatmu-pro-vdfs": {
+   "country": "AT",
+   "group": "societies",
+   "icon": "assets/logos/vdfs.png",
+   "title": {
+    "en": "VdFS",
+    "es": "VdFS"
+   }
+  },
+  "chatmu-pro-vegap": {
+   "country": "ES",
+   "group": "societies",
+   "icon": "assets/logos/vegap.png",
+   "title": {
+    "en": "VEGAP",
+    "es": "VEGAP"
+   }
+  },
+  "chatmu-pro-vevam": {
+   "country": "NL",
+   "group": "societies",
+   "title": {
+    "en": "VEVAM",
+    "es": "VEVAM"
+   }
+  },
+  "chatmu-pro-vg-bild-kunst": {
+   "country": "DE",
+   "group": "societies",
+   "icon": "assets/logos/vg-bild-kunst.svg",
+   "title": {
+    "en": "VG Bild-Kunst",
+    "es": "VG Bild-Kunst"
+   }
+  },
+  "chatmu-pro-vg-wort": {
+   "country": "DE",
+   "group": "societies",
+   "icon": "assets/logos/vg-wort.png",
+   "title": {
+    "en": "VG WORT",
+    "es": "VG WORT"
+   }
+  },
+  "chatmu-pro-visarta": {
+   "country": "RO",
+   "group": "societies",
+   "title": {
+    "en": "VISARTA",
+    "es": "VISARTA"
+   }
+  },
+  "chatmu-pro-visda": {
+   "country": "DK",
+   "group": "societies",
+   "icon": "assets/logos/visda.png",
+   "title": {
+    "en": "VISDA",
+    "es": "VISDA"
+   }
+  },
+  "chatmu-pro-wami": {
+   "country": "ID",
+   "group": "societies",
+   "icon": "assets/logos/wami.png",
+   "title": {
+    "en": "WAMI",
+    "es": "WAMI"
+   }
+  },
+  "chatmu-pro-zaiks": {
+   "country": "PL",
+   "group": "societies",
+   "title": {
+    "en": "ZAiKS",
+    "es": "ZAiKS"
+   }
+  },
+  "chatmu-pro-zapa": {
+   "country": "PL",
+   "group": "societies",
+   "icon": "assets/logos/zapa.png",
+   "title": {
+    "en": "ZAPA",
+    "es": "ZAPA"
+   }
+  },
+  "chatmu-pro-zimura": {
+   "country": "ZW",
+   "group": "societies",
+   "title": {
+    "en": "ZIMURA",
+    "es": "ZIMURA"
+   }
+  },
+  "chatmu-publishing": {
+   "group": "release",
+   "icon": "assets/icons/chatmu-publishing.svg",
+   "title": {
+    "en": "Publishing",
+    "es": "Publishing"
+   }
+  },
+  "chatmu-radio-promotion": {
+   "group": "promotion",
+   "icon": "assets/icons/chatmu-radio-promotion.svg",
+   "title": {
+    "en": "Radio promotion",
+    "es": "Promoción en radio"
+   }
+  },
+  "chatmu-reaper-compose-core": {
+   "group": "studio",
+   "icon": "assets/logos/reaper.png",
+   "title": {
+    "en": "Compose MIDI in REAPER",
+    "es": "Componer MIDI en REAPER"
+   }
+  },
+  "chatmu-reaper-genre-guide": {
+   "group": "studio",
+   "icon": "assets/logos/reaper.png",
+   "title": {
+    "en": "Genres in REAPER",
+    "es": "Géneros en REAPER"
+   }
+  },
+  "chatmu-reaper-make-song": {
+   "group": "studio",
+   "icon": "assets/logos/reaper.png",
+   "title": {
+    "en": "Make a song in REAPER",
+    "es": "Hacer una canción en REAPER"
+   }
+  },
+  "chatmu-reaper-mix": {
+   "group": "studio",
+   "icon": "assets/logos/reaper.png",
+   "title": {
+    "en": "Mix in REAPER",
+    "es": "Mezclar en REAPER"
+   }
+  },
+  "chatmu-reaper-render": {
+   "group": "studio",
+   "icon": "assets/logos/reaper.png",
+   "title": {
+    "en": "Export from REAPER",
+    "es": "Exportar desde REAPER"
+   }
+  },
+  "chatmu-reg-agadu-uy": {
+   "country": "UY",
+   "group": "registries",
+   "icon": "assets/logos/agadu-uy.svg",
+   "title": {
+    "en": "AGADU",
+    "es": "AGADU"
+   }
+  },
+  "chatmu-reg-bn-eda": {
+   "country": "BR",
+   "group": "registries",
+   "title": {
+    "en": "Fundação Biblioteca Nacional (EDA)",
+    "es": "Fundação Biblioteca Nacional (EDA)"
+   }
+  },
+  "chatmu-reg-bunka-jp": {
+   "country": "JP",
+   "group": "registries",
+   "title": {
+    "en": "Agency for Cultural Affairs",
+    "es": "Agency for Cultural Affairs"
+   }
+  },
+  "chatmu-reg-cenda-cu": {
+   "country": "CU",
+   "group": "registries",
+   "title": {
+    "en": "CENDA",
+    "es": "CENDA"
+   }
+  },
+  "chatmu-reg-cipc-za": {
+   "country": "ZA",
+   "group": "registries",
+   "title": {
+    "en": "CIPC",
+    "es": "CIPC"
+   }
+  },
+  "chatmu-reg-cipo": {
+   "country": "CA",
+   "group": "registries",
+   "title": {
+    "en": "CIPO",
+    "es": "CIPO"
+   }
+  },
+  "chatmu-reg-copyright-in": {
+   "country": "IN",
+   "group": "registries",
+   "title": {
+    "en": "Copyright Office of India",
+    "es": "Copyright Office of India"
+   }
+  },
+  "chatmu-reg-dinapi": {
+   "country": "PY",
+   "group": "registries",
+   "title": {
+    "en": "DINAPI",
+    "es": "DINAPI"
+   }
+  },
+  "chatmu-reg-dnda-ar": {
+   "country": "AR",
+   "group": "registries",
+   "title": {
+    "en": "DNDA Argentina",
+    "es": "DNDA Argentina"
+   }
+  },
+  "chatmu-reg-dnda-co": {
+   "country": "CO",
+   "group": "registries",
+   "title": {
+    "en": "DNDA Colombia",
+    "es": "DNDA Colombia"
+   }
+  },
+  "chatmu-reg-dnda-pa": {
+   "country": "PA",
+   "group": "registries",
+   "title": {
+    "en": "DNDA Panamá",
+    "es": "DNDA Panamá"
+   }
+  },
+  "chatmu-reg-dpi-hn": {
+   "country": "HN",
+   "group": "registries",
+   "title": {
+    "en": "Dirección de Propiedad Intelectual Honduras",
+    "es": "Dirección de Propiedad Intelectual Honduras"
+   }
+  },
+  "chatmu-reg-dpma-de": {
+   "country": "DE",
+   "group": "registries",
+   "icon": "assets/logos/dpma-de.svg",
+   "title": {
+    "en": "DPMA",
+    "es": "DPMA"
+   }
+  },
+  "chatmu-reg-indautor": {
+   "country": "MX",
+   "group": "registries",
+   "icon": "assets/logos/indautor.png",
+   "title": {
+    "en": "INDAUTOR",
+    "es": "INDAUTOR"
+   }
+  },
+  "chatmu-reg-indecopi": {
+   "country": "PE",
+   "group": "registries",
+   "title": {
+    "en": "INDECOPI",
+    "es": "INDECOPI"
+   }
+  },
+  "chatmu-reg-inpi-fr": {
+   "country": "FR",
+   "group": "registries",
+   "icon": "assets/logos/inpi-fr.png",
+   "title": {
+    "en": "INPI",
+    "es": "INPI"
+   }
+  },
+  "chatmu-reg-ipa-au": {
+   "country": "AU",
+   "group": "registries",
+   "icon": "assets/logos/ipa-au.svg",
+   "title": {
+    "en": "IP Australia",
+    "es": "IP Australia"
+   }
+  },
+  "chatmu-reg-ipo-uk": {
+   "country": "GB",
+   "group": "registries",
+   "title": {
+    "en": "UK IPO",
+    "es": "UK IPO"
+   }
+  },
+  "chatmu-reg-ipophil-ph": {
+   "country": "PH",
+   "group": "registries",
+   "title": {
+    "en": "IPOPHL",
+    "es": "IPOPHL"
+   }
+  },
+  "chatmu-reg-kcc-kr": {
+   "country": "KR",
+   "group": "registries",
+   "icon": "assets/logos/kcc-kr.png",
+   "title": {
+    "en": "Korea Copyright Commission",
+    "es": "Korea Copyright Commission"
+   }
+  },
+  "chatmu-reg-kecobo": {
+   "country": "KE",
+   "group": "registries",
+   "title": {
+    "en": "KECOBO",
+    "es": "KECOBO"
+   }
+  },
+  "chatmu-reg-ncac-cn": {
+   "country": "CN",
+   "group": "registries",
+   "title": {
+    "en": "NCAC",
+    "es": "NCAC"
+   }
+  },
+  "chatmu-reg-ncc-ng": {
+   "country": "NG",
+   "group": "registries",
+   "title": {
+    "en": "Nigerian Copyright Commission",
+    "es": "Nigerian Copyright Commission"
+   }
+  },
+  "chatmu-reg-onda-do": {
+   "country": "DO",
+   "group": "registries",
+   "title": {
+    "en": "ONDA",
+    "es": "ONDA"
+   }
+  },
+  "chatmu-reg-rcpi-es": {
+   "country": "ES",
+   "group": "registries",
+   "title": {
+    "en": "Registro Central de la Propiedad Intelectual",
+    "es": "Registro Central de la Propiedad Intelectual"
+   }
+  },
+  "chatmu-reg-registro-cl": {
+   "country": "CL",
+   "group": "registries",
+   "title": {
+    "en": "Registro de Propiedad Intelectual Chile",
+    "es": "Registro de Propiedad Intelectual Chile"
+   }
+  },
+  "chatmu-reg-rospatent": {
+   "country": "RU",
+   "group": "registries",
+   "title": {
+    "en": "Rospatent",
+    "es": "Rospatent"
+   }
+  },
+  "chatmu-reg-rpi-cr": {
+   "country": "CR",
+   "group": "registries",
+   "title": {
+    "en": "RPI Costa Rica",
+    "es": "RPI Costa Rica"
+   }
+  },
+  "chatmu-reg-rpi-gt": {
+   "country": "GT",
+   "group": "registries",
+   "title": {
+    "en": "RPI Guatemala",
+    "es": "RPI Guatemala"
+   }
+  },
+  "chatmu-reg-rpi-ni": {
+   "country": "NI",
+   "group": "registries",
+   "title": {
+    "en": "RPI Nicaragua",
+    "es": "RPI Nicaragua"
+   }
+  },
+  "chatmu-reg-rpi-sv": {
+   "country": "SV",
+   "group": "registries",
+   "title": {
+    "en": "RPI El Salvador",
+    "es": "RPI El Salvador"
+   }
+  },
+  "chatmu-reg-sapi-ve": {
+   "country": "VE",
+   "group": "registries",
+   "icon": "assets/logos/sapi-ve.png",
+   "title": {
+    "en": "SAPI",
+    "es": "SAPI"
+   }
+  },
+  "chatmu-reg-senadi": {
+   "country": "EC",
+   "group": "registries",
+   "title": {
+    "en": "SENADI",
+    "es": "SENADI"
+   }
+  },
+  "chatmu-reg-senapi": {
+   "country": "BO",
+   "group": "registries",
+   "title": {
+    "en": "SENAPI",
+    "es": "SENAPI"
+   }
+  },
+  "chatmu-reg-usco": {
+   "country": "US",
+   "group": "registries",
+   "title": {
+    "en": "U.S. Copyright Office",
+    "es": "U.S. Copyright Office"
+   }
+  },
+  "chatmu-reg-wipo": {
+   "group": "registries",
+   "title": {
+    "en": "WIPO",
+    "es": "WIPO"
+   }
+  },
+  "chatmu-release": {
+   "group": "release",
+   "icon": "assets/icons/chatmu-release.svg",
+   "title": {
+    "en": "Release plan",
+    "es": "Plan de lanzamiento"
+   }
+  },
+  "chatmu-royalties": {
+   "group": "release",
+   "icon": "assets/icons/chatmu-royalties.svg",
+   "title": {
+    "en": "Royalty audit",
+    "es": "Auditoría de regalías"
+   }
+  },
+  "chatmu-royalty-adami": {
+   "country": "FR",
+   "group": "royalties",
+   "icon": "assets/logos/adami.svg",
+   "title": {
+    "en": "ADAMI",
+    "es": "ADAMI"
+   }
+  },
+  "chatmu-royalty-adrev": {
+   "group": "royalties",
+   "title": {
+    "en": "AdRev",
+    "es": "AdRev"
+   }
+  },
+  "chatmu-royalty-artisti": {
+   "country": "CA",
+   "group": "royalties",
+   "icon": "assets/logos/artisti.png",
+   "title": {
+    "en": "ARTISTI",
+    "es": "ARTISTI"
+   }
+  },
+  "chatmu-royalty-artlist": {
+   "group": "royalties",
+   "title": {
+    "en": "Artlist",
+    "es": "Artlist"
+   }
+  },
+  "chatmu-royalty-audiam": {
+   "group": "royalties",
+   "title": {
+    "en": "Audiam",
+    "es": "Audiam"
+   }
+  },
+  "chatmu-royalty-biem": {
+   "group": "royalties",
+   "title": {
+    "en": "BIEM",
+    "es": "BIEM"
+   }
+  },
+  "chatmu-royalty-cmrra": {
+   "country": "]",
+   "group": "royalties",
+   "icon": "assets/logos/cmrra.png",
+   "title": {
+    "en": "CMRRA",
+    "es": "CMRRA"
+   }
+  },
+  "chatmu-royalty-cpra": {
+   "country": "CA",
+   "group": "royalties",
+   "title": {
+    "en": "Re:Sound",
+    "es": "Re:Sound"
+   }
+  },
+  "chatmu-royalty-downtown-publishing": {
+   "group": "royalties",
+   "title": {
+    "en": "Downtown Music Publishing",
+    "es": "Downtown Music Publishing"
+   }
+  },
+  "chatmu-royalty-gvl": {
+   "country": "]",
+   "group": "royalties",
+   "icon": "assets/logos/gvl.png",
+   "title": {
+    "en": "GVL",
+    "es": "GVL"
+   }
+  },
+  "chatmu-royalty-identifyy": {
+   "group": "royalties",
+   "icon": "assets/logos/identifyy.png",
+   "title": {
+    "en": "Identifyy",
+    "es": "Identifyy"
+   }
+  },
+  "chatmu-royalty-iswc-cisac": {
+   "group": "royalties",
+   "title": {
+    "en": "ISWC (CISAC)",
+    "es": "ISWC (CISAC)"
+   }
+  },
+  "chatmu-royalty-kobalt": {
+   "group": "royalties",
+   "title": {
+    "en": "Kobalt",
+    "es": "Kobalt"
+   }
+  },
+  "chatmu-royalty-marmoset": {
+   "country": "US",
+   "group": "royalties",
+   "icon": "assets/logos/marmoset.png",
+   "title": {
+    "en": "Marmoset",
+    "es": "Marmoset"
+   }
+  },
+  "chatmu-royalty-mcps": {
+   "country": "]",
+   "group": "royalties",
+   "icon": "assets/logos/mcps.png",
+   "title": {
+    "en": "MCPS (PRS for Music)",
+    "es": "MCPS (PRS for Music)"
+   }
+  },
+  "chatmu-royalty-music-vine": {
+   "country": "GB",
+   "group": "royalties",
+   "title": {
+    "en": "Music Vine",
+    "es": "Music Vine"
+   }
+  },
+  "chatmu-royalty-musicbed": {
+   "country": "US",
+   "group": "royalties",
+   "icon": "assets/logos/musicbed.png",
+   "title": {
+    "en": "Musicbed",
+    "es": "Musicbed"
+   }
+  },
+  "chatmu-royalty-ppl": {
+   "country": "GB",
+   "group": "royalties",
+   "title": {
+    "en": "PPL",
+    "es": "PPL"
+   }
+  },
+  "chatmu-royalty-reservoir": {
+   "group": "royalties",
+   "title": {
+    "en": "Reservoir",
+    "es": "Reservoir"
+   }
+  },
+  "chatmu-royalty-riaa-isrc": {
+   "country": "US",
+   "group": "royalties",
+   "title": {
+    "en": "RIAA (US ISRC Agency)",
+    "es": "RIAA (US ISRC Agency)"
+   }
+  },
+  "chatmu-royalty-sena": {
+   "country": "NL",
+   "group": "royalties",
+   "icon": "assets/logos/sena.svg",
+   "title": {
+    "en": "SENA",
+    "es": "SENA"
+   }
+  },
+  "chatmu-royalty-sentric": {
+   "group": "royalties",
+   "title": {
+    "en": "Sentric Music",
+    "es": "Sentric Music"
+   }
+  },
+  "chatmu-royalty-songtradr-sync": {
+   "group": "royalties",
+   "title": {
+    "en": "Songtradr",
+    "es": "Songtradr"
+   }
+  },
+  "chatmu-royalty-songtrust": {
+   "group": "royalties",
+   "icon": "assets/logos/songtrust.png",
+   "title": {
+    "en": "Songtrust",
+    "es": "Songtrust"
+   }
+  },
+  "chatmu-royalty-soundexchange": {
+   "country": "US",
+   "group": "royalties",
+   "title": {
+    "en": "SoundExchange",
+    "es": "SoundExchange"
+   }
+  },
+  "chatmu-royalty-spedidam": {
+   "country": "FR",
+   "group": "royalties",
+   "icon": "assets/logos/spedidam.png",
+   "title": {
+    "en": "SPEDIDAM",
+    "es": "SPEDIDAM"
+   }
+  },
+  "chatmu-royalty-the-mlc": {
+   "country": "US",
+   "group": "royalties",
+   "icon": "assets/logos/the-mlc.png",
+   "title": {
+    "en": "The MLC",
+    "es": "The MLC"
+   }
+  },
+  "chatmu-royalty-the-mlc-correcciones": {
+   "country": "US",
+   "group": "royalties",
+   "icon": "assets/logos/the-mlc.png",
+   "title": {
+    "en": "The MLC: fix works",
+    "es": "The MLC: corregir obras"
+   }
+  },
+  "chatmu-royalty-tunecore-publishing": {
+   "group": "royalties",
+   "title": {
+    "en": "TuneCore Publishing",
+    "es": "TuneCore Publishing"
+   }
+  },
+  "chatmu-royalty-youtube-cms": {
+   "group": "royalties",
+   "icon": "assets/logos/youtube-cms.svg",
+   "title": {
+    "en": "YouTube",
+    "es": "YouTube"
+   }
+  },
+  "chatmu-session-prep": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-session-prep.svg",
+   "title": {
+    "en": "Prep the mix session",
+    "es": "Preparar la sesión de mezcla"
+   }
+  },
+  "chatmu-show-producer": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-show-producer.svg",
+   "title": {
+    "en": "Show production",
+    "es": "Producción de shows"
+   }
+  },
+  "chatmu-show-viability": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-show-viability.svg",
+   "title": {
+    "en": "Ticket forecast",
+    "es": "Cuántos boletos vendes"
+   }
+  },
+  "chatmu-social-campaign": {
+   "group": "promotion",
+   "icon": "assets/icons/chatmu-social-campaign.svg",
+   "title": {
+    "en": "Social campaign",
+    "es": "Campaña en redes"
+   }
+  },
+  "chatmu-social-featurefm-audiencia": {
+   "group": "promotion",
+   "icon": "assets/logos/featurefm.svg",
+   "title": {
+    "en": "Feature.fm: audience",
+    "es": "Feature.fm: audiencia"
+   }
+  },
+  "chatmu-social-featurefm-futuresave": {
+   "group": "promotion",
+   "icon": "assets/logos/featurefm.svg",
+   "title": {
+    "en": "Feature.fm: Future Save",
+    "es": "Feature.fm: Future Save"
+   }
+  },
+  "chatmu-social-featurefm-mapa": {
+   "group": "promotion",
+   "icon": "assets/logos/featurefm.svg",
+   "title": {
+    "en": "Feature.fm: console map",
+    "es": "Feature.fm: mapa de la consola"
+   }
+  },
+  "chatmu-social-featurefm-presave": {
+   "group": "promotion",
+   "icon": "assets/logos/featurefm.svg",
+   "title": {
+    "en": "Feature.fm: Pre-Save",
+    "es": "Feature.fm: Pre-Save"
+   }
+  },
+  "chatmu-social-featurefm-shortlink-biolink": {
+   "group": "promotion",
+   "icon": "assets/logos/featurefm.svg",
+   "title": {
+    "en": "Feature.fm: Short Link and Bio Link",
+    "es": "Feature.fm: Short Link y Bio Link"
+   }
+  },
+  "chatmu-social-featurefm-smartlink": {
+   "group": "promotion",
+   "icon": "assets/logos/featurefm.svg",
+   "title": {
+    "en": "Feature.fm: Smart Link",
+    "es": "Feature.fm: Smart Link"
+   }
+  },
+  "chatmu-studio-afro-cuban-rhythms": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-afro-cuban-rhythms.svg",
+   "title": {
+    "en": "Afro Cuban rhythms",
+    "es": "Ritmos afrocubanos"
+   }
+  },
+  "chatmu-studio-arrangement": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-arrangement.svg",
+   "title": {
+    "en": "Arrangement",
+    "es": "Arreglo y estructura"
+   }
+  },
+  "chatmu-studio-automation": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-automation.svg",
+   "title": {
+    "en": "Automation",
+    "es": "Automatización"
+   }
+  },
+  "chatmu-studio-bass-lines": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-bass-lines.svg",
+   "title": {
+    "en": "Bass lines and 808s",
+    "es": "Líneas de bajo y 808"
+   }
+  },
+  "chatmu-studio-breakbeats": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-breakbeats.svg",
+   "title": {
+    "en": "Breakbeats",
+    "es": "Breakbeats"
+   }
+  },
+  "chatmu-studio-clone-sound": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-clone-sound.svg",
+   "title": {
+    "en": "Clone a sound",
+    "es": "Clonar un sonido"
+   }
+  },
+  "chatmu-studio-compose-core": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-compose-core.svg",
+   "title": {
+    "en": "Compose MIDI",
+    "es": "Componer MIDI"
+   }
+  },
+  "chatmu-studio-counter-melody": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-counter-melody.svg",
+   "title": {
+    "en": "Counter melodies",
+    "es": "Contramelodías"
+   }
+  },
+  "chatmu-studio-drop-buildup": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-drop-buildup.svg",
+   "title": {
+    "en": "Build up and drop",
+    "es": "Subida y drop"
+   }
+  },
+  "chatmu-studio-drum-rack": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-drum-rack.svg",
+   "title": {
+    "en": "Drum kit",
+    "es": "Kit de batería"
+   }
+  },
+  "chatmu-studio-drums-by-genre": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-drums-by-genre.svg",
+   "title": {
+    "en": "Drums by genre",
+    "es": "Baterías por género"
+   }
+  },
+  "chatmu-studio-export": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-export.svg",
+   "title": {
+    "en": "Export the song",
+    "es": "Exportar la canción"
+   }
+  },
+  "chatmu-studio-genre-afrobeats-amapiano": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-afrobeats-amapiano.svg",
+   "title": {
+    "en": "Afrobeats and amapiano",
+    "es": "Afrobeats y amapiano"
+   }
+  },
+  "chatmu-studio-genre-ambient": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-ambient.svg",
+   "title": {
+    "en": "Ambient",
+    "es": "Ambient"
+   }
+  },
+  "chatmu-studio-genre-cinematic": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-cinematic.svg",
+   "title": {
+    "en": "Cinematic",
+    "es": "Música de cine"
+   }
+  },
+  "chatmu-studio-genre-dark-trap": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-dark-trap.svg",
+   "title": {
+    "en": "Dark trap and drill",
+    "es": "Trap oscuro y drill"
+   }
+  },
+  "chatmu-studio-genre-dnb-garage": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-dnb-garage.svg",
+   "title": {
+    "en": "Drum and bass and garage",
+    "es": "Drum and bass y garage"
+   }
+  },
+  "chatmu-studio-genre-fusion": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-fusion.svg",
+   "title": {
+    "en": "Genre fusion",
+    "es": "Fusión de géneros"
+   }
+  },
+  "chatmu-studio-genre-hiphop": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-hiphop.svg",
+   "title": {
+    "en": "Hip hop",
+    "es": "Hip hop"
+   }
+  },
+  "chatmu-studio-genre-house-techno": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-house-techno.svg",
+   "title": {
+    "en": "House and techno",
+    "es": "House y techno"
+   }
+  },
+  "chatmu-studio-genre-jazz": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-jazz.svg",
+   "title": {
+    "en": "Jazz",
+    "es": "Jazz"
+   }
+  },
+  "chatmu-studio-genre-latin-tropical": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-latin-tropical.svg",
+   "title": {
+    "en": "Latin tropical",
+    "es": "Tropical latino"
+   }
+  },
+  "chatmu-studio-genre-oriental-hiphop": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-oriental-hiphop.svg",
+   "title": {
+    "en": "Hip hop with Arabic colour",
+    "es": "Hip hop con color árabe"
+   }
+  },
+  "chatmu-studio-genre-pop": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-pop.svg",
+   "title": {
+    "en": "Pop",
+    "es": "Pop"
+   }
+  },
+  "chatmu-studio-genre-reggaeton": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-reggaeton.svg",
+   "title": {
+    "en": "Reggaeton",
+    "es": "Reggaetón"
+   }
+  },
+  "chatmu-studio-genre-regional-mx": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-regional-mx.svg",
+   "title": {
+    "en": "Regional Mexican",
+    "es": "Regional mexicano"
+   }
+  },
+  "chatmu-studio-genre-rnb": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-rnb.svg",
+   "title": {
+    "en": "R&B and neo soul",
+    "es": "R&B y neo soul"
+   }
+  },
+  "chatmu-studio-genre-rock": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-rock.svg",
+   "title": {
+    "en": "Rock",
+    "es": "Rock"
+   }
+  },
+  "chatmu-studio-genre-templates": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-templates.svg",
+   "title": {
+    "en": "Genre templates",
+    "es": "Plantillas por género"
+   }
+  },
+  "chatmu-studio-guide-vocal": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-guide-vocal.svg",
+   "title": {
+    "en": "Guide vocal",
+    "es": "Voz guía"
+   }
+  },
+  "chatmu-studio-harmonize-melody": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-harmonize-melody.svg",
+   "title": {
+    "en": "Harmonize a melody",
+    "es": "Armonizar una melodía"
+   }
+  },
+  "chatmu-studio-harmony": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-harmony.svg",
+   "title": {
+    "en": "Harmony and chords",
+    "es": "Armonía y acordes"
+   }
+  },
+  "chatmu-studio-harmony-voicing": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-harmony-voicing.svg",
+   "title": {
+    "en": "Progressions and voicings",
+    "es": "Progresiones y voicings"
+   }
+  },
+  "chatmu-studio-hook-melody": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-hook-melody.svg",
+   "title": {
+    "en": "Catchy hooks",
+    "es": "Melodías pegajosas"
+   }
+  },
+  "chatmu-studio-humanize": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-humanize.svg",
+   "title": {
+    "en": "Humanize MIDI",
+    "es": "Humanizar el MIDI"
+   }
+  },
+  "chatmu-studio-listen-troubleshooting": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-listen-troubleshooting.svg",
+   "title": {
+    "en": "Listen to the session",
+    "es": "Escuchar la sesión"
+   }
+  },
+  "chatmu-studio-lyrics-prosody": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-lyrics-prosody.svg",
+   "title": {
+    "en": "Singable lyrics",
+    "es": "Letra que se canta"
+   }
+  },
+  "chatmu-studio-make-song": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-make-song.svg",
+   "title": {
+    "en": "Make a full song",
+    "es": "Hacer una canción completa"
+   }
+  },
+  "chatmu-studio-melody-over-chords": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-melody-over-chords.svg",
+   "title": {
+    "en": "Melody over chords",
+    "es": "Melodía sobre acordes"
+   }
+  },
+  "chatmu-studio-record": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-record.svg",
+   "title": {
+    "en": "Record",
+    "es": "Grabar"
+   }
+  },
+  "chatmu-studio-reference": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-reference.svg",
+   "title": {
+    "en": "Compare with a reference",
+    "es": "Comparar con una referencia"
+   }
+  },
+  "chatmu-studio-remake-song": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-remake-song.svg",
+   "title": {
+    "en": "Remake a song",
+    "es": "Rehacer una canción"
+   }
+  },
+  "chatmu-studio-sampling": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sampling.svg",
+   "title": {
+    "en": "Sampling",
+    "es": "Samplear"
+   }
+  },
+  "chatmu-studio-separate-stems": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-separate-stems.svg",
+   "title": {
+    "en": "Separate stems",
+    "es": "Separar stems"
+   }
+  },
+  "chatmu-studio-session-vs-arrangement": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-session-vs-arrangement.svg",
+   "title": {
+    "en": "Session and Arrangement",
+    "es": "Session y Arrangement"
+   }
+  },
+  "chatmu-studio-sidechain": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sidechain.svg",
+   "title": {
+    "en": "Sidechain",
+    "es": "Sidechain"
+   }
+  },
+  "chatmu-studio-song-structure": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-song-structure.svg",
+   "title": {
+    "en": "Song structure",
+    "es": "Estructura de la canción"
+   }
+  },
+  "chatmu-studio-sound": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sound.svg",
+   "title": {
+    "en": "Synth control",
+    "es": "Controlar el sintetizador"
+   }
+  },
+  "chatmu-studio-sound-design": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sound-design.svg",
+   "title": {
+    "en": "Sound design",
+    "es": "Diseño de sonido"
+   }
+  },
+  "chatmu-studio-sound-profile-build": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sound-profile-build.svg",
+   "title": {
+    "en": "Learn your sound",
+    "es": "Aprender tu sonido"
+   }
+  },
+  "chatmu-studio-sound-profile-edit": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sound-profile-edit.svg",
+   "title": {
+    "en": "Edit your sound",
+    "es": "Editar tu sonido"
+   }
+  },
+  "chatmu-studio-sound-profile-produce": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sound-profile-produce.svg",
+   "title": {
+    "en": "Produce with your sound",
+    "es": "Producir con tu sonido"
+   }
+  },
+  "chatmu-studio-spatial-panning": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-spatial-panning.svg",
+   "title": {
+    "en": "Panning and depth",
+    "es": "Paneo y profundidad"
+   }
+  },
+  "chatmu-studio-synth": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-synth.svg",
+   "title": {
+    "en": "Synth control (legacy)",
+    "es": "Controlar el sintetizador (anterior)"
+   }
+  },
+  "chatmu-studio-track-organization": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-track-organization.svg",
+   "title": {
+    "en": "Organize tracks",
+    "es": "Ordenar las pistas"
+   }
+  },
+  "chatmu-studio-verify-ai": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-verify-ai.svg",
+   "title": {
+    "en": "AI detection check",
+    "es": "Medir detección de IA"
+   }
+  },
+  "chatmu-studio-vocal-chops": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-vocal-chops.svg",
+   "title": {
+    "en": "Vocal chops",
+    "es": "Vocal chops"
+   }
+  },
+  "chatmu-studio-world-scales": {
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-world-scales.svg",
+   "title": {
+    "en": "Maqam and raga",
+    "es": "Maqam y raga"
+   }
+  },
+  "chatmu-studiopro-compose-core": {
+   "group": "studio",
+   "title": {
+    "en": "Compose MIDI in Studio Pro",
+    "es": "Componer MIDI en Studio Pro"
+   }
+  },
+  "chatmu-studiopro-export": {
+   "group": "studio",
+   "title": {
+    "en": "Export from Studio Pro",
+    "es": "Exportar desde Studio Pro"
+   }
+  },
+  "chatmu-studiopro-genre-guide": {
+   "group": "studio",
+   "title": {
+    "en": "Genres in Studio Pro",
+    "es": "Géneros en Studio Pro"
+   }
+  },
+  "chatmu-studiopro-make-song": {
+   "group": "studio",
+   "title": {
+    "en": "Make a song in Studio Pro",
+    "es": "Hacer una canción en Studio Pro"
+   }
+  },
+  "chatmu-studiopro-mix": {
+   "group": "studio",
+   "title": {
+    "en": "Mix in Studio Pro",
+    "es": "Mezclar en Studio Pro"
+   }
+  },
+  "chatmu-studiopro-session": {
+   "group": "studio",
+   "title": {
+    "en": "Studio Pro session",
+    "es": "Sesión de Studio Pro"
+   }
+  },
+  "chatmu-sync-licensing": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-sync-licensing.svg",
+   "title": {
+    "en": "Sync licensing",
+    "es": "Sync para cine y TV"
+   }
+  },
+  "chatmu-tour-routing": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-tour-routing.svg",
+   "title": {
+    "en": "Tour routing",
+    "es": "Ruta de gira"
+   }
+  },
+  "chatmu-video-content": {
+   "group": "promotion",
+   "icon": "assets/icons/chatmu-video-content.svg",
+   "title": {
+    "en": "Short music videos",
+    "es": "Videos musicales cortos"
+   }
+  }
+ },
+ "version": 1
+}
