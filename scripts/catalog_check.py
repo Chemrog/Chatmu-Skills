@@ -32,6 +32,8 @@ def svg_problems(text):
         p.append("url() externa")
     if re.search(r"<!ENTITY", text, re.I):
         p.append("ENTITY")
+    if re.search(r"prefers-color-scheme", text, re.I):
+        p.append("cambia de color en modo oscuro (la baldosa es siempre blanca u oscura fija: deja solo la versión clara)")
     if not re.search(r"viewBox", text):
         p.append("sin viewBox")
     return p

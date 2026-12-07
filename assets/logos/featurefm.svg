@@ -2,9 +2,7 @@
 <svg width="180px" height="180px" viewBox="0 0 180 180" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
    <style>
      .favicon-color { fill: #000000 }
-     @media (prefers-color-scheme: dark) {
-     .favicon-color { fill: #ffffff }
-     }
+     
    </style>
     <title>favicon 180X180-Black-SVG@1x</title>
     <g id="favicon-180X180-Black-SVG" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
