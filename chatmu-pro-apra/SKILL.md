@@ -13,7 +13,7 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en APRA AMCOS (Australia) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, apra, au]
-version: "1.0"
+version: "1.1"
 ---
 
 # APRA AMCOS — Registro de obras (Australia)
@@ -21,10 +21,17 @@ version: "1.0"
 **País:** Australia · **Región:** OCEANIA
 
 - Web: https://www.apraamcos.com.au
-- Portal: https://www.apraamcos.com.au
-- Ruta típica: Register a work
+- Portal de socios: no confirmado (la URL de arriba es solo la web pública; el acceso a la zona de miembros se localiza desde ahí)
+- Ruta típica: Register a work (sin confirmar)
 - Auth detectado: form
-- URL final de login: https://www.apraamcos.com.au
+- Tipo: sociedad de gestión (PRO), no distribuidora
+
+## Estado del flujo (léelo antes de actuar)
+
+**Sin tutoriales:** en la búsqueda del 2026-12-04 no apareció ningún tutorial de YouTube de los últimos 12 meses
+que muestre el alta de obra en APRA AMCOS (solo charlas institucionales largas y videos genéricos de editorial).
+Por eso el **Flujo** de abajo es **genérico, sin ver y sin probar**: no hay etiquetas confirmadas (sin ✓).
+Si la pantalla real no coincide, **manda la pantalla** (`browser_screenshot` + `browser_read`) y sigue lo que ves.
 
 ## Qué es y qué no
 
@@ -48,7 +55,8 @@ Cada envío espera el **Allow** del usuario en la página.
 3. Reúne:
    - Título de la obra y títulos alternos.
    - Autores: **nombre legal completo**, rol (compositor / letrista / ambos),
-     IPI/CAE si lo tiene, y **porcentaje de share**.
+     IPI/CAE si lo tiene, y **porcentaje de share**. Solo un **miembro** (o su editorial, si la tiene)
+     puede registrar la obra; si el usuario no es el miembro, detente.
    - Editorial/publisher de cada autor (o "auto-editado").
    - Duración, género, idioma, año de creación.
    - ISWC si ya existe; ISRC de la grabación si aplica.
@@ -60,8 +68,8 @@ Cada envío espera el **Allow** del usuario en la página.
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://www.apraamcos.com.au", "https://www.apraamcos.com.au"]`.
-2. `browser_open` en `https://www.apraamcos.com.au` (o en `https://www.apraamcos.com.au` si no hay portal directo).
+1. `browser_allow_sites` con `["https://www.apraamcos.com.au"]` (si el acceso de socios cae en otro dominio, pide permiso para ese también).
+2. `browser_open` en `https://www.apraamcos.com.au` y busca el acceso de socios/miembros.
 
 ### 2. Sesión
 1. `browser_read`.

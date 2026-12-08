@@ -13,7 +13,7 @@ subcategory: registries
 shortDesc: >-
   Registra obras ante DINAPI (Paraguay) y entrega comprobantes.
 tags: [copyright, registration, evidence, registro-de-obra, proteger-obra, copyright-office, dinapi, py]
-version: "1.0"
+version: "1.1"
 ---
 
 # DINAPI — Registro de obra (Paraguay)
@@ -32,7 +32,6 @@ version: "1.0"
 - [Derecho de Autor — registro](https://www.dinapi.gov.py/portal/v3/derecho-de-autor/registro/) (guide)
 - [Joaju (sistema en línea)](https://joaju.dinapi.gov.py/) (online)
 - Auth detectado: form
-- URL final de login: https://www.dinapi.gov.py
 
 ## Antes de empezar: qué significa registrar
 
@@ -40,6 +39,12 @@ En la mayoría de países el derecho de autor **nace con la obra** (Convenio de
 Berne); el registro **no es obligatorio**. Sirve como **prueba** de autoría y
 fecha. En EE.UU. sí conviene registrar antes de demandar (daños estatutarios).
 Díselo al artista en una frase, sin dar cátedra.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: Trámite presencial en DINAPI (Paraguay): autor o apoderado, Formulario 023 para obras musicales, copia de cédula, partitura impresa, edicto en periódico y certificado tras ~30 días hábiles sin oposición. El "Trámite Digital" no se describe para obras. **El agente no puede completar este registro: orienta al usuario.**
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

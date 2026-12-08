@@ -13,14 +13,14 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en AACIMH (Honduras) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, aacimh, hn]
-version: "1.0"
+version: "1.1"
 ---
 
 # AACIMH — Registro de obras (Honduras)
 
 **País:** Honduras · **Región:** LATAM
 
-- Web: No especificado
+- Web: https://aacimh.org
 - Portal: No especificado
 - Ruta típica: buscar 'Register work' / 'Alta de obra'
 - Auth detectado: unknown
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: invita a autores, compositores y artistas a afiliarse; el registro de obras se pide por correo a la sociedad con datos de coautores, porcentajes, letras y grabaciones; no hay portal de socios visible. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 

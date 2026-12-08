@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Venice Music con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, venice-music, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Venice Music — Distribución de un lanzamiento
@@ -21,14 +21,18 @@ version: "1.0"
 **Tipo:** artist · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
 - Web: https://venicemusic.co
-- Login: https://venicemusic.co
-- Dashboard: https://venicemusic.co
+- Login: https://app.venice.tech/
+- Dashboard: https://app.venice.tech/
+- Registro: https://venicemusic.co/sign-up-to-venice-general
 - Precio/plan: % / suscripción
 - Notas: sin notas
 - Perfil de flujo: self_serve_upload
 - Auth detectado: email+otp
-- URL final de login: https://www.venicemusic.co/
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
+
+## Estado del flujo (léelo antes de actuar)
+
+No hay tutoriales de YouTube de los últimos 12 meses sobre Venice Music (revisado dic 2026). La web oficial (revisada sin sesión, 4 dic 2026) muestra un registro abierto: «Upload Your Music / Get Started» lleva a elegir plan de membresía y de ahí a `sign-up-to-venice-general`; la app está en `app.venice.tech`. No menciona aplicación ni invitación, pero tampoco explica la subida. **El flujo de abajo es genérico y no está validado.** Antes de actuar, `browser_screenshot` + `browser_read`; si no hay un formulario de release, **no inventes pasos**: dile al usuario lo que ves y pregúntale.
 
 ## Regla de oro
 
@@ -47,7 +51,7 @@ presente para dar Allow, detente y pídeselo.
    - Tipo: Single / EP / Album.
    - Título del release y de cada track.
    - Género principal y secundario, idioma.
-   - Fecha de lanzamiento (mínimo 14 días; si es menos, avisa).
+   - Fecha de lanzamiento (el plazo mínimo varía por plataforma y plan; usa el primer día que permita el selector y avisa si es muy pronto).
    - Sello o "Independiente", línea © y línea ℗ (año + titular).
    - ISRC (opcional; si no hay, se asigna), UPC (si aplica).
    - Créditos: compositores, letristas, productores, intérpretes y rol.
@@ -57,10 +61,12 @@ presente para dar Allow, detente y pídeselo.
 3. Verifica que tengas **URLs públicas HTTPS** de audio y portada para
    `browser_upload`.
 
-> **Límite real:** `browser_upload` acepta archivos de **máximo 10 MB**. Un WAV
-> master casi siempre pesa más. Si el audio pesa más de 10 MB, **no intentes
-> subirlo con la tool**: pide al usuario que arrastre el WAV al campo de la página
-> y tú sigues con el resto. La portada normalmente sí cabe.
+> **`browser_upload` ya no tiene tope de 10 MB.** Con Chatmu Browser 0.1.6 o más reciente, la
+> extensión descarga el archivo y lo pasa a la página por partes, así que un WAV master grande
+> sube bien **si está en el almacenamiento de Chatmu** (`data.chatmu.io`, `*.chatmu.io` o R2). Si el
+> archivo está solo en el disco del usuario, primero hay que subirlo a Chatmu (Chatmu Desktop lo hace
+> solo; en la web, el usuario lo adjunta al chat y usas esa URL). Si la extensión es anterior, pide
+> al usuario que arrastre el WAV al campo y sigues con el resto.
 
 ### Perfil: autoservicio
 
@@ -71,8 +77,8 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://venicemusic.co", "https://venicemusic.co", "https://venicemusic.co"]`
-   (máx. 20). Pide al usuario que apruebe en Chrome.
+1. `browser_allow_sites` con `["https://app.venice.tech", "https://venicemusic.co"]`
+   (un solo aviso en Chrome). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://venicemusic.co`.
 
 ### 2. Detectar sesión (sin tocar contraseñas)
@@ -100,9 +106,10 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 'New release' → metadata → audio.
 
 ### 5. Archivos
-1. Portada: `browser_upload` con la URL pública (≤10 MB).
-2. Audio: si pesa ≤10 MB, `browser_upload`; si no, pide al usuario que lo
-   arrastre manualmente y espera a que confirme.
+1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
+2. Audio: `browser_upload` con la URL pública del WAV en el almacenamiento de Chatmu (sin tope de 10 MB
+   desde Chatmu Browser 0.1.6). Si la extensión es anterior, pide al usuario que arrastre el WAV
+   manualmente y espera a que confirme.
 3. Espera a que termine el procesamiento (`browser_wait` con el texto de
    "uploaded"/"processing"/"complete").
 4. Si hay waveform/preview, verifica que el track correcto quedó asociado.
@@ -140,7 +147,7 @@ WAV, portada 3000x3000
   está en un menú lateral.
 - **Error de metadata:** lee el mensaje exacto y corrige solo ese campo.
 - **Sesión expirada:** vuelve al paso 2.
-- **Audio >10 MB:** el usuario lo sube a mano; tú continúas.
+- **El WAV no sube:** confirma que la URL esté en el almacenamiento de Chatmu (`data.chatmu.io`, `*.chatmu.io` o R2) y que Chatmu Browser sea 0.1.6 o más reciente; si es anterior o el archivo solo está en el disco del usuario, que lo arrastre él al campo y tú continúas.
 - **Pago/checkout:** si hay que pagar, **detente** y deja que el usuario pague.
   Nunca ingreses tarjetas.
 
