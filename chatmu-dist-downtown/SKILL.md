@@ -1,9 +1,9 @@
 ---
 name: chatmu-dist-downtown
 description: >
-  Distribuye un lanzamiento (single, EP o álbum) en Downtown Artist & Label Services usando el navegador
+  Distribuye un lanzamiento (single, EP o álbum) en Downtown Artist & Label Services (antes Dashgo) usando el navegador
   del propio artista con la extensión Chatmu Browser. Úsala SIEMPRE que el
-  usuario pida "subir mi canción a Downtown Artist & Label Services", "distribuir en Downtown Artist & Label Services", "lanzar
+  usuario pida "subir mi canción a Downtown Artist & Label Services", "distribuir en Downtown Artist & Label Services", "subir a Dashgo", "lanzar
   mi sencillo", "publicar mi EP", "subir el master", o cuando ya tenga cuenta en
   Downtown Artist & Label Services y quiera hacer el release sin llenar formularios a mano, aunque no
   mencione la palabra "skill".
@@ -11,12 +11,14 @@ compatibility: claude.ai
 category: ops
 subcategory: distribution
 shortDesc: >-
-  Sube y publica un release en Downtown Artist & Label Services con el navegador del artista.
-tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, downtown, global]
+  Sube y publica un release en Downtown Artist & Label Services (antes Dashgo) con el navegador del artista.
+tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, downtown, dashgo, global]
 version: "1.0"
 ---
 
 # Downtown Artist & Label Services — Distribución de un lanzamiento
+
+Antes se llamaba **Dashgo**: Downtown la compró en 2019 y en 2023 pasó a ser su división Artist & Label Services.
 
 **Tipo:** label · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
