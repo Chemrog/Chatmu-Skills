@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en TuneCore Japan con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, tunecore-japan, asia]
-version: "1.0"
+version: "1.1"
 ---
 
 # TuneCore Japan — Distribución de un lanzamiento
@@ -29,6 +29,18 @@ version: "1.0"
 - Auth detectado: otp
 - URL final de login: https://www.tunecore.co.jp
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+**Flujo genérico, NO validado con tutoriales.** En dic 2026 no se encontraron 2 tutoriales de los últimos 12 meses que
+muestren las pantallas de **tunecore.co.jp** (TuneCore Japan). Los que hay de "TuneCore" en inglés se grabaron en
+`web.tunecore.com` (TuneCore global): **es otro sitio**, no uses su flujo aquí. Los videos en japonés encontrados son
+noticias sobre términos y música con IA, o diapositivas de migración desde BIG UP!, sin pantallas del formulario.
+Por eso los pasos de **Flujo** son una plantilla sin probar: **manda la pantalla** (`browser_screenshot` + `browser_read`)
+y sigue las etiquetas reales, que probablemente estén en **japonés**. Confirma que la barra de direcciones diga `tunecore.co.jp`.
+Un video japonés de migración (BIG UP! → TuneCore Japan, 2026-10-27, https://www.youtube.com/watch?v=GWDtcWf9PHs) solo
+dice, en audio y en una diapositiva (no la interfaz), que al migrar se repiten título, artista, WAV, portada, ISRC y UPC,
+y que si pregunta si se transfiere el release en distribución se elige "はい" (un tutorial, sin ✓).
 
 ## Regla de oro
 
@@ -47,7 +59,7 @@ presente para dar Allow, detente y pídeselo.
    - Tipo: Single / EP / Album.
    - Título del release y de cada track.
    - Género principal y secundario, idioma.
-   - Fecha de lanzamiento (mínimo 14 días; si es menos, avisa).
+   - Fecha de lanzamiento (el plazo mínimo varía por plataforma y plan; usa el primer día que permita el selector y avisa si es muy pronto).
    - Sello o "Independiente", línea © y línea ℗ (año + titular).
    - ISRC (opcional; si no hay, se asigna), UPC (si aplica).
    - Créditos: compositores, letristas, productores, intérpretes y rol.
@@ -57,10 +69,12 @@ presente para dar Allow, detente y pídeselo.
 3. Verifica que tengas **URLs públicas HTTPS** de audio y portada para
    `browser_upload`.
 
-> **Límite real:** `browser_upload` acepta archivos de **máximo 10 MB**. Un WAV
-> master casi siempre pesa más. Si el audio pesa más de 10 MB, **no intentes
-> subirlo con la tool**: pide al usuario que arrastre el WAV al campo de la página
-> y tú sigues con el resto. La portada normalmente sí cabe.
+> **`browser_upload` ya no tiene tope de 10 MB.** Con Chatmu Browser 0.1.6 o más reciente, la
+> extensión descarga el archivo y lo pasa a la página por partes, así que un WAV master grande
+> sube bien **si está en el almacenamiento de Chatmu** (`data.chatmu.io`, `*.chatmu.io` o R2). Si el
+> archivo está solo en el disco del usuario, primero hay que subirlo a Chatmu (Chatmu Desktop lo hace
+> solo; en la web, el usuario lo adjunta al chat y usas esa URL). Si la extensión es anterior, pide
+> al usuario que arrastre el WAV al campo y sigues con el resto.
 
 ### Perfil: autoservicio
 
@@ -71,7 +85,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://www.tunecore.co.jp", "https://www.tunecore.co.jp", "https://www.tunecore.co.jp"]`
+1. `browser_allow_sites` con `["https://www.tunecore.co.jp"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://www.tunecore.co.jp`.
 
@@ -100,9 +114,10 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 'New Release' → metadata → audio → artwork.
 
 ### 5. Archivos
-1. Portada: `browser_upload` con la URL pública (≤10 MB).
-2. Audio: si pesa ≤10 MB, `browser_upload`; si no, pide al usuario que lo
-   arrastre manualmente y espera a que confirme.
+1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
+2. Audio: `browser_upload` con la URL pública del WAV en el almacenamiento de Chatmu (sin tope de 10 MB
+   desde Chatmu Browser 0.1.6). Si la extensión es anterior, pide al usuario que arrastre el WAV
+   manualmente y espera a que confirme.
 3. Espera a que termine el procesamiento (`browser_wait` con el texto de
    "uploaded"/"processing"/"complete").
 4. Si hay waveform/preview, verifica que el track correcto quedó asociado.
@@ -140,10 +155,14 @@ WAV, portada 3000x3000
   está en un menú lateral.
 - **Error de metadata:** lee el mensaje exacto y corrige solo ese campo.
 - **Sesión expirada:** vuelve al paso 2.
-- **Audio >10 MB:** el usuario lo sube a mano; tú continúas.
+- **El WAV no sube:** confirma que la URL esté en el almacenamiento de Chatmu (`data.chatmu.io`, `*.chatmu.io` o R2) y que Chatmu Browser sea 0.1.6 o más reciente; si es anterior o el archivo solo está en el disco del usuario, que lo arrastre él al campo y tú continúas.
 - **Pago/checkout:** si hay que pagar, **detente** y deja que el usuario pague.
   Nunca ingreses tarjetas.
 
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
+
+## Pendiente de validar con una cuenta real
+Todo el flujo: nombre del botón de nueva publicación, idioma de la interfaz, requisitos de portada y audio (el
+"3000x3000" no está confirmado por fuentes), campos de sello/©/℗, extras de pago y declaraciones finales.

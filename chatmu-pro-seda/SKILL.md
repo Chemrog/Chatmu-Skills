@@ -13,15 +13,15 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en SEDA (España) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, seda, es]
-version: "1.0"
+version: "1.1"
 ---
 
 # SEDA — Registro de obras (España)
 
 **País:** España · **Región:** EUROPE
 
-- Web: No especificado
-- Portal: No especificado
+- Web: no verificada (la URL anterior pertenece a otra entidad)
+- Portal: no verificada (la URL anterior pertenece a otra entidad)
 - Ruta típica: buscar 'Register work' / 'Alta de obra'
 - Auth detectado: unknown
 - URL final de login: —
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+El dominio seda.es pertenece a otra entidad (alineadores dentales); la sociedad musical española podría estar en sedamusica.es, solo visto en búsqueda y sin confirmar. **El agente NO debe operar sobre ese dominio hasta confirmar con el usuario la web oficial correcta.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de obra, IPI y porcentajes los confirma el usuario.
 
 ## Regla de oro
 

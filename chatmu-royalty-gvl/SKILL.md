@@ -4,7 +4,7 @@ description: >
   Registra, reclama y reconcilia regalías en GVL (Neighboring rights) usando el
   navegador del artista. Úsala SIEMPRE que el usuario pida "cobrar regalías",
   "reclamar mis canciones en GVL", "revisar si me deben", "registrar mi
-  catálogo en GVL", "SoundExchange", "MLC", "neighboring rights", o cuando
+  catálogo en GVL", o cuando
   haya que cruzar el catálogo de Chatmu con lo que la entidad tiene registrado,
   aunque no diga "skill".
 compatibility: claude.ai
@@ -13,15 +13,21 @@ subcategory: royalties
 shortDesc: >-
   Registra y reclama regalías en GVL (Neighboring rights).
 tags: [royalties, recaudacion, cobrar-regalias, neighboring, gvl, de]
-version: "1.0"
+version: "1.1"
 ---
 
 # GVL — Neighboring rights
 
 - Web: https://www.gvl.de
-- Portal: https://www.gvl.de
+- Portal: https://artsys.gvl.de/login
 - Cubre: Neighboring rights en Alemania.
 - Herramientas: Registro de artistas/productores, Reclamos
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: Artistas (artsys.gvl.de) y productores/sellos (label.gvl.de) dan de alta con contrato de gestión en línea y declaran su repertorio en esos portales.
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

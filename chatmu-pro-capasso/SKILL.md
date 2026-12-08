@@ -13,7 +13,7 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en CAPASSO (Sudáfrica) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, capasso, za]
-version: "1.0"
+version: "1.1"
 ---
 
 # CAPASSO — Registro de obras (Sudáfrica)
@@ -21,7 +21,7 @@ version: "1.0"
 **País:** Sudáfrica · **Región:** AFRICA
 
 - Web: https://www.capasso.co.za
-- Portal: https://portal.capasso.co.za/
+- Portal: https://portal.capasso.co.za/en/
 - Ruta típica: buscar 'Register work' / 'Alta de obra'
 - Auth detectado: unknown
 - URL final de login: https://www.capasso.co.za
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: compositores y editores pueden afiliarse y CAPASSO configura el registro en su portal; hay una sección de documentos y formularios. La página principal no publica los datos que pide el registro de obras. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

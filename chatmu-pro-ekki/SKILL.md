@@ -13,15 +13,15 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en EKKI (España) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, ekki, es]
-version: "1.0"
+version: "1.1"
 ---
 
 # EKKI — Registro de obras (España)
 
 **País:** España · **Región:** EUROPE
 
-- Web: No especificado
-- Portal: No especificado
+- Web: https://www.ekki.eus
+- Portal: https://ataria.ekki.eus
 - Ruta típica: buscar 'Register work' / 'Alta de obra'
 - Auth detectado: unknown
 - URL final de login: —
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: la CMO vasca ofrece alta en «EKKIdetu zaitez» y login de socios en Ataria (ataria.ekki.eus). La página principal no describe quién puede afiliarse ni los pasos. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

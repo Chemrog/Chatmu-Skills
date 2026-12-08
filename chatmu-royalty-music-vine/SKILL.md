@@ -4,7 +4,7 @@ description: >
   Registra, reclama y reconcilia regalías en Music Vine (Sync licensing) usando el
   navegador del artista. Úsala SIEMPRE que el usuario pida "cobrar regalías",
   "reclamar mis canciones en Music Vine", "revisar si me deben", "registrar mi
-  catálogo en Music Vine", "SoundExchange", "MLC", "neighboring rights", o cuando
+  catálogo en Music Vine", o cuando
   haya que cruzar el catálogo de Chatmu con lo que la entidad tiene registrado,
   aunque no diga "skill".
 compatibility: claude.ai

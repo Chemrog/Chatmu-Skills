@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en IDOL con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, idol, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # IDOL — Distribución de un lanzamiento
@@ -25,7 +25,7 @@ version: "1.0"
 - Dashboard: https://idol.io
 - Precio/plan: % / label deal
 - Notas: Apple preferred.
-- Perfil de flujo: api_preferred
+- Perfil de flujo: label_workflow (acceso por contrato o invitación, sin formulario público; antes figuraba como api_preferred)
 - Auth detectado: email
 - URL final de login: https://idol.io
 - Verificación: URL verificada.
@@ -47,7 +47,7 @@ presente para dar Allow, detente y pídeselo.
    - Tipo: Single / EP / Album.
    - Título del release y de cada track.
    - Género principal y secundario, idioma.
-   - Fecha de lanzamiento (mínimo 14 días; si es menos, avisa).
+   - Fecha de lanzamiento (el plazo mínimo varía por plataforma y plan; usa el primer día que permita el selector y avisa si es muy pronto).
    - Sello o "Independiente", línea © y línea ℗ (año + titular).
    - ISRC (opcional; si no hay, se asigna), UPC (si aplica).
    - Créditos: compositores, letristas, productores, intérpretes y rol.
@@ -57,10 +57,12 @@ presente para dar Allow, detente y pídeselo.
 3. Verifica que tengas **URLs públicas HTTPS** de audio y portada para
    `browser_upload`.
 
-> **Límite real:** `browser_upload` acepta archivos de **máximo 10 MB**. Un WAV
-> master casi siempre pesa más. Si el audio pesa más de 10 MB, **no intentes
-> subirlo con la tool**: pide al usuario que arrastre el WAV al campo de la página
-> y tú sigues con el resto. La portada normalmente sí cabe.
+> **`browser_upload` ya no tiene tope de 10 MB.** Con Chatmu Browser 0.1.6 o más reciente, la
+> extensión descarga el archivo y lo pasa a la página por partes, así que un WAV master grande
+> sube bien **si está en el almacenamiento de Chatmu** (`data.chatmu.io`, `*.chatmu.io` o R2). Si el
+> archivo está solo en el disco del usuario, primero hay que subirlo a Chatmu (Chatmu Desktop lo hace
+> solo; en la web, el usuario lo adjunta al chat y usas esa URL). Si la extensión es anterior, pide
+> al usuario que arrastre el WAV al campo y sigues con el resto.
 
 ### Perfil: API primero
 
@@ -71,7 +73,7 @@ IDOL tiene API (partner). Si el usuario es cliente/partner con credenciales de A
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://idol.io", "https://idol.io", "https://idol.io"]`
+1. `browser_allow_sites` con `["https://idol.io"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://idol.io`.
 
@@ -97,12 +99,13 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 - ISRC/UPC si el formulario los pide (no inventes).
 - Créditos y splits (si la plataforma los pide).
 
-Onboarding por sello.
+**Onboarding por sello:** IDOL es un sello/label (acuerdo por porcentaje), no un autoservicio abierto. Si el usuario no tiene cuenta ni acuerdo con IDOL, no hay formulario público que llenar: detente y díselo.
 
 ### 5. Archivos
-1. Portada: `browser_upload` con la URL pública (≤10 MB).
-2. Audio: si pesa ≤10 MB, `browser_upload`; si no, pide al usuario que lo
-   arrastre manualmente y espera a que confirme.
+1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
+2. Audio: `browser_upload` con la URL pública del WAV en el almacenamiento de Chatmu (sin tope de 10 MB
+   desde Chatmu Browser 0.1.6). Si la extensión es anterior, pide al usuario que arrastre el WAV
+   manualmente y espera a que confirme.
 3. Espera a que termine el procesamiento (`browser_wait` con el texto de
    "uploaded"/"processing"/"complete").
 4. Si hay waveform/preview, verifica que el track correcto quedó asociado.
@@ -130,7 +133,7 @@ Onboarding por sello.
 - Si hubo errores de metadata, explica en palabras simples y ofrece corregirlos.
 
 ## Requisitos de archivo
-Según spec
+Sin especificación verificada para IDOL. Usa los valores del pre-flight (WAV 44.1/48 kHz, portada cuadrada ≥3000×3000) y deja que la página valide y avise.
 
 
 
@@ -140,9 +143,12 @@ Según spec
   está en un menú lateral.
 - **Error de metadata:** lee el mensaje exacto y corrige solo ese campo.
 - **Sesión expirada:** vuelve al paso 2.
-- **Audio >10 MB:** el usuario lo sube a mano; tú continúas.
+- **El WAV no sube:** confirma que la URL esté en el almacenamiento de Chatmu (`data.chatmu.io`, `*.chatmu.io` o R2) y que Chatmu Browser sea 0.1.6 o más reciente; si es anterior o el archivo solo está en el disco del usuario, que lo arrastre él al campo y tú continúas.
 - **Pago/checkout:** si hay que pagar, **detente** y deja que el usuario pague.
   Nunca ingreses tarjetas.
+
+## Estado del flujo (solo-correcciones)
+No se encontraron tutoriales de YouTube de los últimos 12 meses (de canales distintos) sobre subir música a IDOL (idol.io), así que **el flujo de arriba NO está validado con tutoriales**: es genérico. Si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves. Pendiente de validar con una cuenta real: si existe formulario de subida, cómo se entra (invitación/aplicación), campos, tiendas y cobros.
 
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
