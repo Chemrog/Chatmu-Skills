@@ -14,7 +14,7 @@ category: creative
 subcategory: studio
 shortDesc: "Contemporary R&B / neo-soul: 7ths-9ths in drop-2, laid-back swing, sparse drums, melismatic topline"
 version: "1.0"
-tags: [studio, ableton, genre, rnb, neo-soul, slow-jam, alt-rnb, rhodes, swing]
+tags: [studio, ableton, genre, rnb, neo-soul, slow-jam, alt-rnb, rhodes, swing, sessions, web]
 requiresTools:
   - local_sound_status
   - local_ableton_snapshot
@@ -195,3 +195,16 @@ Name scenes with `local_ableton_scene_name`.
 15 ms late · kick 1/8/11, rim on 2 and 4 pushed 20 ms back, hats swung 58 % · sub bass with
 chromatic slides · topline lands on the 9th, one pentatonic run at each phrase end. Tracks:
 Keys, Drums, Bass, Pad, Topline.`
+
+## In Chatmu Sessions (web)
+On the web (Co-Producer in the browser) there is no Ableton: the song lives in **Chatmu Sessions**. Keep every musical decision above (BPM, grid, harmony, bass, sounds, arrangement, mix targets) and swap the tools:
+| Step | Ableton tools above | Chatmu Sessions |
+|---|---|---|
+| Song, tempo, key, swing | `local_ableton_set_tempo` | `sessions_create` with `bpm`, `key`, `bars`, `genre: "rnb"` (loudness target) and `swing` (0.5 straight, 0.55–0.62 swung, 0.66 triplet) |
+| Tracks and sounds | `local_ableton_edit_track`, `local_sound_find_preset`/`set_preset`, browser | `sessions_list_presets` with `genre: "R&B"`, `instrument` and `character` → `sessions_add_track` / `sessions_set_instrument` with the preset id. Drums: `drums:chatmu_basic` (36 kick, 38 snare, 39 clap, 37 rim, 42 closed hat, 46 open hat). If the genre filter returns nothing, call it without `genre` and pick the closest; say so. |
+| Notes (drums, bass, chords, melody) | `local_ableton_create_clip` + `write_notes`, `local_music_theory` | `sessions_write_clip` with the same pitches, beats (start/duration in beats from the clip start) and velocities from the grids above; humanize by nudging `start` ±0.01–0.04 beats and varying velocity yourself |
+| Mix | `local_ableton_mixer`, devices | `sessions_set_mix` (`hp_hz`, `lp_hz`, `bell`, `comp`, `sends`, `target_lufs`), `sessions_add_insert` (saturation, chorus…), `sessions_add_return` (one reverb + one delay) |
+| Structure | scene names | `sessions_set_sections` with the arrangement above (bars from 0, end exclusive) |
+| Listen and deliver | fire / export | `sessions_render`, read LUFS/peaks, `sessions_open_song` to show it, `sessions_share_master` for links |
+- Not on the web: microphone recording into Sessions, live MIDI, external plugins and `.als` export (that is Chatmu Desktop). Audio from the user arrives as an `upload:` reference from the chat's «+» or «Grabar».
+- Work in few calls: create the song, add all tracks with their sounds, write all clips, then mix and render once. Report the real values `sessions_get` returns.

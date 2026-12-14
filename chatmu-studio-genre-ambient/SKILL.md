@@ -15,7 +15,7 @@ category: creative
 subcategory: studio
 shortDesc: "Ambient / calm / meditation: static harmony, evolving pads, no hard transients, movement by automation"
 version: "1.0"
-tags: [studio, ableton, genre, ambient, chill, meditation, drone, soundscape, calm, texture]
+tags: [studio, ableton, genre, ambient, chill, meditation, drone, soundscape, calm, texture, sessions, web]
 requiresTools:
   - local_sound_status
   - local_ableton_snapshot
@@ -228,3 +228,16 @@ pieces: make the last bar flow into the first (same chord, same layers). Name sc
 preset, 1.5 s attack), felt-piano motif of 3 notes every 6 bars (7-bar clip, phases against
 the 8-bar pad) · rain texture at −28 dB · filter opens over 16 bars, reverb 4→9 s in the
 bloom · target −16 LUFS. Next: arrange to 4 min or add a soft arp?`
+
+## In Chatmu Sessions (web)
+On the web (Co-Producer in the browser) there is no Ableton: the song lives in **Chatmu Sessions**. Keep every musical decision above (BPM, grid, harmony, bass, sounds, arrangement, mix targets) and swap the tools:
+| Step | Ableton tools above | Chatmu Sessions |
+|---|---|---|
+| Song, tempo, key, swing | `local_ableton_set_tempo` | `sessions_create` with `bpm`, `key`, `bars`, `genre: "lofi"` (loudness target) and `swing` (0.5 straight, 0.55–0.62 swung, 0.66 triplet) |
+| Tracks and sounds | `local_ableton_edit_track`, `local_sound_find_preset`/`set_preset`, browser | `sessions_list_presets` with `genre: "Ambient"`, `instrument` and `character` → `sessions_add_track` / `sessions_set_instrument` with the preset id. Drums: `drums:chatmu_basic` (36 kick, 38 snare, 39 clap, 37 rim, 42 closed hat, 46 open hat). If the genre filter returns nothing, call it without `genre` and pick the closest; say so. |
+| Notes (drums, bass, chords, melody) | `local_ableton_create_clip` + `write_notes`, `local_music_theory` | `sessions_write_clip` with the same pitches, beats (start/duration in beats from the clip start) and velocities from the grids above; humanize by nudging `start` ±0.01–0.04 beats and varying velocity yourself |
+| Mix | `local_ableton_mixer`, devices | `sessions_set_mix` (`hp_hz`, `lp_hz`, `bell`, `comp`, `sends`, `target_lufs`), `sessions_add_insert` (saturation, chorus…), `sessions_add_return` (one reverb + one delay) |
+| Structure | scene names | `sessions_set_sections` with the arrangement above (bars from 0, end exclusive) |
+| Listen and deliver | fire / export | `sessions_render`, read LUFS/peaks, `sessions_open_song` to show it, `sessions_share_master` for links |
+- Not on the web: microphone recording into Sessions, live MIDI, external plugins and `.als` export (that is Chatmu Desktop). Audio from the user arrives as an `upload:` reference from the chat's «+» or «Grabar».
+- Work in few calls: create the song, add all tracks with their sounds, write all clips, then mix and render once. Report the real values `sessions_get` returns.
