@@ -13,7 +13,7 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en CMRRA (Canadá) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, cmrra, ca]
-version: "1.0"
+version: "1.1"
 ---
 
 # CMRRA — Registro de obras (Canadá)
@@ -21,10 +21,10 @@ version: "1.0"
 **País:** Canadá · **Región:** NORTH_AMERICA
 
 - Web: https://www.cmrra.ca
-- Portal: https://www.cmrra.ca
+- Portal: https://cmrradirect.cmrra.ca/Account/Login.aspx
 - Ruta típica: Mechanical registration
 - Auth detectado: form
-- URL final de login: https://cmrra.ca/
+- URL final de login: https://cmrradirect.cmrra.ca/Account/Login.aspx
 
 ## Qué es y qué no
 
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: editores y compositores autoeditados usan CMRRA Direct, desde donde se hacen la afiliación y el registro de canciones en línea. Los campos no se listan sin sesión. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

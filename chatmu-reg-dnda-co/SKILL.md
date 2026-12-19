@@ -13,7 +13,7 @@ subcategory: registries
 shortDesc: >-
   Registra obras ante Dirección Nacional de Derecho de Autor (DNDA) (Colombia) y entrega comprobantes.
 tags: [copyright, registration, evidence, registro-de-obra, proteger-obra, copyright-office, dnda-co, co]
-version: "1.0"
+version: "1.1"
 ---
 
 # Dirección Nacional de Derecho de Autor (DNDA) — Registro de obra (Colombia)
@@ -21,7 +21,7 @@ version: "1.0"
 **País:** Colombia
 
 - Web: https://www.derechodeautor.gov.co
-- Portal: https://www.derechodeautor.gov.co
+- Portal: https://registroenlinea.gov.co/portal.aspx
 - Formularios: Registro de obra musical
 - Costo: consultar
 - En línea: sí
@@ -32,7 +32,6 @@ version: "1.0"
 - [Portal de registro virtual](https://www.registroenlinea.gov.co/portal.aspx) (online)
 - [Guía DNDA](https://www.derechodeautor.gov.co/es/registro-de-obras-musicales) (guide)
 - Auth detectado: form
-- URL final de login: https://www.derechodeautor.gov.co/es
 
 ## Antes de empezar: qué significa registrar
 
@@ -40,6 +39,12 @@ En la mayoría de países el derecho de autor **nace con la obra** (Convenio de
 Berne); el registro **no es obligatorio**. Sirve como **prueba** de autoría y
 fecha. En EE.UU. sí conviene registrar antes de demandar (daños estatutarios).
 Díselo al artista en una frase, sin dar cátedra.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: Registro Virtual de la DNDA (Colombia), sin costo: en línea solo para colombianos (extranjeros: presencial o apoderado). La obra musical se presenta como partitura y letra en un PDF con datos de autores.
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

@@ -4,7 +4,7 @@ description: >
   Registra, reclama y reconcilia regalías en SPEDIDAM (Neighboring rights) usando el
   navegador del artista. Úsala SIEMPRE que el usuario pida "cobrar regalías",
   "reclamar mis canciones en SPEDIDAM", "revisar si me deben", "registrar mi
-  catálogo en SPEDIDAM", "SoundExchange", "MLC", "neighboring rights", o cuando
+  catálogo en SPEDIDAM", o cuando
   haya que cruzar el catálogo de Chatmu con lo que la entidad tiene registrado,
   aunque no diga "skill".
 compatibility: claude.ai

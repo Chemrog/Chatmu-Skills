@@ -13,18 +13,18 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en Autodia (Grecia) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, autodia, gr]
-version: "1.0"
+version: "1.1"
 ---
 
 # Autodia — Registro de obras (Grecia)
 
 **País:** Grecia · **Región:** EUROPE
 
-- Web: No especificado
-- Portal: No especificado
+- Web: https://www.autodia.gr
+- Portal: https://members.autodia.gr
 - Ruta típica: buscar 'Register work' / 'Alta de obra'
 - Auth detectado: unknown
-- URL final de login: —
+- URL final de login: https://members.autodia.gr
 
 ## Qué es y qué no
 
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: compositores y letristas entran o se registran en el portal de socios (members.autodia.gr); el sitio tiene una sección de declaración de repertorio y tutoriales de declaración. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

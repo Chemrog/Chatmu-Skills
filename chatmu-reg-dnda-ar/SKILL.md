@@ -13,7 +13,7 @@ subcategory: registries
 shortDesc: >-
   Registra obras ante Dirección Nacional del Derecho de Autor (DNDA) (Argentina) y entrega comprobantes.
 tags: [copyright, registration, evidence, registro-de-obra, proteger-obra, copyright-office, dnda-ar, ar]
-version: "1.0"
+version: "1.1"
 ---
 
 # Dirección Nacional del Derecho de Autor (DNDA) — Registro de obra (Argentina)
@@ -21,7 +21,7 @@ version: "1.0"
 **País:** Argentina
 
 - Web: https://www.argentina.gob.ar/derechodeautor
-- Portal: https://www.argentina.gob.ar/derechodeautor
+- Portal: https://tramitesadistancia.gob.ar
 - Formularios: Registro de obra musical, Formulario de solicitud
 - Costo: consultar
 - En línea: sí
@@ -30,7 +30,6 @@ version: "1.0"
 **Formatos y links:**
 - [Registrar una canción o álbum](https://www.argentina.gob.ar/servicio/registrar-una-cancion-o-un-album-musical) (online)
 - Auth detectado: form
-- URL final de login: https://www.argentina.gob.ar/justicia/derechodeautor
 
 ## Antes de empezar: qué significa registrar
 
@@ -38,6 +37,12 @@ En la mayoría de países el derecho de autor **nace con la obra** (Convenio de
 Berne); el registro **no es obligatorio**. Sirve como **prueba** de autoría y
 fecha. En EE.UU. sí conviene registrar antes de demandar (daños estatutarios).
 Díselo al artista en una frase, sin dar cátedra.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: Trámite TAD «Inscripción de obra publicada - Musical» de la DNDA (Argentina): pide copia de la obra, datos del autor (CUIL/CUIT o pasaporte) y del titular con porcentaje.
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

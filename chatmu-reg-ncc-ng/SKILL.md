@@ -13,7 +13,7 @@ subcategory: registries
 shortDesc: >-
   Registra obras ante Nigerian Copyright Commission (Nigeria) y entrega comprobantes.
 tags: [copyright, registration, evidence, registro-de-obra, proteger-obra, copyright-office, ncc-ng, ng]
-version: "1.0"
+version: "1.1"
 ---
 
 # Nigerian Copyright Commission — Registro de obra (Nigeria)
@@ -21,7 +21,7 @@ version: "1.0"
 **País:** Nigeria
 
 - Web: https://www.copyright.gov.ng
-- Portal: https://www.copyright.gov.ng
+- Portal: https://eregistration.copyright.gov.ng/
 - Formularios: Copyright registration
 - Costo: consultar
 - En línea: sí
@@ -31,7 +31,6 @@ version: "1.0"
 - [Nigerian Copyright eRegistration (NCeRS)](https://www.eregistration.copyright.gov.ng/) (online)
 - [Nigerian Copyright Commission](https://copyright.gov.ng/) (guide)
 - Auth detectado: otp
-- URL final de login: https://www.copyright.gov.ng
 
 ## Antes de empezar: qué significa registrar
 
@@ -39,6 +38,12 @@ En la mayoría de países el derecho de autor **nace con la obra** (Convenio de
 Berne); el registro **no es obligatorio**. Sirve como **prueba** de autoría y
 fecha. En EE.UU. sí conviene registrar antes de demandar (daños estatutarios).
 Díselo al artista en una frase, sin dar cátedra.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: Autores y titulares por cesión crean cuenta y pagan en línea (NCeRS); incluye obras musicales.
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

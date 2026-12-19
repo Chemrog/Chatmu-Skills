@@ -13,7 +13,7 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en BILDRECHT (Austria) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, bildrecht, at]
-version: "1.0"
+version: "1.1"
 ---
 
 # BILDRECHT — Registro de obras (Austria)
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: la web oficial (bildrecht.at) tiene portal de miembros (member.bildrecht.at) y «Mitglied werden» por grupo profesional; no se vio registro público de obras. **Entidad de otro repertorio (artes visuales y autores de imagen de Austria): esta skill de registro de canciones probablemente no aplica; confirma con el usuario.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

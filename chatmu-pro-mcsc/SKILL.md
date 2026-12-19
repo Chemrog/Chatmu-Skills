@@ -13,7 +13,7 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en MCSC (China) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, mcsc, cn]
-version: "1.0"
+version: "1.1"
 ---
 
 # MCSC — Registro de obras (China)
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: hay login de socios (obligee/login) y alta en línea (obligee/join) para individuos con al menos una obra publicada, herederos y grupos con varias obras; el registro de copyright enlaza a otro sistema (morp.mcsc.com.cn). Los campos de obra no son públicos. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de obra, IPI y porcentajes los confirma el usuario.
 
 ## Regla de oro
 

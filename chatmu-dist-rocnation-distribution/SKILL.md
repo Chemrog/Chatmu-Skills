@@ -13,22 +13,22 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en ROC Nation Distribution con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, rocnation-distribution, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # ROC Nation Distribution — Distribución de un lanzamiento
 
 **Tipo:** artist · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://rocnationdistribution.com
-- Login: https://rocnationdistribution.com
-- Dashboard: https://rocnationdistribution.com
+- Web: https://rocnationdistro.com
+- Login: https://rocnationdistro.com/api/auth0/login
+- Dashboard: https://rocnationdistro.com/dashboard
+- Registro: https://rocnationdistro.com/api/auth0/login?screen_hint=signup
 - Precio/plan: consultar
 - Notas: Verificar disponibilidad/registro.
 - Perfil de flujo: self_serve_upload
 - Auth detectado: auth0
-- URL final de login: https://www.rocnationdistro.com/
-- Verificación: URL no verificada; confirmar con el usuario.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
 
 ## Regla de oro
 
@@ -47,7 +47,7 @@ presente para dar Allow, detente y pídeselo.
    - Tipo: Single / EP / Album.
    - Título del release y de cada track.
    - Género principal y secundario, idioma.
-   - Fecha de lanzamiento (mínimo 14 días; si es menos, avisa).
+   - Fecha de lanzamiento (el plazo mínimo varía por plataforma y plan; usa el primer día que permita el selector y avisa si es muy pronto).
    - Sello o "Independiente", línea © y línea ℗ (año + titular).
    - ISRC (opcional; si no hay, se asigna), UPC (si aplica).
    - Créditos: compositores, letristas, productores, intérpretes y rol.
@@ -57,10 +57,12 @@ presente para dar Allow, detente y pídeselo.
 3. Verifica que tengas **URLs públicas HTTPS** de audio y portada para
    `browser_upload`.
 
-> **Límite real:** `browser_upload` acepta archivos de **máximo 10 MB**. Un WAV
-> master casi siempre pesa más. Si el audio pesa más de 10 MB, **no intentes
-> subirlo con la tool**: pide al usuario que arrastre el WAV al campo de la página
-> y tú sigues con el resto. La portada normalmente sí cabe.
+> **`browser_upload` ya no tiene tope de 10 MB.** Con Chatmu Browser 0.1.6 o más reciente, la
+> extensión descarga el archivo y lo pasa a la página por partes, así que un WAV master grande
+> sube bien **si está en el almacenamiento de Chatmu** (`data.chatmu.io`, `*.chatmu.io` o R2). Si el
+> archivo está solo en el disco del usuario, primero hay que subirlo a Chatmu (Chatmu Desktop lo hace
+> solo; en la web, el usuario lo adjunta al chat y usas esa URL). Si la extensión es anterior, pide
+> al usuario que arrastre el WAV al campo y sigues con el resto.
 
 ### Perfil: autoservicio
 
@@ -71,7 +73,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://rocnationdistribution.com", "https://rocnationdistribution.com", "https://rocnationdistribution.com"]`
+1. `browser_allow_sites` con `["https://rocnationdistro.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://rocnationdistribution.com`.
 
@@ -100,9 +102,10 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 Aplicación/onboarding; luego dashboard.
 
 ### 5. Archivos
-1. Portada: `browser_upload` con la URL pública (≤10 MB).
-2. Audio: si pesa ≤10 MB, `browser_upload`; si no, pide al usuario que lo
-   arrastre manualmente y espera a que confirme.
+1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
+2. Audio: `browser_upload` con la URL pública del WAV en el almacenamiento de Chatmu (sin tope de 10 MB
+   desde Chatmu Browser 0.1.6). Si la extensión es anterior, pide al usuario que arrastre el WAV
+   manualmente y espera a que confirme.
 3. Espera a que termine el procesamiento (`browser_wait` con el texto de
    "uploaded"/"processing"/"complete").
 4. Si hay waveform/preview, verifica que el track correcto quedó asociado.
@@ -140,7 +143,7 @@ WAV, portada 3000x3000
   está en un menú lateral.
 - **Error de metadata:** lee el mensaje exacto y corrige solo ese campo.
 - **Sesión expirada:** vuelve al paso 2.
-- **Audio >10 MB:** el usuario lo sube a mano; tú continúas.
+- **El WAV no sube:** confirma que la URL esté en el almacenamiento de Chatmu (`data.chatmu.io`, `*.chatmu.io` o R2) y que Chatmu Browser sea 0.1.6 o más reciente; si es anterior o el archivo solo está en el disco del usuario, que lo arrastre él al campo y tú continúas.
 - **Pago/checkout:** si hay que pagar, **detente** y deja que el usuario pague.
   Nunca ingreses tarjetas.
 
@@ -148,4 +151,5 @@ WAV, portada 3000x3000
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
 
-> **URL por verificar:** el dominio no quedó confirmado en la fuente. Antes de abrir, confirma con el usuario que la URL es la correcta; si no, busca el sitio oficial y usa ese dominio.
+> **Acceso (2 fuentes, sin confirmar con cuenta):** la web oficial (rocnationdistro.com, 4 dic 2026) ofrece «Join Now / Create Your Account» con alta por Auth0 (`/api/auth0/login?screen_hint=signup`), sin mencionar invitación. Un tutorial de nov 2026 (Hip Hop Is Art, 2026-11-19, https://www.youtube.com/watch?v=abeS4lgCWF0) muestra «Sign up and join Roc Nation Distribution» como un formulario con nombre, rol (artista/manager/sello) y redes, y el narrador sospecha revisión previa. Puede que tras el alta haya aprobación: si el usuario no tiene la cuenta activa, **no inventes flujo de subida** y la solicitud la llena él. El flujo de abajo está **sin validar**.
+

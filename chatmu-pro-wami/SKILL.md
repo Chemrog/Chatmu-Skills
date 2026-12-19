@@ -13,15 +13,15 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en WAMI (Indonesia) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, wami, id]
-version: "1.0"
+version: "1.1"
 ---
 
 # WAMI — Registro de obras (Indonesia)
 
 **País:** Indonesia · **Región:** ASIA
 
-- Web: https://www.wami.or.id
-- Portal: https://www.wami.or.id
+- Web: no verificada (la URL anterior pertenece a otra entidad)
+- Portal: no verificada (la URL anterior pertenece a otra entidad)
 - Ruta típica: buscar 'Register work' / 'Alta de obra'
 - Auth detectado: otp
 - URL final de login: https://www.wami.id/
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+La URL anterior (wami.or.id) parece desfasada; la web oficial podría ser wami.id, solo visto en búsqueda y sin confirmar. **El agente NO debe operar sobre ese dominio hasta confirmar con el usuario la web oficial correcta.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de obra, IPI y porcentajes los confirma el usuario.
 
 ## Regla de oro
 

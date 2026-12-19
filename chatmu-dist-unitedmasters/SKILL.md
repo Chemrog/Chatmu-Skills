@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en UnitedMasters con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, unitedmasters, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # UnitedMasters — Distribución de un lanzamiento
@@ -28,12 +28,22 @@ version: "1.0"
 - Perfil de flujo: self_serve_upload
 - Auth detectado: otp
 - URL final de login: https://unitedmasters.com
-- Verificación: URL verificada.
+- Verificación: URL verificada. El flujo de esta página es de plantilla: **no está validado con tutoriales** (ver "Estado del flujo").
+
+## Estado del flujo (léelo antes de actuar)
+
+Esta skill **no se reescribió desde tutoriales**: solo hubo **un** tutorial útil de 2026 con el formulario a la vista
+(AI Guerrilla, 2026-11-23, https://www.youtube.com/watch?v=ykLVAPRGnxQ; el reloj del video marca 22 nov 2026), y hacen falta dos.
+Los pasos de abajo siguen siendo la plantilla genérica: **de plantilla, sin probar**. Si la pantalla real no coincide,
+manda la pantalla (`browser_screenshot` + `browser_read`) y sigue lo que ves, no esta página.
+UnitedMasters tiene **app móvil** además de la web; Chatmu Browser solo maneja la web. Si la cuenta o el alta se hicieron
+en la app, el formulario puede diferir.
 
 ## Regla de oro
 
 Trabajas **en la sesión del propio artista**, con su permiso, **un release a la vez**.
 Nunca tipos contraseñas ni datos de tarjeta. Nunca haces acciones masivas.
+Nunca eliges un plan, mastering u otro extra de pago, ni marcas declaraciones legales, sin el "sí" explícito del usuario.
 Cada clic que envíe, guarde, publique o pague **espera el Allow del usuario** en
 la página (salvo que haya activado "Let the agent decide"). Si el usuario no está
 presente para dar Allow, detente y pídeselo.
@@ -47,7 +57,8 @@ presente para dar Allow, detente y pídeselo.
    - Tipo: Single / EP / Album.
    - Título del release y de cada track.
    - Género principal y secundario, idioma.
-   - Fecha de lanzamiento (mínimo 14 días; si es menos, avisa).
+   - Fecha de lanzamiento. Un tutorial (nov 2026) vio en pantalla que el selector exige al menos 5 días hábiles
+     desde hoy y recomienda 3 semanas de antelación; el selector manda sobre cualquier cifra de esta página.
    - Sello o "Independiente", línea © y línea ℗ (año + titular).
    - ISRC (opcional; si no hay, se asigna), UPC (si aplica).
    - Créditos: compositores, letristas, productores, intérpretes y rol.
@@ -57,10 +68,12 @@ presente para dar Allow, detente y pídeselo.
 3. Verifica que tengas **URLs públicas HTTPS** de audio y portada para
    `browser_upload`.
 
-> **Límite real:** `browser_upload` acepta archivos de **máximo 10 MB**. Un WAV
-> master casi siempre pesa más. Si el audio pesa más de 10 MB, **no intentes
-> subirlo con la tool**: pide al usuario que arrastre el WAV al campo de la página
-> y tú sigues con el resto. La portada normalmente sí cabe.
+> **`browser_upload` ya no tiene tope de 10 MB.** Con Chatmu Browser 0.1.6 o más reciente, la
+> extensión descarga el archivo y lo pasa a la página por partes, así que un WAV master grande
+> sube bien **si está en el almacenamiento de Chatmu** (`data.chatmu.io`, `*.chatmu.io` o R2). Si el
+> archivo está solo en el disco del usuario, primero hay que subirlo a Chatmu (Chatmu Desktop lo hace
+> solo; en la web, el usuario lo adjunta al chat y usas esa URL). Si la extensión es anterior, pide
+> al usuario que arrastre el WAV al campo y sigues con el resto.
 
 ### Perfil: autoservicio
 
@@ -71,8 +84,8 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://unitedmasters.com", "https://unitedmasters.com", "https://unitedmasters.com"]`
-   (máx. 20). Pide al usuario que apruebe en Chrome.
+1. `browser_allow_sites` con `["https://unitedmasters.com"]`
+   (un solo aviso en Chrome). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://unitedmasters.com`.
 
 ### 2. Detectar sesión (sin tocar contraseñas)
@@ -100,9 +113,10 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 'New Release' en el dashboard; pide artista, metadata, audio, artwork, splits.
 
 ### 5. Archivos
-1. Portada: `browser_upload` con la URL pública (≤10 MB).
-2. Audio: si pesa ≤10 MB, `browser_upload`; si no, pide al usuario que lo
-   arrastre manualmente y espera a que confirme.
+1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
+2. Audio: `browser_upload` con la URL pública del WAV en el almacenamiento de Chatmu (sin tope de 10 MB
+   desde Chatmu Browser 0.1.6). Si la extensión es anterior, pide al usuario que arrastre el WAV
+   manualmente y espera a que confirme.
 3. Espera a que termine el procesamiento (`browser_wait` con el texto de
    "uploaded"/"processing"/"complete").
 4. Si hay waveform/preview, verifica que el track correcto quedó asociado.
@@ -118,7 +132,8 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 3. Pregunta: "¿Lo envío así?" y espera un sí explícito.
 
 ### 8. Submit
-1. `browser_click` en **Submit Release**.
+1. `browser_click` en el botón de envío del paso final (un tutorial de nov 2026 lo vio como **SUBMIT**; confírmalo en pantalla).
+   Antes aparecen casillas de declaración legal (derechos, responsabilidad, términos): son del usuario, léeselas y márcalas solo con su "sí" explícito.
 2. Avisa antes: "Voy a enviar el release; te va a pedir Allow en la página."
 3. Espera el Allow. Si el usuario lo niega, no reintentes: pregunta qué corregir.
 4. `browser_wait` hasta ver confirmación / "submitted" / "in review".
@@ -140,7 +155,7 @@ WAV, portada 3000x3000
   está en un menú lateral.
 - **Error de metadata:** lee el mensaje exacto y corrige solo ese campo.
 - **Sesión expirada:** vuelve al paso 2.
-- **Audio >10 MB:** el usuario lo sube a mano; tú continúas.
+- **El WAV no sube:** confirma que la URL esté en el almacenamiento de Chatmu (`data.chatmu.io`, `*.chatmu.io` o R2) y que Chatmu Browser sea 0.1.6 o más reciente; si es anterior o el archivo solo está en el disco del usuario, que lo arrastre él al campo y tú continúas.
 - **Pago/checkout:** si hay que pagar, **detente** y deja que el usuario pague.
   Nunca ingreses tarjetas.
 
