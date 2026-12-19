@@ -13,7 +13,7 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en SACM (México) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, sacm, mx]
-version: "1.0"
+version: "1.1"
 ---
 
 # SACM — Registro de obras (México)
@@ -21,10 +21,23 @@ version: "1.0"
 **País:** México · **Región:** LATAM
 
 - Web: https://www.sacm.org.mx
-- Portal: https://www.sacm.org.mx
-- Ruta típica: Registro de obras
+- Portal de socios: **no verificado** (la web pública y el portal comparten la dirección de arriba; la ruta exacta del alta de obra está pendiente de validar)
+- Ruta típica: Registro de obras (genérica, sin ver)
 - Auth detectado: form
-- URL final de login: https://www.sacm.org.mx
+- Perfil de flujo: sociedad de gestión (PRO) de México; el registro lo hace el propio socio autor
+
+## Estado del flujo (léelo antes de actuar)
+
+**Flujo sin validar.** En la revisión de dic 2026 no se encontró ningún tutorial de
+los últimos 12 meses que muestre la interfaz del portal de socios de SACM, así que el
+**Flujo** de abajo es genérico y **no está confirmado por capturas**. Sigue lo que veas
+en pantalla (`browser_screenshot` + `browser_read`), no esta página. Lo único confirmado
+por más de una fuente (audio, sin capturas de la interfaz):
+- SACM es la sociedad de autores y compositores de México; el alta de obra solo aplica a quien **ya es socio** (Mi Disquera, 2026-03-24, https://www.youtube.com/watch?v=rZE5Usu-GoI; Pilsi, 2026-11-29, https://www.youtube.com/watch?v=C-Z4hClB3_E).
+- Para afiliarse, SACM pide certificado de INDAUTOR de al menos dos obras musicales, acta de nacimiento, identificación oficial y CURP, y después manda un contrato de afiliación (un tutorial, Pilsi); otro tutorial (Mi Disquera) dice que SACM puede pedir las canciones ya registradas en INDAUTOR. El registro en INDAUTOR **no** paga regalías: es otro trámite.
+- Los registros autorales son personales: **el propio autor** registra su porcentaje; un manager o tercero no debe hacerlo por él (un tutorial). Con varios autores hay que acordar los porcentajes por escrito (hoja de reparto) antes de registrar.
+- Una sociedad cubre la ejecución pública; los derechos mecánicos del streaming suelen cobrarse con una editorial/publishing aparte (un tutorial).
+Los requisitos y cuotas los fija SACM y cambian: confirmarlos en su página.
 
 ## Qué es y qué no
 
@@ -60,8 +73,8 @@ Cada envío espera el **Allow** del usuario en la página.
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://www.sacm.org.mx", "https://www.sacm.org.mx"]`.
-2. `browser_open` en `https://www.sacm.org.mx` (o en `https://www.sacm.org.mx` si no hay portal directo).
+1. `browser_allow_sites` con `["https://www.sacm.org.mx"]`.
+2. `browser_open` en `https://www.sacm.org.mx` y, si pide otra dirección para socios, autoriza esa también.
 
 ### 2. Sesión
 1. `browser_read`.
@@ -125,6 +138,11 @@ Algunas sociedades piden un formulario firmado. En ese caso:
 - **Shares no suman 100:** corrige antes de enviar.
 - **Sesión expirada:** vuelve al paso 2.
 - **Error de validación:** lee el campo exacto y corrige solo eso.
+
+## Pendiente de validar con una cuenta real
+Nada del flujo está visto en pantalla: la dirección del portal de socios, el login, el nombre real del
+menú de alta de obra, los campos (autores, IPI/CAE, porcentajes, editor, ISWC), si exige PDF firmado,
+si el socio puede registrar a nombre de una editorial y qué folio devuelve.
 
 ## Éxito
 Obra registrada con número de folio/registro y shares correctos.

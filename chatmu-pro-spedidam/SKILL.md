@@ -34,6 +34,10 @@ autor lleguen a las personas correctas. Si el artista además quiere registrar l
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
 
+## Estado del flujo (léelo antes de actuar)
+
+Entidad de otro repertorio (derechos conexos de intérpretes): esta skill de registro de canciones probablemente no aplica; confirma con el usuario antes de actuar. Revisado el 4 dic 2026 con la información pública disponible, sin iniciar sesión. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de obra, IPI y porcentajes los confirma el usuario.
+
 ## Regla de oro
 
 Sesión del propio artista, una obra a la vez, sin contraseñas, sin pagos.

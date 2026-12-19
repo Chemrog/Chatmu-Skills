@@ -13,7 +13,7 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en LIRA (Países Bajos) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, lira, nl]
-version: "1.0"
+version: "1.1"
 ---
 
 # LIRA — Registro de obras (Países Bajos)
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: la web oficial (lira.nl) ofrece alta en mijn.lira.nl/aanmelden y portal en portal.lira.nl. **Entidad de otro repertorio (creadores de texto freelance de Países Bajos): esta skill de registro de canciones probablemente no aplica; confirma con el usuario.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

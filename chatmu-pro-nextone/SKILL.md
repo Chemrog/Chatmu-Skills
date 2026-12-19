@@ -13,15 +13,15 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en NexTone (Japón) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, nextone, jp]
-version: "1.0"
+version: "1.1"
 ---
 
 # NexTone — Registro de obras (Japón)
 
 **País:** Japón · **Región:** ASIA
 
-- Web: https://www.nextone.jp
-- Portal: https://www.nextone.jp
+- Web: https://www.nex-tone.co.jp
+- Portal: https://www.nex-tone.co.jp
 - Ruta típica: Register work
 - Auth detectado: email
 - URL final de login: https://nextone.jp/
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+La URL anterior (nextone.jp) pertenece a otra empresa (equipos POS). La web de gestión de derechos de autor es nex-tone.co.jp, cuyo flujo de alta no se leyó en público. **El agente NO debe operar sobre ese dominio hasta confirmar con el usuario la web oficial correcta.** **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de obra, IPI y porcentajes los confirma el usuario.
 
 ## Regla de oro
 

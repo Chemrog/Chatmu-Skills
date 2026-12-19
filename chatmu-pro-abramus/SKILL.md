@@ -13,18 +13,17 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en ABRAMUS (Brasil) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, abramus, br]
-version: "1.0"
+version: "1.1"
 ---
 
 # ABRAMUS — Registro de obras (Brasil)
 
 **País:** Brasil · **Región:** LATAM
 
-- Web: https://www.abramus.com.br
-- Portal: https://www.abramus.com.br
+- Web: https://www.abramus.org.br
+- Portal: https://portal.abramus.org.br/
 - Ruta típica: Cadastro de obras
 - Auth detectado: email
-- URL final de login: https://www.abramus.org.br/
 
 ## Qué es y qué no
 
@@ -33,6 +32,12 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: Alta por pre-registro en línea (autores, intérpretes, músicos, editores, productores; revisión en ~10 días hábiles). Las obras se registran solo siendo socio, en el portal o en oficina.
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

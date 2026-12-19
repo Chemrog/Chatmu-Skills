@@ -12,7 +12,7 @@ category: ops
 subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en TONO (Noruega) con el navegador.
-tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, tono, no]
+tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, tono, "no"]
 version: "1.0"
 ---
 

@@ -1,0 +1,64 @@
+# Catálogo de skills: valida nombres e iconos y, al llegar a main, avisa a V3 para que se sincronice solo.
+#
+# Lo que tiene que poner Chema (Settings → Secrets and variables → Actions de Chemrog/Chatmu-Skills):
+#   Variable  CHATMU_V3_SYNC_URL       URL base de V3, sin barra final. QA: https://qa-v3-c5.mcps.conectus.mx
+#   Secreto   CHATMU_V3_INTERNAL_KEY   el INTERNAL_API_KEY de ese V3 (el mismo que tiene su servicio en Coolify)
+# Sin la variable o el secreto, el paso de sync se salta (la validación corre igual).
+name: Catálogo de skills
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalog-sync-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validar catálogo (nombres, iconos seguros, todas las skills con entrada)
+        run: python3 scripts/catalog_check.py
+
+  sync:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sincronizar V3 con el repo
+        env:
+          V3_URL: ${{ vars.CHATMU_V3_SYNC_URL }}
+          V3_KEY: ${{ secrets.CHATMU_V3_INTERNAL_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -z "${V3_URL:-}" ] || [ -z "${V3_KEY:-}" ]; then
+            echo "::warning::Falta CHATMU_V3_SYNC_URL o CHATMU_V3_INTERNAL_KEY; no se sincroniza."
+            exit 0
+          fi
+          case "$V3_URL" in https://*) ;; *) echo "::error::CHATMU_V3_SYNC_URL debe ser https"; exit 1;; esac
+          # Sync completo (retira las skills borradas). disk=0: en el servidor no hay skills en disco.
+          code=$(curl -sS -o resp.json -w '%{http_code}' --max-time 900 -X POST \
+            -H "x-internal-api-key: $V3_KEY" \
+            "$V3_URL/api/skills/sync?disk=0&concurrency=10")
+          echo "HTTP $code"
+          # Solo el resumen; la respuesta no trae datos sensibles.
+          python3 - <<'PY'
+          import json
+          r = json.load(open("resp.json"))
+          m = r.get("marketplace", {})
+          print(f"escaneadas {m.get('scanned')} · nuevas {m.get('created')} · actualizadas {m.get('updated')} · "
+                f"retiradas {len(m.get('retired') or [])} · errores {len(m.get('errors') or [])} · manifiesto {r.get('manifest')}")
+          for e in (m.get("errors") or [])[:20]:
+              print("error:", e.get("slug"), e.get("error"))
+          PY
+          test "$code" = "200"

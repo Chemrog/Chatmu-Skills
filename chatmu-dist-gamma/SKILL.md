@@ -13,22 +13,24 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en gamma. con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, gamma, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # gamma. — Distribución de un lanzamiento
 
 **Tipo:** both · **Región:** global · **API:** none · **Riesgo ToS:** medium
 
-- Web: https://www.gamma.media
-- Login: https://www.gamma.media
-- Dashboard: https://www.gamma.media
+- Web: https://thegamma.com
+- Login: no hay alta ni login públicos (ver Perfil de flujo)
 - Precio/plan: % / deal
 - Notas: sin notas
-- Perfil de flujo: self_serve_upload
+- Perfil de flujo: label_workflow (probable solicitud vía Vydia; poco concluyente, por confirmar)
 - Auth detectado: unknown
-- URL final de login: https://www.gamma.media
-- Verificación: URL verificada.
+- Verificación: URLs leídas en la web oficial pública (4 dic 2026), sin iniciar sesión.
+
+## Estado del flujo (léelo antes de actuar)
+
+El dominio gamma.media del metadato no existe; la compañía es gamma. (thegamma.com) y su distribución pasa por Vydia, que ofrece «Apply» (solicitud) y acceso de cliente. **Poco concluyente** (web oficial pública, 4 dic 2026, sin sesión). **El Flujo de abajo es genérico y no está validado.** Si el usuario no tiene cuenta aprobada, dile que primero hay que solicitar acceso y no inventes pasos de subida.
 
 ## Regla de oro
 
@@ -47,7 +49,7 @@ presente para dar Allow, detente y pídeselo.
    - Tipo: Single / EP / Album.
    - Título del release y de cada track.
    - Género principal y secundario, idioma.
-   - Fecha de lanzamiento (mínimo 14 días; si es menos, avisa).
+   - Fecha de lanzamiento (el plazo mínimo varía por plataforma y plan; usa el primer día que permita el selector y avisa si es muy pronto).
    - Sello o "Independiente", línea © y línea ℗ (año + titular).
    - ISRC (opcional; si no hay, se asigna), UPC (si aplica).
    - Créditos: compositores, letristas, productores, intérpretes y rol.
@@ -57,10 +59,12 @@ presente para dar Allow, detente y pídeselo.
 3. Verifica que tengas **URLs públicas HTTPS** de audio y portada para
    `browser_upload`.
 
-> **Límite real:** `browser_upload` acepta archivos de **máximo 10 MB**. Un WAV
-> master casi siempre pesa más. Si el audio pesa más de 10 MB, **no intentes
-> subirlo con la tool**: pide al usuario que arrastre el WAV al campo de la página
-> y tú sigues con el resto. La portada normalmente sí cabe.
+> **`browser_upload` ya no tiene tope de 10 MB.** Con Chatmu Browser 0.1.6 o más reciente, la
+> extensión descarga el archivo y lo pasa a la página por partes, así que un WAV master grande
+> sube bien **si está en el almacenamiento de Chatmu** (`data.chatmu.io`, `*.chatmu.io` o R2). Si el
+> archivo está solo en el disco del usuario, primero hay que subirlo a Chatmu (Chatmu Desktop lo hace
+> solo; en la web, el usuario lo adjunta al chat y usas esa URL). Si la extensión es anterior, pide
+> al usuario que arrastre el WAV al campo y sigues con el resto.
 
 ### Perfil: autoservicio
 
@@ -71,7 +75,7 @@ El artista sube su propio release. Sigue el flujo tal cual; si el dashboard camb
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://www.gamma.media", "https://www.gamma.media", "https://www.gamma.media"]`
+1. `browser_allow_sites` con `["https://thegamma.com"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://www.gamma.media`.
 
@@ -100,9 +104,10 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 Onboarding.
 
 ### 5. Archivos
-1. Portada: `browser_upload` con la URL pública (≤10 MB).
-2. Audio: si pesa ≤10 MB, `browser_upload`; si no, pide al usuario que lo
-   arrastre manualmente y espera a que confirme.
+1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
+2. Audio: `browser_upload` con la URL pública del WAV en el almacenamiento de Chatmu (sin tope de 10 MB
+   desde Chatmu Browser 0.1.6). Si la extensión es anterior, pide al usuario que arrastre el WAV
+   manualmente y espera a que confirme.
 3. Espera a que termine el procesamiento (`browser_wait` con el texto de
    "uploaded"/"processing"/"complete").
 4. Si hay waveform/preview, verifica que el track correcto quedó asociado.
@@ -130,7 +135,7 @@ Onboarding.
 - Si hubo errores de metadata, explica en palabras simples y ofrece corregirlos.
 
 ## Requisitos de archivo
-Según spec
+Sin especificación verificada para esta plataforma: usa los valores del pre-flight y deja que el formulario valide.
 
 
 
@@ -140,7 +145,7 @@ Según spec
   está en un menú lateral.
 - **Error de metadata:** lee el mensaje exacto y corrige solo ese campo.
 - **Sesión expirada:** vuelve al paso 2.
-- **Audio >10 MB:** el usuario lo sube a mano; tú continúas.
+- **El WAV no sube:** confirma que la URL esté en el almacenamiento de Chatmu (`data.chatmu.io`, `*.chatmu.io` o R2) y que Chatmu Browser sea 0.1.6 o más reciente; si es anterior o el archivo solo está en el disco del usuario, que lo arrastre él al campo y tú continúas.
 - **Pago/checkout:** si hay que pagar, **detente** y deja que el usuario pague.
   Nunca ingreses tarjetas.
 

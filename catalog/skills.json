@@ -1,0 +1,6868 @@
+{
+ "skills": {
+  "chatmu-analytics": {
+   "description": {
+    "en": "Your streaming numbers, audience and cities, with a weekly briefing",
+    "es": "Tus números de streaming, audiencia y ciudades, con un resumen semanal"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-analytics.svg",
+   "priority": 3,
+   "title": {
+    "en": "Artist analytics",
+    "es": "Analítica del artista"
+   }
+  },
+  "chatmu-anr": {
+   "description": {
+    "en": "Scout emerging talent and analyze label rosters",
+    "es": "Encuentra talento emergente y analiza el roster de los sellos"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-anr.svg",
+   "priority": 500,
+   "title": {
+    "en": "A&R and talent scouting",
+    "es": "A&R y búsqueda de talento"
+   }
+  },
+  "chatmu-artist-report": {
+   "description": {
+    "en": "Weekly, monthly or release report with diagnostics and content plan",
+    "es": "Reporte semanal, mensual o de lanzamiento con diagnóstico y plan de contenido"
+   },
+   "featured": 5,
+   "group": "business",
+   "icon": "assets/icons/chatmu-artist-report.svg",
+   "priority": 1,
+   "title": {
+    "en": "Artist report",
+    "es": "Reporte del artista"
+   }
+  },
+  "chatmu-booking": {
+   "description": {
+    "en": "Find venues, get their contacts and write the booking email",
+    "es": "Busca venues, saca sus contactos y escribe el correo de booking"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-booking.svg",
+   "priority": 500,
+   "title": {
+    "en": "Show booking",
+    "es": "Booking de shows"
+   }
+  },
+  "chatmu-brand-partnerships": {
+   "description": {
+    "en": "Build the brand and sponsor pitch, and measure the activation",
+    "es": "Arma el pitch para marcas y patrocinadores, y mide la activación"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-brand-partnerships.svg",
+   "priority": 500,
+   "title": {
+    "en": "Brand partnerships",
+    "es": "Alianzas con marcas"
+   }
+  },
+  "chatmu-career-roadmap": {
+   "description": {
+    "en": "Set your horizon and pace, and build a phased career plan",
+    "es": "Define tu horizonte y ritmo, y arma un plan de carrera por fases"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-career-roadmap.svg",
+   "priority": 500,
+   "title": {
+    "en": "Career roadmap",
+    "es": "Plan de carrera"
+   }
+  },
+  "chatmu-content-strategy": {
+   "description": {
+    "en": "9:16 content strategy with hooks and weekly batches for your release",
+    "es": "Estrategia de contenido 9:16 con hooks y lotes semanales para tu lanzamiento"
+   },
+   "group": "promotion",
+   "icon": "assets/icons/chatmu-content-strategy.svg",
+   "priority": 500,
+   "title": {
+    "en": "Content strategy",
+    "es": "Estrategia de contenido"
+   }
+  },
+  "chatmu-contract-drafting": {
+   "description": {
+    "en": "Draft or review split sheets and producer, management or feature deals",
+    "es": "Redacta o revisa split sheets y contratos de productor, manager o feat"
+   },
+   "group": "legal",
+   "icon": "assets/icons/chatmu-contract-drafting.svg",
+   "priority": 500,
+   "title": {
+    "en": "Contract drafting",
+    "es": "Redacción de contratos"
+   }
+  },
+  "chatmu-contracts": {
+   "description": {
+    "en": "Split sheet, producer agreement and work-for-hire templates",
+    "es": "Plantillas de split sheet, contrato de productor y obra por encargo"
+   },
+   "group": "legal",
+   "icon": "assets/icons/chatmu-contracts.svg",
+   "priority": 500,
+   "title": {
+    "en": "Contract templates",
+    "es": "Plantillas de contratos"
+   }
+  },
+  "chatmu-dist-absolute-label-services": {
+   "country": "GB",
+   "description": {
+    "en": "Release your music on Absolute Label Services from your browser",
+    "es": "Sube tu música a Absolute Label Services desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/absolute-label-services.png",
+   "iconBg": "dark",
+   "priority": 500,
+   "title": {
+    "en": "Absolute Label Services",
+    "es": "Absolute Label Services"
+   }
+  },
+  "chatmu-dist-ada": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on ADA from your browser",
+    "es": "Sube tu música a ADA desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1100,
+   "title": {
+    "en": "ADA",
+    "es": "ADA"
+   }
+  },
+  "chatmu-dist-alamo": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Alamo Records from your browser",
+    "es": "Sube tu música a Alamo Records desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1100,
+   "title": {
+    "en": "Alamo Records",
+    "es": "Alamo Records"
+   }
+  },
+  "chatmu-dist-alter-k": {
+   "country": "FR",
+   "description": {
+    "en": "Release your music on Alter K from your browser",
+    "es": "Sube tu música a Alter K desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/alter-k.png",
+   "iconBg": "dark",
+   "priority": 500,
+   "title": {
+    "en": "Alter K",
+    "es": "Alter K"
+   }
+  },
+  "chatmu-dist-ampsuite": {
+   "description": {
+    "en": "Release your music on Ampsuite from your browser",
+    "es": "Sube tu música a Ampsuite desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Ampsuite",
+    "es": "Ampsuite"
+   }
+  },
+  "chatmu-dist-amuse": {
+   "country": "SE",
+   "description": {
+    "en": "Release your music on Amuse from your browser",
+    "es": "Sube tu música a Amuse desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/amuse.png",
+   "priority": 12,
+   "title": {
+    "en": "Amuse",
+    "es": "Amuse"
+   }
+  },
+  "chatmu-dist-armada-distribution": {
+   "country": "NL",
+   "description": {
+    "en": "Release your music on Armada Distribution from your browser",
+    "es": "Sube tu música a Armada Distribution desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/armada-distribution.svg",
+   "priority": 500,
+   "title": {
+    "en": "Armada Distribution",
+    "es": "Armada Distribution"
+   }
+  },
+  "chatmu-dist-audiomack": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Audiomack from your browser",
+    "es": "Sube tu música a Audiomack desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/audiomack.svg",
+   "priority": 100,
+   "title": {
+    "en": "Audiomack",
+    "es": "Audiomack"
+   }
+  },
+  "chatmu-dist-bandcamp": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Bandcamp from your browser",
+    "es": "Sube tu música a Bandcamp desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/bandcamp.svg",
+   "priority": 100,
+   "title": {
+    "en": "Bandcamp",
+    "es": "Bandcamp"
+   }
+  },
+  "chatmu-dist-beatport": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Beatport from your browser",
+    "es": "Sube tu música a Beatport desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/beatport.svg",
+   "priority": 100,
+   "title": {
+    "en": "Beatport",
+    "es": "Beatport"
+   }
+  },
+  "chatmu-dist-believe": {
+   "country": "FR",
+   "description": {
+    "en": "Release your music on Believe from your browser",
+    "es": "Sube tu música a Believe desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/believe.png",
+   "priority": 6,
+   "title": {
+    "en": "Believe",
+    "es": "Believe"
+   }
+  },
+  "chatmu-dist-black-hole-recordings": {
+   "country": "NL",
+   "description": {
+    "en": "Release your music on Black Hole Recordings from your browser",
+    "es": "Sube tu música a Black Hole Recordings desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/black-hole-recordings.png",
+   "iconBg": "dark",
+   "priority": 500,
+   "title": {
+    "en": "Black Hole Recordings",
+    "es": "Black Hole Recordings"
+   }
+  },
+  "chatmu-dist-bquate": {
+   "description": {
+    "en": "Release your music on Bquate Music from your browser",
+    "es": "Sube tu música a Bquate Music desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Bquate Music",
+    "es": "Bquate Music"
+   }
+  },
+  "chatmu-dist-cargo-records": {
+   "country": "GB",
+   "description": {
+    "en": "Release your music on Cargo Records UK from your browser",
+    "es": "Sube tu música a Cargo Records UK desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/cargo-records.png",
+   "priority": 500,
+   "title": {
+    "en": "Cargo Records UK",
+    "es": "Cargo Records UK"
+   }
+  },
+  "chatmu-dist-catapult": {
+   "description": {
+    "en": "Release your music on Catapult from your browser",
+    "es": "Sube tu música a Catapult desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/catapult.png",
+   "priority": 500,
+   "title": {
+    "en": "Catapult",
+    "es": "Catapult"
+   }
+  },
+  "chatmu-dist-cdbaby": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on CD Baby from your browser",
+    "es": "Sube tu música a CD Baby desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/cdbaby.svg",
+   "priority": 3,
+   "title": {
+    "en": "CD Baby",
+    "es": "CD Baby"
+   }
+  },
+  "chatmu-dist-cinq-music": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Cinq Music Group from your browser",
+    "es": "Sube tu música a Cinq Music Group desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/cinq-music.svg",
+   "priority": 100,
+   "title": {
+    "en": "Cinq Music Group",
+    "es": "Cinq Music Group"
+   }
+  },
+  "chatmu-dist-create-music-group": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Create Music Group from your browser",
+    "es": "Sube tu música a Create Music Group desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/create-music-group.svg",
+   "priority": 100,
+   "title": {
+    "en": "Create Music Group",
+    "es": "Create Music Group"
+   }
+  },
+  "chatmu-dist-digdis": {
+   "country": "DE",
+   "description": {
+    "en": "Release your music on dig dis! from your browser",
+    "es": "Sube tu música a dig dis! desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/digdis.png",
+   "priority": 500,
+   "title": {
+    "en": "dig dis!",
+    "es": "dig dis!"
+   }
+  },
+  "chatmu-dist-diskover": {
+   "description": {
+    "en": "Release your music on Diskover Co. from your browser",
+    "es": "Sube tu música a Diskover Co. desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/diskover.png",
+   "priority": 500,
+   "title": {
+    "en": "Diskover Co.",
+    "es": "Diskover Co."
+   }
+  },
+  "chatmu-dist-distrokid": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on DistroKid from your browser",
+    "es": "Sube tu música a DistroKid desde tu navegador"
+   },
+   "featured": 1,
+   "group": "distribution",
+   "icon": "assets/logos/distrokid.svg",
+   "priority": 1,
+   "title": {
+    "en": "DistroKid",
+    "es": "DistroKid"
+   }
+  },
+  "chatmu-dist-ditto": {
+   "country": "GB",
+   "description": {
+    "en": "Release your music on Ditto Music from your browser",
+    "es": "Sube tu música a Ditto Music desde tu navegador"
+   },
+   "featured": 2,
+   "group": "distribution",
+   "icon": "assets/logos/ditto.png",
+   "priority": 4,
+   "title": {
+    "en": "Ditto Music",
+    "es": "Ditto Music"
+   }
+  },
+  "chatmu-dist-downtown": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Downtown Artist & Label Services from your browser",
+    "es": "Sube tu música a Downtown Artist & Label Services desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/downtown.svg",
+   "iconBg": "dark",
+   "priority": 100,
+   "title": {
+    "en": "Downtown Artist & Label Services",
+    "es": "Downtown Artist & Label Services"
+   }
+  },
+  "chatmu-dist-dstro7": {
+   "description": {
+    "en": "Release your music on DSTRO7 from your browser",
+    "es": "Sube tu música a DSTRO7 desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/dstro7.png",
+   "priority": 500,
+   "title": {
+    "en": "DSTRO7",
+    "es": "DSTRO7"
+   }
+  },
+  "chatmu-dist-dvpper": {
+   "description": {
+    "en": "Release your music on Dvpper from your browser",
+    "es": "Sube tu música a Dvpper desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/dvpper.png",
+   "priority": 500,
+   "title": {
+    "en": "Dvpper",
+    "es": "Dvpper"
+   }
+  },
+  "chatmu-dist-empire": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on EMPIRE from your browser",
+    "es": "Sube tu música a EMPIRE desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/empire.png",
+   "priority": 9,
+   "title": {
+    "en": "EMPIRE",
+    "es": "EMPIRE"
+   }
+  },
+  "chatmu-dist-emubands": {
+   "country": "GB",
+   "description": {
+    "en": "Release your music on EmuBands from your browser",
+    "es": "Sube tu música a EmuBands desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/emubands.png",
+   "priority": 500,
+   "title": {
+    "en": "EmuBands",
+    "es": "EmuBands"
+   }
+  },
+  "chatmu-dist-emuzyka": {
+   "country": "PL",
+   "description": {
+    "en": "Release your music on e-Muzyka from your browser",
+    "es": "Sube tu música a e-Muzyka desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/emuzyka.png",
+   "priority": 500,
+   "title": {
+    "en": "e-Muzyka",
+    "es": "e-Muzyka"
+   }
+  },
+  "chatmu-dist-entertainment-factory": {
+   "description": {
+    "en": "Release your music on Entertainment Factory from your browser",
+    "es": "Sube tu música a Entertainment Factory desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Entertainment Factory",
+    "es": "Entertainment Factory"
+   }
+  },
+  "chatmu-dist-euphoria": {
+   "description": {
+    "en": "Release your music on Euphoria from your browser",
+    "es": "Sube tu música a Euphoria desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Euphoria",
+    "es": "Euphoria"
+   }
+  },
+  "chatmu-dist-ewway": {
+   "description": {
+    "en": "Release your music on EWWAY from your browser",
+    "es": "Sube tu música a EWWAY desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "EWWAY",
+    "es": "EWWAY"
+   }
+  },
+  "chatmu-dist-farolatino": {
+   "description": {
+    "en": "Release your music on FaroLatino from your browser",
+    "es": "Sube tu música a FaroLatino desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/farolatino.png",
+   "priority": 500,
+   "title": {
+    "en": "FaroLatino",
+    "es": "FaroLatino"
+   }
+  },
+  "chatmu-dist-feiyr": {
+   "country": "DE",
+   "description": {
+    "en": "Release your music on Feiyr from your browser",
+    "es": "Sube tu música a Feiyr desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/feiyr.png",
+   "priority": 500,
+   "title": {
+    "en": "Feiyr",
+    "es": "Feiyr"
+   }
+  },
+  "chatmu-dist-flipdistro": {
+   "description": {
+    "en": "Release your music on FlipDistro from your browser",
+    "es": "Sube tu música a FlipDistro desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/flipdistro.png",
+   "priority": 500,
+   "title": {
+    "en": "FlipDistro",
+    "es": "FlipDistro"
+   }
+  },
+  "chatmu-dist-fole-publishing": {
+   "description": {
+    "en": "Release your music on FOLE PUBLISHING from your browser",
+    "es": "Sube tu música a FOLE PUBLISHING desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/fole-publishing.png",
+   "priority": 500,
+   "title": {
+    "en": "FOLE PUBLISHING",
+    "es": "FOLE PUBLISHING"
+   }
+  },
+  "chatmu-dist-foundation": {
+   "description": {
+    "en": "Release your music on Foundation from your browser",
+    "es": "Sube tu música a Foundation desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Foundation",
+    "es": "Foundation"
+   }
+  },
+  "chatmu-dist-fresible": {
+   "description": {
+    "en": "Release your music on Fresible from your browser",
+    "es": "Sube tu música a Fresible desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/fresible.png",
+   "priority": 500,
+   "title": {
+    "en": "Fresible",
+    "es": "Fresible"
+   }
+  },
+  "chatmu-dist-fuga": {
+   "country": "NL",
+   "description": {
+    "en": "Release your music on FUGA from your browser",
+    "es": "Sube tu música a FUGA desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/fuga.svg",
+   "priority": 14,
+   "title": {
+    "en": "FUGA",
+    "es": "FUGA"
+   }
+  },
+  "chatmu-dist-g-y-r-o": {
+   "country": "AU",
+   "description": {
+    "en": "Release your music on G.Y.R.O. from your browser",
+    "es": "Sube tu música a G.Y.R.O. desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/g-y-r-o.png",
+   "priority": 500,
+   "title": {
+    "en": "G.Y.R.O.",
+    "es": "G.Y.R.O."
+   }
+  },
+  "chatmu-dist-gamma": {
+   "description": {
+    "en": "Release your music on Gamma from your browser",
+    "es": "Sube tu música a Gamma desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Gamma",
+    "es": "Gamma"
+   }
+  },
+  "chatmu-dist-golden-dynamic": {
+   "description": {
+    "en": "Release your music on Golden Dynamic from your browser",
+    "es": "Sube tu música a Golden Dynamic desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/golden-dynamic.png",
+   "priority": 500,
+   "title": {
+    "en": "Golden Dynamic",
+    "es": "Golden Dynamic"
+   }
+  },
+  "chatmu-dist-horusmusic": {
+   "country": "GB",
+   "description": {
+    "en": "Release your music on Horus Music from your browser",
+    "es": "Sube tu música a Horus Music desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Horus Music",
+    "es": "Horus Music"
+   }
+  },
+  "chatmu-dist-identity-music": {
+   "country": "GB",
+   "description": {
+    "en": "Release your music on Identity Music from your browser",
+    "es": "Sube tu música a Identity Music desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/identity-music.png",
+   "priority": 500,
+   "title": {
+    "en": "Identity Music",
+    "es": "Identity Music"
+   }
+  },
+  "chatmu-dist-idol": {
+   "country": "FR",
+   "description": {
+    "en": "Release your music on IDOL from your browser",
+    "es": "Sube tu música a IDOL desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "IDOL",
+    "es": "IDOL"
+   }
+  },
+  "chatmu-dist-igroove": {
+   "description": {
+    "en": "Release your music on iGroove from your browser",
+    "es": "Sube tu música a iGroove desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "iGroove",
+    "es": "iGroove"
+   }
+  },
+  "chatmu-dist-imusician": {
+   "country": "CH",
+   "description": {
+    "en": "Release your music on iMusician from your browser",
+    "es": "Sube tu música a iMusician desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/imusician.svg",
+   "priority": 500,
+   "title": {
+    "en": "iMusician",
+    "es": "iMusician"
+   }
+  },
+  "chatmu-dist-ingrooves": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Ingrooves from your browser",
+    "es": "Sube tu música a Ingrooves desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/ingrooves.png",
+   "priority": 100,
+   "title": {
+    "en": "Ingrooves",
+    "es": "Ingrooves"
+   }
+  },
+  "chatmu-dist-innercat": {
+   "description": {
+    "en": "Release your music on InnerCat Music Group from your browser",
+    "es": "Sube tu música a InnerCat Music Group desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/innercat.png",
+   "priority": 500,
+   "title": {
+    "en": "InnerCat Music Group",
+    "es": "InnerCat Music Group"
+   }
+  },
+  "chatmu-dist-interspace": {
+   "description": {
+    "en": "Release your music on InterSpace from your browser",
+    "es": "Sube tu música a InterSpace desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/interspace.png",
+   "priority": 500,
+   "title": {
+    "en": "InterSpace",
+    "es": "InterSpace"
+   }
+  },
+  "chatmu-dist-k7": {
+   "country": "DE",
+   "description": {
+    "en": "Release your music on !K7 Music from your browser",
+    "es": "Sube tu música a !K7 Music desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/k7.png",
+   "priority": 500,
+   "title": {
+    "en": "!K7 Music",
+    "es": "!K7 Music"
+   }
+  },
+  "chatmu-dist-kontor-new-media": {
+   "country": "DE",
+   "description": {
+    "en": "Release your music on Kontor New Media from your browser",
+    "es": "Sube tu música a Kontor New Media desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/kontor-new-media.png",
+   "priority": 500,
+   "title": {
+    "en": "Kontor New Media",
+    "es": "Kontor New Media"
+   }
+  },
+  "chatmu-dist-kudos": {
+   "country": "GB",
+   "description": {
+    "en": "Release your music on Kudos Records from your browser",
+    "es": "Sube tu música a Kudos Records desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/kudos.png",
+   "priority": 500,
+   "title": {
+    "en": "Kudos Records",
+    "es": "Kudos Records"
+   }
+  },
+  "chatmu-dist-label-engine": {
+   "country": "NL",
+   "description": {
+    "en": "Release your music on Label Engine from your browser",
+    "es": "Sube tu música a Label Engine desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/label-engine.svg",
+   "priority": 500,
+   "title": {
+    "en": "Label Engine",
+    "es": "Label Engine"
+   }
+  },
+  "chatmu-dist-labelworx": {
+   "description": {
+    "en": "Release your music on LabelWorx from your browser",
+    "es": "Sube tu música a LabelWorx desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/labelworx.png",
+   "priority": 500,
+   "title": {
+    "en": "LabelWorx",
+    "es": "LabelWorx"
+   }
+  },
+  "chatmu-dist-landr": {
+   "country": "CA",
+   "description": {
+    "en": "Release your music on LANDR from your browser",
+    "es": "Sube tu música a LANDR desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/landr.png",
+   "priority": 300,
+   "title": {
+    "en": "LANDR",
+    "es": "LANDR"
+   }
+  },
+  "chatmu-dist-metropolitan-groove-merchants": {
+   "country": "AU",
+   "description": {
+    "en": "Release your music on Metropolitan Groove Merchants from your browser",
+    "es": "Sube tu música a Metropolitan Groove Merchants desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Metropolitan Groove Merchants",
+    "es": "Metropolitan Groove Merchants"
+   }
+  },
+  "chatmu-dist-mogul": {
+   "description": {
+    "en": "Release your music on Mogul from your browser",
+    "es": "Sube tu música a Mogul desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/mogul.png",
+   "priority": 500,
+   "title": {
+    "en": "Mogul",
+    "es": "Mogul"
+   }
+  },
+  "chatmu-dist-musicadders": {
+   "description": {
+    "en": "Release your music on MUSICADDERS from your browser",
+    "es": "Sube tu música a MUSICADDERS desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/musicadders.png",
+   "priority": 500,
+   "title": {
+    "en": "MUSICADDERS",
+    "es": "MUSICADDERS"
+   }
+  },
+  "chatmu-dist-news-nv": {
+   "description": {
+    "en": "Release your music on NEWS NV from your browser",
+    "es": "Sube tu música a NEWS NV desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "NEWS NV",
+    "es": "NEWS NV"
+   }
+  },
+  "chatmu-dist-onerpm": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on ONErpm from your browser",
+    "es": "Sube tu música a ONErpm desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/onerpm.png",
+   "priority": 5,
+   "title": {
+    "en": "ONErpm",
+    "es": "ONErpm"
+   }
+  },
+  "chatmu-dist-pias": {
+   "country": "BE",
+   "description": {
+    "en": "Release your music on [PIAS] from your browser",
+    "es": "Sube tu música a [PIAS] desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/pias.svg",
+   "priority": 500,
+   "title": {
+    "en": "[PIAS]",
+    "es": "[PIAS]"
+   }
+  },
+  "chatmu-dist-pirames": {
+   "description": {
+    "en": "Release your music on Pirames International from your browser",
+    "es": "Sube tu música a Pirames International desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Pirames International",
+    "es": "Pirames International"
+   }
+  },
+  "chatmu-dist-precise-digital": {
+   "country": "GB",
+   "description": {
+    "en": "Release your music on Precise Digital from your browser",
+    "es": "Sube tu música a Precise Digital desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Precise Digital",
+    "es": "Precise Digital"
+   }
+  },
+  "chatmu-dist-proton": {
+   "description": {
+    "en": "Release your music on Proton Radio from your browser",
+    "es": "Sube tu música a Proton Radio desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/proton.png",
+   "priority": 500,
+   "title": {
+    "en": "Proton Radio",
+    "es": "Proton Radio"
+   }
+  },
+  "chatmu-dist-random-sounds": {
+   "description": {
+    "en": "Release your music on Random Sounds from your browser",
+    "es": "Sube tu música a Random Sounds desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/random-sounds.png",
+   "priority": 500,
+   "title": {
+    "en": "Random Sounds",
+    "es": "Random Sounds"
+   }
+  },
+  "chatmu-dist-rebeat": {
+   "country": "DE",
+   "description": {
+    "en": "Release your music on Rebeat Digital from your browser",
+    "es": "Sube tu música a Rebeat Digital desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/rebeat.png",
+   "priority": 500,
+   "title": {
+    "en": "Rebeat Digital",
+    "es": "Rebeat Digital"
+   }
+  },
+  "chatmu-dist-recordjet": {
+   "country": "DE",
+   "description": {
+    "en": "Release your music on recordJet from your browser",
+    "es": "Sube tu música a recordJet desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/recordjet.png",
+   "priority": 500,
+   "title": {
+    "en": "recordJet",
+    "es": "recordJet"
+   }
+  },
+  "chatmu-dist-recordunion": {
+   "country": "SE",
+   "description": {
+    "en": "Release your music on Record Union from your browser",
+    "es": "Sube tu música a Record Union desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/recordunion.png",
+   "priority": 500,
+   "title": {
+    "en": "Record Union",
+    "es": "Record Union"
+   }
+  },
+  "chatmu-dist-redeye": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Redeye Worldwide from your browser",
+    "es": "Sube tu música a Redeye Worldwide desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/redeye.png",
+   "priority": 100,
+   "title": {
+    "en": "Redeye Worldwide",
+    "es": "Redeye Worldwide"
+   }
+  },
+  "chatmu-dist-republic-of-music": {
+   "country": "GB",
+   "description": {
+    "en": "Release your music on Republic of Music from your browser",
+    "es": "Sube tu música a Republic of Music desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/republic-of-music.png",
+   "priority": 500,
+   "title": {
+    "en": "Republic of Music",
+    "es": "Republic of Music"
+   }
+  },
+  "chatmu-dist-revelator": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Revelator from your browser",
+    "es": "Sube tu música a Revelator desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "priority": 100,
+   "title": {
+    "en": "Revelator",
+    "es": "Revelator"
+   }
+  },
+  "chatmu-dist-revelator-alta-release": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "priority": 100,
+   "title": {
+    "en": "Revelator: new release",
+    "es": "Revelator: alta de release"
+   }
+  },
+  "chatmu-dist-revelator-distribucion": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "priority": 100,
+   "title": {
+    "en": "Revelator: distribute",
+    "es": "Revelator: distribuir"
+   }
+  },
+  "chatmu-dist-revelator-fechas": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "priority": 100,
+   "title": {
+    "en": "Revelator: dates and territories",
+    "es": "Revelator: fechas y territorios"
+   }
+  },
+  "chatmu-dist-revelator-impersonate": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "priority": 100,
+   "title": {
+    "en": "Revelator: act as a client",
+    "es": "Revelator: entrar como cliente"
+   }
+  },
+  "chatmu-dist-revelator-mapa": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "priority": 100,
+   "title": {
+    "en": "Revelator: console map",
+    "es": "Revelator: mapa de la consola"
+   }
+  },
+  "chatmu-dist-revelator-metadatos": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "priority": 100,
+   "title": {
+    "en": "Revelator: fix metadata",
+    "es": "Revelator: corregir metadatos"
+   }
+  },
+  "chatmu-dist-revelator-migracion": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "priority": 100,
+   "title": {
+    "en": "Revelator: migrate catalog",
+    "es": "Revelator: migrar catálogo"
+   }
+  },
+  "chatmu-dist-revelator-takedown": {
+   "country": "US",
+   "group": "distribution",
+   "icon": "assets/logos/revelator.svg",
+   "iconBg": "dark",
+   "priority": 100,
+   "title": {
+    "en": "Revelator: takedown and close",
+    "es": "Revelator: takedown y cierre"
+   }
+  },
+  "chatmu-dist-rock-mobile": {
+   "description": {
+    "en": "Release your music on Rock Mobile from your browser",
+    "es": "Sube tu música a Rock Mobile desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/rock-mobile.png",
+   "priority": 500,
+   "title": {
+    "en": "Rock Mobile",
+    "es": "Rock Mobile"
+   }
+  },
+  "chatmu-dist-rocnation-distribution": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on ROC Nation Distribution from your browser",
+    "es": "Sube tu música a ROC Nation Distribution desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/rocnation-distribution.png",
+   "priority": 100,
+   "title": {
+    "en": "ROC Nation Distribution",
+    "es": "ROC Nation Distribution"
+   }
+  },
+  "chatmu-dist-routenote": {
+   "country": "GB",
+   "description": {
+    "en": "Release your music on RouteNote from your browser",
+    "es": "Sube tu música a RouteNote desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/routenote.png",
+   "priority": 13,
+   "title": {
+    "en": "RouteNote",
+    "es": "RouteNote"
+   }
+  },
+  "chatmu-dist-secretly-distribution": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Secretly Distribution from your browser",
+    "es": "Sube tu música a Secretly Distribution desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/secretly-distribution.png",
+   "priority": 100,
+   "title": {
+    "en": "Secretly Distribution",
+    "es": "Secretly Distribution"
+   }
+  },
+  "chatmu-dist-songtradr": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Songtradr from your browser",
+    "es": "Sube tu música a Songtradr desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/songtradr.png",
+   "priority": 100,
+   "title": {
+    "en": "Songtradr",
+    "es": "Songtradr"
+   }
+  },
+  "chatmu-dist-soulspazm": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Soulspazm from your browser",
+    "es": "Sube tu música a Soulspazm desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/soulspazm.png",
+   "priority": 100,
+   "title": {
+    "en": "Soulspazm",
+    "es": "Soulspazm"
+   }
+  },
+  "chatmu-dist-soundcloud-for-artists": {
+   "description": {
+    "en": "Release your music on SoundCloud for Artists from your browser",
+    "es": "Sube tu música a SoundCloud for Artists desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/soundcloud-for-artists.svg",
+   "priority": 500,
+   "title": {
+    "en": "SoundCloud for Artists",
+    "es": "SoundCloud for Artists"
+   }
+  },
+  "chatmu-dist-soundon": {
+   "description": {
+    "en": "Release your music on SoundOn from your browser",
+    "es": "Sube tu música a SoundOn desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/soundon.png",
+   "priority": 500,
+   "title": {
+    "en": "SoundOn",
+    "es": "SoundOn"
+   }
+  },
+  "chatmu-dist-soundrop": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Soundrop from your browser",
+    "es": "Sube tu música a Soundrop desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1100,
+   "title": {
+    "en": "Soundrop",
+    "es": "Soundrop"
+   }
+  },
+  "chatmu-dist-stem": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Stem from your browser",
+    "es": "Sube tu música a Stem desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1015,
+   "title": {
+    "en": "Stem",
+    "es": "Stem"
+   }
+  },
+  "chatmu-dist-symphonic": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Symphonic Distribution from your browser",
+    "es": "Sube tu música a Symphonic Distribution desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/symphonic.svg",
+   "priority": 10,
+   "title": {
+    "en": "Symphonic Distribution",
+    "es": "Symphonic Distribution"
+   }
+  },
+  "chatmu-dist-syntax-creative": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Syntax Creative from your browser",
+    "es": "Sube tu música a Syntax Creative desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1100,
+   "title": {
+    "en": "Syntax Creative",
+    "es": "Syntax Creative"
+   }
+  },
+  "chatmu-dist-taihe": {
+   "country": "CN",
+   "description": {
+    "en": "Release your music on Taihe Music Group from your browser",
+    "es": "Sube tu música a Taihe Music Group desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/taihe.png",
+   "priority": 500,
+   "title": {
+    "en": "Taihe Music Group",
+    "es": "Taihe Music Group"
+   }
+  },
+  "chatmu-dist-takwene": {
+   "description": {
+    "en": "Release your music on TAKWENE from your browser",
+    "es": "Sube tu música a TAKWENE desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/takwene.png",
+   "priority": 500,
+   "title": {
+    "en": "TAKWENE",
+    "es": "TAKWENE"
+   }
+  },
+  "chatmu-dist-the-orchard": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on The Orchard from your browser",
+    "es": "Sube tu música a The Orchard desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/the-orchard.svg",
+   "priority": 7,
+   "title": {
+    "en": "The Orchard",
+    "es": "The Orchard"
+   }
+  },
+  "chatmu-dist-toolost": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Too Lost from your browser",
+    "es": "Sube tu música a Too Lost desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1100,
+   "title": {
+    "en": "Too Lost",
+    "es": "Too Lost"
+   }
+  },
+  "chatmu-dist-tunecore": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on TuneCore from your browser",
+    "es": "Sube tu música a TuneCore desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/tunecore.svg",
+   "priority": 2,
+   "title": {
+    "en": "TuneCore",
+    "es": "TuneCore"
+   }
+  },
+  "chatmu-dist-tunecore-japan": {
+   "country": "JP",
+   "description": {
+    "en": "Release your music on TuneCore Japan from your browser",
+    "es": "Sube tu música a TuneCore Japan desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/tunecore-japan.png",
+   "priority": 500,
+   "title": {
+    "en": "TuneCore Japan",
+    "es": "TuneCore Japan"
+   }
+  },
+  "chatmu-dist-unitedmasters": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on UnitedMasters from your browser",
+    "es": "Sube tu música a UnitedMasters desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/unitedmasters.svg",
+   "priority": 8,
+   "title": {
+    "en": "UnitedMasters",
+    "es": "UnitedMasters"
+   }
+  },
+  "chatmu-dist-venice-music": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Venice Music from your browser",
+    "es": "Sube tu música a Venice Music desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/venice-music.png",
+   "priority": 100,
+   "title": {
+    "en": "Venice Music",
+    "es": "Venice Music"
+   }
+  },
+  "chatmu-dist-vieent": {
+   "description": {
+    "en": "Release your music on VIEENT from your browser",
+    "es": "Sube tu música a VIEENT desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/vieent.png",
+   "priority": 500,
+   "title": {
+    "en": "VIEENT",
+    "es": "VIEENT"
+   }
+  },
+  "chatmu-dist-virgin-music": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Virgin Music Group from your browser",
+    "es": "Sube tu música a Virgin Music Group desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/virgin-music.svg",
+   "priority": 11,
+   "title": {
+    "en": "Virgin Music Group",
+    "es": "Virgin Music Group"
+   }
+  },
+  "chatmu-dist-vydia": {
+   "country": "US",
+   "description": {
+    "en": "Release your music on Vydia from your browser",
+    "es": "Sube tu música a Vydia desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1016,
+   "title": {
+    "en": "Vydia",
+    "es": "Vydia"
+   }
+  },
+  "chatmu-dist-watary": {
+   "description": {
+    "en": "Release your music on Watary from your browser",
+    "es": "Sube tu música a Watary desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Watary",
+    "es": "Watary"
+   }
+  },
+  "chatmu-dist-wide-awake-music": {
+   "description": {
+    "en": "Release your music on Wide Awake Music from your browser",
+    "es": "Sube tu música a Wide Awake Music desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Wide Awake Music",
+    "es": "Wide Awake Music"
+   }
+  },
+  "chatmu-dist-wiseband": {
+   "description": {
+    "en": "Release your music on Wiseband from your browser",
+    "es": "Sube tu música a Wiseband desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/wiseband.png",
+   "priority": 500,
+   "title": {
+    "en": "Wiseband",
+    "es": "Wiseband"
+   }
+  },
+  "chatmu-dist-xelon": {
+   "country": "AU",
+   "description": {
+    "en": "Release your music on Xelon Digital from your browser",
+    "es": "Sube tu música a Xelon Digital desde tu navegador"
+   },
+   "group": "distribution",
+   "priority": 1500,
+   "title": {
+    "en": "Xelon Digital",
+    "es": "Xelon Digital"
+   }
+  },
+  "chatmu-dist-zebralution": {
+   "country": "DE",
+   "description": {
+    "en": "Release your music on ZEBRALUTION from your browser",
+    "es": "Sube tu música a ZEBRALUTION desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/zebralution.svg",
+   "priority": 500,
+   "title": {
+    "en": "ZEBRALUTION",
+    "es": "ZEBRALUTION"
+   }
+  },
+  "chatmu-dist-zvonko": {
+   "description": {
+    "en": "Release your music on ZVONKO digital from your browser",
+    "es": "Sube tu música a ZVONKO digital desde tu navegador"
+   },
+   "group": "distribution",
+   "icon": "assets/logos/zvonko.svg",
+   "priority": 500,
+   "title": {
+    "en": "ZVONKO digital",
+    "es": "ZVONKO digital"
+   }
+  },
+  "chatmu-distribution": {
+   "description": {
+    "en": "Get your music onto Spotify, Apple Music and other stores",
+    "es": "Lleva tu música a Spotify, Apple Music y demás tiendas digitales"
+   },
+   "group": "release",
+   "icon": "assets/icons/chatmu-distribution.svg",
+   "priority": 2,
+   "title": {
+    "en": "Digital distribution",
+    "es": "Distribución digital"
+   }
+  },
+  "chatmu-emerging-artist": {
+   "description": {
+    "en": "6-month method to take a new artist to their first 1,000 listeners",
+    "es": "Método de 6 meses para llevar a un artista nuevo a sus primeros 1,000 oyentes"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-emerging-artist.svg",
+   "priority": 500,
+   "title": {
+    "en": "Launch a new artist",
+    "es": "Lanzar a un artista nuevo"
+   }
+  },
+  "chatmu-fan-dna": {
+   "description": {
+    "en": "Who your fans are, where they live and what makes them listen and buy",
+    "es": "Quiénes son tus fans, dónde están y qué los mueve a escuchar y comprar"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-fan-dna.svg",
+   "priority": 4,
+   "title": {
+    "en": "Fan DNA",
+    "es": "ADN de tus fans"
+   }
+  },
+  "chatmu-flow-capture": {
+   "description": {
+    "en": "Save a flow you just did in your browser so it can be repeated later",
+    "es": "Guarda un trámite que acabas de hacer en tu navegador para repetirlo después"
+   },
+   "group": "release",
+   "icon": "assets/icons/chatmu-flow-capture.svg",
+   "priority": 500,
+   "title": {
+    "en": "Capture a flow",
+    "es": "Capturar un flujo"
+   }
+  },
+  "chatmu-label-roster": {
+   "description": {
+    "en": "Analyze a label's roster, signings and signing signals",
+    "es": "Analiza el roster de un sello, sus fichajes y las señales para firmar"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-label-roster.svg",
+   "priority": 500,
+   "title": {
+    "en": "Label rosters",
+    "es": "Roster de sellos"
+   }
+  },
+  "chatmu-legal-cesion-vs-licencia": {
+   "description": {
+    "en": "Assignment vs license of your rights, and which one suits you",
+    "es": "Diferencia entre ceder y licenciar tus derechos, y qué te conviene"
+   },
+   "group": "legal",
+   "icon": "assets/icons/chatmu-legal-cesion-vs-licencia.svg",
+   "priority": 500,
+   "title": {
+    "en": "Assignment or license",
+    "es": "Cesión o licencia"
+   }
+  },
+  "chatmu-legal-dmca-takedown": {
+   "description": {
+    "en": "Take down an unauthorized use of your music with a DMCA notice",
+    "es": "Baja un uso no autorizado de tu música con un aviso DMCA"
+   },
+   "group": "legal",
+   "icon": "assets/icons/chatmu-legal-dmca-takedown.svg",
+   "priority": 500,
+   "title": {
+    "en": "DMCA notice",
+    "es": "Aviso DMCA"
+   }
+  },
+  "chatmu-legal-licencia-exclusiva-vs-no-exclusiva": {
+   "description": {
+    "en": "When to grant an exclusive license and when not to",
+    "es": "Cuándo dar una licencia exclusiva y cuándo no"
+   },
+   "group": "legal",
+   "icon": "assets/icons/chatmu-legal-licencia-exclusiva-vs-no-exclusiva.svg",
+   "priority": 500,
+   "title": {
+    "en": "Exclusive or nonexclusive license",
+    "es": "Licencia exclusiva o no"
+   }
+  },
+  "chatmu-legal-mapa-de-contratos": {
+   "description": {
+    "en": "Which contract you need at each stage of your career",
+    "es": "Qué contrato necesitas en cada etapa de tu carrera"
+   },
+   "group": "legal",
+   "icon": "assets/icons/chatmu-legal-mapa-de-contratos.svg",
+   "priority": 500,
+   "title": {
+    "en": "Contract map",
+    "es": "Mapa de contratos"
+   }
+  },
+  "chatmu-legal-reversion-y-terminacion": {
+   "description": {
+    "en": "Get your rights back: reversion and contract termination",
+    "es": "Recupera tus derechos: reversión y terminación de contratos"
+   },
+   "group": "legal",
+   "icon": "assets/icons/chatmu-legal-reversion-y-terminacion.svg",
+   "priority": 500,
+   "title": {
+    "en": "Get your rights back",
+    "es": "Recuperar tus derechos"
+   }
+  },
+  "chatmu-legal-split-sheet-reglas": {
+   "description": {
+    "en": "Rules for splitting authorship in a split sheet",
+    "es": "Reglas para repartir la autoría en una split sheet"
+   },
+   "group": "legal",
+   "icon": "assets/icons/chatmu-legal-split-sheet-reglas.svg",
+   "priority": 500,
+   "title": {
+    "en": "Split sheet",
+    "es": "Split sheet"
+   }
+  },
+  "chatmu-manager": {
+   "description": {
+    "en": "Your manager: artist briefing, press kit and strategy",
+    "es": "Tu manager: briefing del artista, press kit y estrategia"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-manager.svg",
+   "priority": 2,
+   "title": {
+    "en": "Artist manager",
+    "es": "Manager del artista"
+   }
+  },
+  "chatmu-market-research": {
+   "description": {
+    "en": "Market research by genre, city and competition",
+    "es": "Investigación de mercado por género, ciudad y competencia"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-market-research.svg",
+   "priority": 5,
+   "title": {
+    "en": "Market research",
+    "es": "Investigación de mercado"
+   }
+  },
+  "chatmu-master-chain": {
+   "description": {
+    "en": "Build the mastering chain on Ableton's Master to your LUFS target",
+    "es": "Arma la cadena de masterización en el Master de Ableton hasta tu LUFS objetivo"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-master-chain.svg",
+   "priority": 500,
+   "title": {
+    "en": "Mastering chain",
+    "es": "Cadena de masterización"
+   }
+  },
+  "chatmu-master-check": {
+   "description": {
+    "en": "Check whether your master is ready to release: LUFS, peaks and defects",
+    "es": "Revisa si tu máster está listo para distribuir: LUFS, picos y defectos"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-master-check.svg",
+   "priority": 2,
+   "title": {
+    "en": "Master check",
+    "es": "Revisar el máster"
+   }
+  },
+  "chatmu-merch": {
+   "description": {
+    "en": "Design your merch line, model margins and run tour sales",
+    "es": "Diseña tu línea de merch, calcula márgenes y organiza la venta en gira"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-merch.svg",
+   "priority": 500,
+   "title": {
+    "en": "Merch",
+    "es": "Merch"
+   }
+  },
+  "chatmu-mix-by-genre": {
+   "description": {
+    "en": "Balance the mix to its genre's conventions",
+    "es": "Balancea la mezcla según las reglas de su género"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-mix-by-genre.svg",
+   "priority": 500,
+   "title": {
+    "en": "Mix by genre",
+    "es": "Mezcla por género"
+   }
+  },
+  "chatmu-mix-compression": {
+   "description": {
+    "en": "Compress vocals, drums and buses like an engineer",
+    "es": "Comprime voces, batería y buses como un ingeniero"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-mix-compression.svg",
+   "priority": 500,
+   "title": {
+    "en": "Compression",
+    "es": "Compresión"
+   }
+  },
+  "chatmu-mix-effects": {
+   "description": {
+    "en": "Reverb, delay, saturation and filters with intent",
+    "es": "Reverb, delay, saturación y filtros con intención"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-mix-effects.svg",
+   "priority": 500,
+   "title": {
+    "en": "Mix effects",
+    "es": "Efectos de mezcla"
+   }
+  },
+  "chatmu-mix-eq": {
+   "description": {
+    "en": "EQ tracks, buses and the mix: cut before you boost",
+    "es": "Ecualiza pistas, buses y la mezcla: corta lo que sobra antes de subir"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-mix-eq.svg",
+   "priority": 500,
+   "title": {
+    "en": "EQ",
+    "es": "Ecualización"
+   }
+  },
+  "chatmu-mixing-progressive": {
+   "description": {
+    "en": "Mix a session by families, from small to large",
+    "es": "Mezcla una sesión por familias, de lo pequeño a lo grande"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-mixing-progressive.svg",
+   "priority": 500,
+   "title": {
+    "en": "Mix step by step",
+    "es": "Mezcla paso a paso"
+   }
+  },
+  "chatmu-mlc-audit": {
+   "description": {
+    "en": "Match your catalog against The MLC and find unregistered works",
+    "es": "Cruza tu catálogo con The MLC y encuentra obras sin registrar"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/the-mlc.png",
+   "priority": 3,
+   "title": {
+    "en": "The MLC audit",
+    "es": "Auditoría en The MLC"
+   }
+  },
+  "chatmu-music-browser": {
+   "description": {
+    "en": "Pick the right platform to distribute, register or collect",
+    "es": "Elige qué plataforma usar para distribuir, registrar o cobrar"
+   },
+   "group": "release",
+   "icon": "assets/icons/chatmu-music-browser.svg",
+   "priority": 500,
+   "title": {
+    "en": "Pick the right platform",
+    "es": "Elegir la plataforma correcta"
+   }
+  },
+  "chatmu-music-supervision": {
+   "description": {
+    "en": "Answer music-supervision briefs and handle clearances",
+    "es": "Responde briefs de supervisión musical y prepara las licencias"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-music-supervision.svg",
+   "priority": 500,
+   "title": {
+    "en": "Music supervision",
+    "es": "Supervisión musical"
+   }
+  },
+  "chatmu-onboarding": {
+   "description": {
+    "en": "Set up Chatmu and connect your artist profile",
+    "es": "Configura Chatmu y conecta el perfil de tu artista"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-onboarding.svg",
+   "priority": 500,
+   "title": {
+    "en": "Getting started",
+    "es": "Primeros pasos"
+   }
+  },
+  "chatmu-playlist-pitching": {
+   "description": {
+    "en": "Find curators and pitch editorial and independent playlists",
+    "es": "Encuentra curadores y manda tu canción a playlists editoriales e independientes"
+   },
+   "group": "promotion",
+   "icon": "assets/icons/chatmu-playlist-pitching.svg",
+   "priority": 500,
+   "title": {
+    "en": "Playlist pitching",
+    "es": "Pitch a playlists"
+   }
+  },
+  "chatmu-pr-presskit": {
+   "description": {
+    "en": "Build your press kit and pitch press, radio and podcasts",
+    "es": "Arma tu press kit y manda tu música a prensa, radio y podcasts"
+   },
+   "group": "promotion",
+   "icon": "assets/icons/chatmu-pr-presskit.svg",
+   "priority": 500,
+   "title": {
+    "en": "Press and press kit",
+    "es": "Prensa y press kit"
+   }
+  },
+  "chatmu-pro-aacimh": {
+   "country": "HN",
+   "description": {
+    "en": "Register your works with AACIMH to collect your royalties",
+    "es": "Registra tus obras en AACIMH para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/aacimh.png",
+   "priority": 300,
+   "title": {
+    "en": "AACIMH",
+    "es": "AACIMH"
+   }
+  },
+  "chatmu-pro-abramus": {
+   "country": "BR",
+   "description": {
+    "en": "Register your works with ABRAMUS to collect your royalties",
+    "es": "Registra tus obras en ABRAMUS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/abramus.png",
+   "priority": 12,
+   "title": {
+    "en": "ABRAMUS",
+    "es": "ABRAMUS"
+   }
+  },
+  "chatmu-pro-acam": {
+   "country": "CR",
+   "description": {
+    "en": "Register your works with ACAM to collect your royalties",
+    "es": "Registra tus obras en ACAM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/acam.svg",
+   "priority": 300,
+   "title": {
+    "en": "ACAM",
+    "es": "ACAM"
+   }
+  },
+  "chatmu-pro-accs": {
+   "country": "TT",
+   "description": {
+    "en": "Register your works with ACCS to collect your royalties",
+    "es": "Registra tus obras en ACCS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "ACCS",
+    "es": "ACCS"
+   }
+  },
+  "chatmu-pro-acdam": {
+   "country": "CU",
+   "description": {
+    "en": "Register your works with ACDAM to collect your royalties",
+    "es": "Registra tus obras en ACDAM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "ACDAM",
+    "es": "ACDAM"
+   }
+  },
+  "chatmu-pro-acum": {
+   "country": "IL",
+   "description": {
+    "en": "Register your works with ACUM to collect your royalties",
+    "es": "Registra tus obras en ACUM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/acum.png",
+   "priority": 500,
+   "title": {
+    "en": "ACUM",
+    "es": "ACUM"
+   }
+  },
+  "chatmu-pro-adagp": {
+   "country": "FR",
+   "description": {
+    "en": "Register your works with ADAGP to collect your royalties",
+    "es": "Registra tus obras en ADAGP para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/adagp.svg",
+   "priority": 500,
+   "title": {
+    "en": "ADAGP",
+    "es": "ADAGP"
+   }
+  },
+  "chatmu-pro-adami": {
+   "country": "FR",
+   "description": {
+    "en": "Register your works with ADAMI to collect your royalties",
+    "es": "Registra tus obras en ADAMI para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/adami.svg",
+   "priority": 500,
+   "title": {
+    "en": "ADAMI",
+    "es": "ADAMI"
+   }
+  },
+  "chatmu-pro-aei-guatemala": {
+   "country": "GT",
+   "description": {
+    "en": "Register your works with AEI Guatemala to collect your royalties",
+    "es": "Registra tus obras en AEI Guatemala para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "AEI Guatemala",
+    "es": "AEI Guatemala"
+   }
+  },
+  "chatmu-pro-aepi": {
+   "country": "GR",
+   "description": {
+    "en": "Register your works with AEPI to collect your royalties",
+    "es": "Registra tus obras en AEPI para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "AEPI",
+    "es": "AEPI"
+   }
+  },
+  "chatmu-pro-agadu": {
+   "country": "UY",
+   "description": {
+    "en": "Register your works with AGADU to collect your royalties",
+    "es": "Registra tus obras en AGADU para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/agadu.svg",
+   "priority": 300,
+   "title": {
+    "en": "AGADU",
+    "es": "AGADU"
+   }
+  },
+  "chatmu-pro-aipa": {
+   "country": "SI",
+   "description": {
+    "en": "Register your works with AIPA to collect your royalties",
+    "es": "Registra tus obras en AIPA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/aipa.png",
+   "priority": 500,
+   "title": {
+    "en": "AIPA",
+    "es": "AIPA"
+   }
+  },
+  "chatmu-pro-akka-laa": {
+   "country": "LV",
+   "description": {
+    "en": "Register your works with AKKA-LAA to collect your royalties",
+    "es": "Registra tus obras en AKKA-LAA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "AKKA-LAA",
+    "es": "AKKA-LAA"
+   }
+  },
+  "chatmu-pro-akm": {
+   "country": "AT",
+   "description": {
+    "en": "Register your works with AKM to collect your royalties",
+    "es": "Registra tus obras en AKM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/akm.png",
+   "priority": 500,
+   "title": {
+    "en": "AKM",
+    "es": "AKM"
+   }
+  },
+  "chatmu-pro-albautor": {
+   "country": "AL",
+   "description": {
+    "en": "Register your works with ALBAUTOR to collect your royalties",
+    "es": "Registra tus obras en ALBAUTOR para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "ALBAUTOR",
+    "es": "ALBAUTOR"
+   }
+  },
+  "chatmu-pro-alcs": {
+   "country": "GB",
+   "description": {
+    "en": "Register your works with ALCS to collect your royalties",
+    "es": "Registra tus obras en ALCS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/alcs.png",
+   "priority": 500,
+   "title": {
+    "en": "ALCS",
+    "es": "ALCS"
+   }
+  },
+  "chatmu-pro-amar": {
+   "country": "BR",
+   "description": {
+    "en": "Register your works with AMAR to collect your royalties",
+    "es": "Registra tus obras en AMAR para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "AMAR",
+    "es": "AMAR"
+   }
+  },
+  "chatmu-pro-amra": {
+   "country": "US",
+   "description": {
+    "en": "Register your works with AMRA to collect your royalties",
+    "es": "Registra tus obras en AMRA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1100,
+   "title": {
+    "en": "AMRA",
+    "es": "AMRA"
+   }
+  },
+  "chatmu-pro-amus": {
+   "country": "BA",
+   "description": {
+    "en": "Register your works with AMUS to collect your royalties",
+    "es": "Registra tus obras en AMUS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "AMUS",
+    "es": "AMUS"
+   }
+  },
+  "chatmu-pro-anco": {
+   "country": "MD",
+   "description": {
+    "en": "Register your works with ANCO to collect your royalties",
+    "es": "Registra tus obras en ANCO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "ANCO",
+    "es": "ANCO"
+   }
+  },
+  "chatmu-pro-apa": {
+   "country": "PY",
+   "description": {
+    "en": "Register your works with APA to collect your royalties",
+    "es": "Registra tus obras en APA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "APA",
+    "es": "APA"
+   }
+  },
+  "chatmu-pro-apdayc": {
+   "country": "PE",
+   "description": {
+    "en": "Register your works with APDAYC to collect your royalties",
+    "es": "Registra tus obras en APDAYC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/apdayc.png",
+   "priority": 10,
+   "title": {
+    "en": "APDAYC",
+    "es": "APDAYC"
+   }
+  },
+  "chatmu-pro-apg-japan": {
+   "country": "JP",
+   "description": {
+    "en": "Register your works with APG-Japan to collect your royalties",
+    "es": "Registra tus obras en APG-Japan para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "APG-Japan",
+    "es": "APG-Japan"
+   }
+  },
+  "chatmu-pro-apra": {
+   "country": "AU",
+   "description": {
+    "en": "Register your works with APRA AMCOS to collect your royalties",
+    "es": "Registra tus obras en APRA AMCOS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/apra.png",
+   "priority": 18,
+   "title": {
+    "en": "APRA AMCOS",
+    "es": "APRA AMCOS"
+   }
+  },
+  "chatmu-pro-apsav": {
+   "country": "PE",
+   "description": {
+    "en": "Register your works with APSAV to collect your royalties",
+    "es": "Registra tus obras en APSAV para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "APSAV",
+    "es": "APSAV"
+   }
+  },
+  "chatmu-pro-argentores": {
+   "country": "AR",
+   "description": {
+    "en": "Register your works with ARGENTORES to collect your royalties",
+    "es": "Registra tus obras en ARGENTORES para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/argentores.png",
+   "priority": 300,
+   "title": {
+    "en": "ARGENTORES",
+    "es": "ARGENTORES"
+   }
+  },
+  "chatmu-pro-armauthor": {
+   "country": "AM",
+   "description": {
+    "en": "Register your works with ARMAUTHOR NGO to collect your royalties",
+    "es": "Registra tus obras en ARMAUTHOR NGO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/armauthor.png",
+   "priority": 500,
+   "title": {
+    "en": "ARMAUTHOR NGO",
+    "es": "ARMAUTHOR NGO"
+   }
+  },
+  "chatmu-pro-ars": {
+   "country": "US",
+   "description": {
+    "en": "Register your works with ARS (Artists Rights Society) to collect your royalties",
+    "es": "Registra tus obras en ARS (Artists Rights Society) para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/ars.png",
+   "priority": 100,
+   "title": {
+    "en": "ARS (Artists Rights Society)",
+    "es": "ARS (Artists Rights Society)"
+   }
+  },
+  "chatmu-pro-artisjus": {
+   "country": "HU",
+   "description": {
+    "en": "Register your works with ARTISJUS to collect your royalties",
+    "es": "Registra tus obras en ARTISJUS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/artisjus.svg",
+   "priority": 500,
+   "title": {
+    "en": "ARTISJUS",
+    "es": "ARTISJUS"
+   }
+  },
+  "chatmu-pro-asc": {
+   "country": "GB",
+   "description": {
+    "en": "Register your works with ASC to collect your royalties",
+    "es": "Registra tus obras en ASC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "ASC",
+    "es": "ASC"
+   }
+  },
+  "chatmu-pro-ascap": {
+   "country": "US",
+   "description": {
+    "en": "Register your works with ASCAP to collect your royalties",
+    "es": "Registra tus obras en ASCAP para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/ascap.svg",
+   "priority": 1,
+   "title": {
+    "en": "ASCAP",
+    "es": "ASCAP"
+   }
+  },
+  "chatmu-pro-ascrl": {
+   "country": "US",
+   "description": {
+    "en": "Register your works with ASCRL to collect your royalties",
+    "es": "Registra tus obras en ASCRL para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1100,
+   "title": {
+    "en": "ASCRL",
+    "es": "ASCRL"
+   }
+  },
+  "chatmu-pro-asdacs": {
+   "country": "AU",
+   "description": {
+    "en": "Register your works with ASDACS to collect your royalties",
+    "es": "Registra tus obras en ASDACS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/asdacs.png",
+   "priority": 500,
+   "title": {
+    "en": "ASDACS",
+    "es": "ASDACS"
+   }
+  },
+  "chatmu-pro-assim": {
+   "country": "BR",
+   "description": {
+    "en": "Register your works with ASSIM to collect your royalties",
+    "es": "Registra tus obras en ASSIM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/assim.png",
+   "priority": 300,
+   "title": {
+    "en": "ASSIM",
+    "es": "ASSIM"
+   }
+  },
+  "chatmu-pro-atn": {
+   "country": "CL",
+   "description": {
+    "en": "Register your works with ATN to collect your royalties",
+    "es": "Registra tus obras en ATN para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/atn.png",
+   "priority": 300,
+   "title": {
+    "en": "ATN",
+    "es": "ATN"
+   }
+  },
+  "chatmu-pro-autodia": {
+   "country": "GR",
+   "description": {
+    "en": "Register your works with Autodia to collect your royalties",
+    "es": "Registra tus obras en Autodia para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/autodia.svg",
+   "priority": 500,
+   "title": {
+    "en": "Autodia",
+    "es": "Autodia"
+   }
+  },
+  "chatmu-pro-autvis": {
+   "country": "BR",
+   "description": {
+    "en": "Register your works with AUTVIS to collect your royalties",
+    "es": "Registra tus obras en AUTVIS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/autvis.png",
+   "priority": 300,
+   "title": {
+    "en": "AUTVIS",
+    "es": "AUTVIS"
+   }
+  },
+  "chatmu-pro-avrs": {
+   "country": "NG",
+   "description": {
+    "en": "Register your works with AVRS to collect your royalties",
+    "es": "Registra tus obras en AVRS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "AVRS",
+    "es": "AVRS"
+   }
+  },
+  "chatmu-pro-avte": {
+   "country": "FR",
+   "description": {
+    "en": "Register your works with AVTE to collect your royalties",
+    "es": "Registra tus obras en AVTE para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "AVTE",
+    "es": "AVTE"
+   }
+  },
+  "chatmu-pro-awgacs": {
+   "country": "AU",
+   "description": {
+    "en": "Register your works with AWGACS to collect your royalties",
+    "es": "Registra tus obras en AWGACS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "AWGACS",
+    "es": "AWGACS"
+   }
+  },
+  "chatmu-pro-azdg": {
+   "country": "AZ",
+   "description": {
+    "en": "Register your works with AzDG to collect your royalties",
+    "es": "Registra tus obras en AzDG para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "AzDG",
+    "es": "AzDG"
+   }
+  },
+  "chatmu-pro-bbda": {
+   "country": "BF",
+   "description": {
+    "en": "Register your works with BBDA to collect your royalties",
+    "es": "Registra tus obras en BBDA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "BBDA",
+    "es": "BBDA"
+   }
+  },
+  "chatmu-pro-bcda": {
+   "country": "CG",
+   "description": {
+    "en": "Register your works with BCDA to collect your royalties",
+    "es": "Registra tus obras en BCDA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "BCDA",
+    "es": "BCDA"
+   }
+  },
+  "chatmu-pro-bgda": {
+   "country": "GN",
+   "description": {
+    "en": "Register your works with BGDA to collect your royalties",
+    "es": "Registra tus obras en BGDA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "BGDA",
+    "es": "BGDA"
+   }
+  },
+  "chatmu-pro-bildrecht": {
+   "country": "AT",
+   "description": {
+    "en": "Register your works with Bildrecht to collect your royalties",
+    "es": "Registra tus obras en Bildrecht para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/bildrecht.png",
+   "priority": 500,
+   "title": {
+    "en": "Bildrecht",
+    "es": "Bildrecht"
+   }
+  },
+  "chatmu-pro-bildupphovsratt": {
+   "country": "SE",
+   "description": {
+    "en": "Register your works with Bildupphovsrätt to collect your royalties",
+    "es": "Registra tus obras en Bildupphovsrätt para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/bildupphovsratt.svg",
+   "priority": 500,
+   "title": {
+    "en": "Bildupphovsrätt",
+    "es": "Bildupphovsrätt"
+   }
+  },
+  "chatmu-pro-bmda": {
+   "country": "MA",
+   "description": {
+    "en": "Register your works with BMDA to collect your royalties",
+    "es": "Registra tus obras en BMDA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "BMDA",
+    "es": "BMDA"
+   }
+  },
+  "chatmu-pro-bmdav": {
+   "country": "MZ",
+   "description": {
+    "en": "Register your works with BMDAV to collect your royalties",
+    "es": "Registra tus obras en BMDAV para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "BMDAV",
+    "es": "BMDAV"
+   }
+  },
+  "chatmu-pro-bmi": {
+   "country": "US",
+   "description": {
+    "en": "Register your works with BMI to collect your royalties",
+    "es": "Registra tus obras en BMI para cobrar tus derechos de autor"
+   },
+   "featured": 3,
+   "group": "societies",
+   "icon": "assets/logos/bmi.png",
+   "priority": 2,
+   "title": {
+    "en": "BMI",
+    "es": "BMI"
+   }
+  },
+  "chatmu-pro-bono": {
+   "country": "NO",
+   "description": {
+    "en": "Register your works with BONO to collect your royalties",
+    "es": "Registra tus obras en BONO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/bono.png",
+   "priority": 500,
+   "title": {
+    "en": "BONO",
+    "es": "BONO"
+   }
+  },
+  "chatmu-pro-bubedra": {
+   "country": "BJ",
+   "description": {
+    "en": "Register your works with BUBEDRA to collect your royalties",
+    "es": "Registra tus obras en BUBEDRA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "BUBEDRA",
+    "es": "BUBEDRA"
+   }
+  },
+  "chatmu-pro-buma-stemra": {
+   "country": "NL",
+   "description": {
+    "en": "Register your works with BUMA/STEMRA to collect your royalties",
+    "es": "Registra tus obras en BUMA/STEMRA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/buma-stemra.png",
+   "priority": 500,
+   "title": {
+    "en": "BUMA/STEMRA",
+    "es": "BUMA/STEMRA"
+   }
+  },
+  "chatmu-pro-bumda": {
+   "country": "ML",
+   "description": {
+    "en": "Register your works with BUMDA to collect your royalties",
+    "es": "Registra tus obras en BUMDA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "BUMDA",
+    "es": "BUMDA"
+   }
+  },
+  "chatmu-pro-burida": {
+   "country": "CI",
+   "description": {
+    "en": "Register your works with BURIDA to collect your royalties",
+    "es": "Registra tus obras en BURIDA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "BURIDA",
+    "es": "BURIDA"
+   }
+  },
+  "chatmu-pro-capasso": {
+   "country": "ZA",
+   "description": {
+    "en": "Register your works with CAPASSO to collect your royalties",
+    "es": "Registra tus obras en CAPASSO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/capasso.png",
+   "priority": 500,
+   "title": {
+    "en": "CAPASSO",
+    "es": "CAPASSO"
+   }
+  },
+  "chatmu-pro-carcc": {
+   "country": "CA",
+   "description": {
+    "en": "Register your works with CARCC to collect your royalties",
+    "es": "Registra tus obras en CARCC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "CARCC",
+    "es": "CARCC"
+   }
+  },
+  "chatmu-pro-cash": {
+   "country": "HK",
+   "description": {
+    "en": "Register your works with CASH to collect your royalties",
+    "es": "Registra tus obras en CASH para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/cash.png",
+   "priority": 500,
+   "title": {
+    "en": "CASH",
+    "es": "CASH"
+   }
+  },
+  "chatmu-pro-cmrra": {
+   "country": "CA",
+   "description": {
+    "en": "Register your works with CMRRA to collect your royalties",
+    "es": "Registra tus obras en CMRRA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/cmrra.png",
+   "priority": 300,
+   "title": {
+    "en": "CMRRA",
+    "es": "CMRRA"
+   }
+  },
+  "chatmu-pro-compass": {
+   "country": "SG",
+   "description": {
+    "en": "Register your works with COMPASS to collect your royalties",
+    "es": "Registra tus obras en COMPASS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/compass.png",
+   "priority": 500,
+   "title": {
+    "en": "COMPASS",
+    "es": "COMPASS"
+   }
+  },
+  "chatmu-pro-copyright-agency": {
+   "country": "AU",
+   "description": {
+    "en": "Register your works with Copyright Agency to collect your royalties",
+    "es": "Registra tus obras en Copyright Agency para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/copyright-agency.png",
+   "priority": 500,
+   "title": {
+    "en": "Copyright Agency",
+    "es": "Copyright Agency"
+   }
+  },
+  "chatmu-pro-copyswede": {
+   "country": "SE",
+   "description": {
+    "en": "Register your works with Copyswede to collect your royalties",
+    "es": "Registra tus obras en Copyswede para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/copyswede.png",
+   "priority": 500,
+   "title": {
+    "en": "Copyswede",
+    "es": "Copyswede"
+   }
+  },
+  "chatmu-pro-cosbots": {
+   "country": "BW",
+   "description": {
+    "en": "Register your works with COSBOTS to collect your royalties",
+    "es": "Registra tus obras en COSBOTS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/cosbots.png",
+   "priority": 500,
+   "title": {
+    "en": "COSBOTS",
+    "es": "COSBOTS"
+   }
+  },
+  "chatmu-pro-coscap": {
+   "country": "BB",
+   "description": {
+    "en": "Register your works with COSCAP to collect your royalties",
+    "es": "Registra tus obras en COSCAP para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "COSCAP",
+    "es": "COSCAP"
+   }
+  },
+  "chatmu-pro-cosoma": {
+   "country": "MW",
+   "description": {
+    "en": "Register your works with COSOMA to collect your royalties",
+    "es": "Registra tus obras en COSOMA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "COSOMA",
+    "es": "COSOMA"
+   }
+  },
+  "chatmu-pro-cosota": {
+   "country": "TZ",
+   "description": {
+    "en": "Register your works with COSOTA to collect your royalties",
+    "es": "Registra tus obras en COSOTA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/cosota.png",
+   "priority": 500,
+   "title": {
+    "en": "COSOTA",
+    "es": "COSOTA"
+   }
+  },
+  "chatmu-pro-cott": {
+   "country": "TT",
+   "description": {
+    "en": "Register your works with COTT to collect your royalties",
+    "es": "Registra tus obras en COTT para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/cott.png",
+   "priority": 300,
+   "title": {
+    "en": "COTT",
+    "es": "COTT"
+   }
+  },
+  "chatmu-pro-cpsn": {
+   "country": "NP",
+   "description": {
+    "en": "Register your works with CPSN to collect your royalties",
+    "es": "Registra tus obras en CPSN para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "CPSN",
+    "es": "CPSN"
+   }
+  },
+  "chatmu-pro-creaimagen": {
+   "country": "CL",
+   "description": {
+    "en": "Register your works with Creaimagen to collect your royalties",
+    "es": "Registra tus obras en Creaimagen para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/creaimagen.png",
+   "priority": 300,
+   "title": {
+    "en": "Creaimagen",
+    "es": "Creaimagen"
+   }
+  },
+  "chatmu-pro-crsea": {
+   "country": "RU",
+   "description": {
+    "en": "Register your works with CRSEA to collect your royalties",
+    "es": "Registra tus obras en CRSEA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "CRSEA",
+    "es": "CRSEA"
+   }
+  },
+  "chatmu-pro-cscs": {
+   "country": "CA",
+   "description": {
+    "en": "Register your works with CSCS to collect your royalties",
+    "es": "Registra tus obras en CSCS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "CSCS",
+    "es": "CSCS"
+   }
+  },
+  "chatmu-pro-dac-ar": {
+   "country": "AR",
+   "description": {
+    "en": "Register your works with DAC to collect your royalties",
+    "es": "Registra tus obras en DAC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/dac-ar.svg",
+   "priority": 300,
+   "title": {
+    "en": "DAC",
+    "es": "DAC"
+   }
+  },
+  "chatmu-pro-dacin": {
+   "country": "RO",
+   "description": {
+    "en": "Register your works with DACIN to collect your royalties",
+    "es": "Registra tus obras en DACIN para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "DACIN",
+    "es": "DACIN"
+   }
+  },
+  "chatmu-pro-dacs": {
+   "country": "GB",
+   "description": {
+    "en": "Register your works with DACS to collect your royalties",
+    "es": "Registra tus obras en DACS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "DACS",
+    "es": "DACS"
+   }
+  },
+  "chatmu-pro-dama": {
+   "country": "ES",
+   "description": {
+    "en": "Register your works with DAMA to collect your royalties",
+    "es": "Registra tus obras en DAMA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/dama.svg",
+   "priority": 400,
+   "title": {
+    "en": "DAMA",
+    "es": "DAMA"
+   }
+  },
+  "chatmu-pro-dasc": {
+   "country": "CO",
+   "description": {
+    "en": "Register your works with DASC to collect your royalties",
+    "es": "Registra tus obras en DASC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "DASC",
+    "es": "DASC"
+   }
+  },
+  "chatmu-pro-dcba": {
+   "country": "BR",
+   "description": {
+    "en": "Register your works with DCBA to collect your royalties",
+    "es": "Registra tus obras en DCBA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "DCBA",
+    "es": "DCBA"
+   }
+  },
+  "chatmu-pro-deganx": {
+   "country": "NZ",
+   "description": {
+    "en": "Register your works with DEG (Directors & Editors Guild of Aotearoa NZ) to collect your royalties",
+    "es": "Registra tus obras en DEG (Directors & Editors Guild of Aotearoa NZ) para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/deganx.png",
+   "priority": 500,
+   "title": {
+    "en": "DEG (Directors & Editors Guild of Aotearoa NZ)",
+    "es": "DEG (Directors & Editors Guild of Aotearoa NZ)"
+   }
+  },
+  "chatmu-pro-dgj": {
+   "country": "JP",
+   "description": {
+    "en": "Register your works with DGJ (Directors Guild of Japan) to collect your royalties",
+    "es": "Registra tus obras en DGJ (Directors Guild of Japan) para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/dgj.png",
+   "priority": 500,
+   "title": {
+    "en": "DGJ (Directors Guild of Japan)",
+    "es": "DGJ (Directors Guild of Japan)"
+   }
+  },
+  "chatmu-pro-dgk": {
+   "country": "KR",
+   "description": {
+    "en": "Register your works with DGK (Directors Guild of Korea) to collect your royalties",
+    "es": "Registra tus obras en DGK (Directors Guild of Korea) para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/dgk.svg",
+   "priority": 500,
+   "title": {
+    "en": "DGK (Directors Guild of Korea)",
+    "es": "DGK (Directors Guild of Korea)"
+   }
+  },
+  "chatmu-pro-dhfa": {
+   "country": "HR",
+   "description": {
+    "en": "Register your works with DHFR (Društvo hrvatskih filmskih redatelja) to collect your royalties",
+    "es": "Registra tus obras en DHFR (Društvo hrvatskih filmskih redatelja) para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/dhfa.png",
+   "priority": 500,
+   "title": {
+    "en": "DHFR (Društvo hrvatskih filmskih redatelja)",
+    "es": "DHFR (Društvo hrvatskih filmskih redatelja)"
+   }
+  },
+  "chatmu-pro-dilia": {
+   "country": "CZ",
+   "description": {
+    "en": "Register your works with DILIA to collect your royalties",
+    "es": "Registra tus obras en DILIA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "DILIA",
+    "es": "DILIA"
+   }
+  },
+  "chatmu-pro-directores-mx": {
+   "country": "MX",
+   "description": {
+    "en": "Register your works with DIRECTORES-MX to collect your royalties",
+    "es": "Registra tus obras en DIRECTORES-MX para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1200,
+   "title": {
+    "en": "DIRECTORES-MX",
+    "es": "DIRECTORES-MX"
+   }
+  },
+  "chatmu-pro-directors-uk": {
+   "country": "GB",
+   "description": {
+    "en": "Register your works with DIRECTORS-UK to collect your royalties",
+    "es": "Registra tus obras en DIRECTORS-UK para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "DIRECTORS-UK",
+    "es": "DIRECTORS-UK"
+   }
+  },
+  "chatmu-pro-drcc": {
+   "country": "CA",
+   "description": {
+    "en": "Register your works with DRCC to collect your royalties",
+    "es": "Registra tus obras en DRCC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "DRCC",
+    "es": "DRCC"
+   }
+  },
+  "chatmu-pro-dyga": {
+   "country": "CL",
+   "description": {
+    "en": "Register your works with DYGA Chile to collect your royalties",
+    "es": "Registra tus obras en DYGA Chile para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/dyga.png",
+   "priority": 300,
+   "title": {
+    "en": "DYGA Chile",
+    "es": "DYGA Chile"
+   }
+  },
+  "chatmu-pro-eau": {
+   "country": "EE",
+   "description": {
+    "en": "Register your works with EAU (Eesti Autorite Ühing) to collect your royalties",
+    "es": "Registra tus obras en EAU (Eesti Autorite Ühing) para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/eau.svg",
+   "priority": 500,
+   "title": {
+    "en": "EAU (Eesti Autorite Ühing)",
+    "es": "EAU (Eesti Autorite Ühing)"
+   }
+  },
+  "chatmu-pro-ecco": {
+   "country": "LC",
+   "description": {
+    "en": "Register your works with ECCO to collect your royalties",
+    "es": "Registra tus obras en ECCO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "ECCO",
+    "es": "ECCO"
+   }
+  },
+  "chatmu-pro-edem": {
+   "country": "GR",
+   "description": {
+    "en": "Register your works with EDEM to collect your royalties",
+    "es": "Registra tus obras en EDEM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "EDEM",
+    "es": "EDEM"
+   }
+  },
+  "chatmu-pro-ekki": {
+   "country": "ES",
+   "description": {
+    "en": "Register your works with EKKI to collect your royalties",
+    "es": "Registra tus obras en EKKI para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1400,
+   "title": {
+    "en": "EKKI",
+    "es": "EKKI"
+   }
+  },
+  "chatmu-pro-emra": {
+   "country": "AE",
+   "description": {
+    "en": "Register your works with EMRA to collect your royalties",
+    "es": "Registra tus obras en EMRA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "EMRA",
+    "es": "EMRA"
+   }
+  },
+  "chatmu-pro-fil-mjus": {
+   "country": "HU",
+   "description": {
+    "en": "Register your works with FilmJUS to collect your royalties",
+    "es": "Registra tus obras en FilmJUS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/fil-mjus.svg",
+   "priority": 500,
+   "title": {
+    "en": "FilmJUS",
+    "es": "FilmJUS"
+   }
+  },
+  "chatmu-pro-filmautor": {
+   "country": "BG",
+   "description": {
+    "en": "Register your works with FILMAUTOR to collect your royalties",
+    "es": "Registra tus obras en FILMAUTOR para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "FILMAUTOR",
+    "es": "FILMAUTOR"
+   }
+  },
+  "chatmu-pro-filscap": {
+   "country": "PH",
+   "description": {
+    "en": "Register your works with FILSCAP to collect your royalties",
+    "es": "Registra tus obras en FILSCAP para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "FILSCAP",
+    "es": "FILSCAP"
+   }
+  },
+  "chatmu-pro-gedar": {
+   "country": "BR",
+   "description": {
+    "en": "Register your works with GEDAR to collect your royalties",
+    "es": "Registra tus obras en GEDAR para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "GEDAR",
+    "es": "GEDAR"
+   }
+  },
+  "chatmu-pro-gema": {
+   "country": "DE",
+   "description": {
+    "en": "Register your works with GEMA to collect your royalties",
+    "es": "Registra tus obras en GEMA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/gema.png",
+   "priority": 14,
+   "title": {
+    "en": "GEMA",
+    "es": "GEMA"
+   }
+  },
+  "chatmu-pro-gestor": {
+   "country": "CZ",
+   "description": {
+    "en": "Register your works with GESTOR to collect your royalties",
+    "es": "Registra tus obras en GESTOR para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/gestor.svg",
+   "priority": 500,
+   "title": {
+    "en": "GESTOR",
+    "es": "GESTOR"
+   }
+  },
+  "chatmu-pro-ghamro": {
+   "country": "GH",
+   "description": {
+    "en": "Register your works with GHAMRO to collect your royalties",
+    "es": "Registra tus obras en GHAMRO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "GHAMRO",
+    "es": "GHAMRO"
+   }
+  },
+  "chatmu-pro-gmr": {
+   "country": "US",
+   "description": {
+    "en": "Register your works with GMR to collect your royalties",
+    "es": "Registra tus obras en GMR para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1100,
+   "title": {
+    "en": "GMR",
+    "es": "GMR"
+   }
+  },
+  "chatmu-pro-gvl": {
+   "country": "DE",
+   "description": {
+    "en": "Register your works with GVL to collect your royalties",
+    "es": "Registra tus obras en GVL para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/gvl.png",
+   "priority": 500,
+   "title": {
+    "en": "GVL",
+    "es": "GVL"
+   }
+  },
+  "chatmu-pro-hds": {
+   "country": "HR",
+   "description": {
+    "en": "Register your works with HDS-ZAMP to collect your royalties",
+    "es": "Registra tus obras en HDS-ZAMP para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/hds.svg",
+   "priority": 500,
+   "title": {
+    "en": "HDS-ZAMP",
+    "es": "HDS-ZAMP"
+   }
+  },
+  "chatmu-pro-hungart": {
+   "country": "HU",
+   "description": {
+    "en": "Register your works with HUNGART to collect your royalties",
+    "es": "Registra tus obras en HUNGART para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "HUNGART",
+    "es": "HUNGART"
+   }
+  },
+  "chatmu-pro-iaf": {
+   "country": "GB",
+   "description": {
+    "en": "Register your works with IAF to collect your royalties",
+    "es": "Registra tus obras en IAF para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "IAF",
+    "es": "IAF"
+   }
+  },
+  "chatmu-pro-imro": {
+   "country": "IE",
+   "description": {
+    "en": "Register your works with IMRO to collect your royalties",
+    "es": "Registra tus obras en IMRO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/imro.svg",
+   "priority": 500,
+   "title": {
+    "en": "IMRO",
+    "es": "IMRO"
+   }
+  },
+  "chatmu-pro-iprs": {
+   "country": "IN",
+   "description": {
+    "en": "Register your works with IPRS to collect your royalties",
+    "es": "Registra tus obras en IPRS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "IPRS",
+    "es": "IPRS"
+   }
+  },
+  "chatmu-pro-jacap": {
+   "country": "JM",
+   "description": {
+    "en": "Register your works with JACAP to collect your royalties",
+    "es": "Registra tus obras en JACAP para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "JACAP",
+    "es": "JACAP"
+   }
+  },
+  "chatmu-pro-jaspar": {
+   "country": "JP",
+   "description": {
+    "en": "Register your works with JASPAR to collect your royalties",
+    "es": "Registra tus obras en JASPAR para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/jaspar.png",
+   "priority": 500,
+   "title": {
+    "en": "JASPAR",
+    "es": "JASPAR"
+   }
+  },
+  "chatmu-pro-jasrac": {
+   "country": "JP",
+   "description": {
+    "en": "Register your works with JASRAC to collect your royalties",
+    "es": "Registra tus obras en JASRAC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/jasrac.svg",
+   "priority": 17,
+   "title": {
+    "en": "JASRAC",
+    "es": "JASRAC"
+   }
+  },
+  "chatmu-pro-kazak": {
+   "country": "KZ",
+   "description": {
+    "en": "Register your works with KAZAK to collect your royalties",
+    "es": "Registra tus obras en KAZAK para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "KAZAK",
+    "es": "KAZAK"
+   }
+  },
+  "chatmu-pro-koda": {
+   "country": "DK",
+   "description": {
+    "en": "Register your works with KODA to collect your royalties",
+    "es": "Registra tus obras en KODA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "KODA",
+    "es": "KODA"
+   }
+  },
+  "chatmu-pro-kolaa": {
+   "country": "KR",
+   "description": {
+    "en": "Register your works with KOLAA to collect your royalties",
+    "es": "Registra tus obras en KOLAA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "KOLAA",
+    "es": "KOLAA"
+   }
+  },
+  "chatmu-pro-komca": {
+   "country": "KR",
+   "description": {
+    "en": "Register your works with KOMCA to collect your royalties",
+    "es": "Registra tus obras en KOMCA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "KOMCA",
+    "es": "KOMCA"
+   }
+  },
+  "chatmu-pro-kopiosto": {
+   "country": "FI",
+   "description": {
+    "en": "Register your works with Kopiosto to collect your royalties",
+    "es": "Registra tus obras en Kopiosto para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/kopiosto.svg",
+   "priority": 500,
+   "title": {
+    "en": "Kopiosto",
+    "es": "Kopiosto"
+   }
+  },
+  "chatmu-pro-koscap": {
+   "country": "KR",
+   "description": {
+    "en": "Register your works with KOSCAP to collect your royalties",
+    "es": "Registra tus obras en KOSCAP para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/koscap.png",
+   "priority": 500,
+   "title": {
+    "en": "KOSCAP",
+    "es": "KOSCAP"
+   }
+  },
+  "chatmu-pro-ktrwa": {
+   "country": "KR",
+   "description": {
+    "en": "Register your works with KTRWA to collect your royalties",
+    "es": "Registra tus obras en KTRWA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/ktrwa.png",
+   "priority": 500,
+   "title": {
+    "en": "KTRWA",
+    "es": "KTRWA"
+   }
+  },
+  "chatmu-pro-kuvasto": {
+   "country": "FI",
+   "description": {
+    "en": "Register your works with Kuvasto to collect your royalties",
+    "es": "Registra tus obras en Kuvasto para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/kuvasto.svg",
+   "priority": 500,
+   "title": {
+    "en": "Kuvasto",
+    "es": "Kuvasto"
+   }
+  },
+  "chatmu-pro-latga": {
+   "country": "LT",
+   "description": {
+    "en": "Register your works with LATGA to collect your royalties",
+    "es": "Registra tus obras en LATGA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/latga.svg",
+   "priority": 500,
+   "title": {
+    "en": "LATGA",
+    "es": "LATGA"
+   }
+  },
+  "chatmu-pro-lescosaa": {
+   "country": "LS",
+   "description": {
+    "en": "Register your works with LESCOSAA to collect your royalties",
+    "es": "Registra tus obras en LESCOSAA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/lescosaa.png",
+   "priority": 500,
+   "title": {
+    "en": "LESCOSAA",
+    "es": "LESCOSAA"
+   }
+  },
+  "chatmu-pro-lira": {
+   "country": "NL",
+   "description": {
+    "en": "Register your works with Lira to collect your royalties",
+    "es": "Registra tus obras en Lira para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/lira.png",
+   "priority": 500,
+   "title": {
+    "en": "Lira",
+    "es": "Lira"
+   }
+  },
+  "chatmu-pro-lita": {
+   "country": "SK",
+   "description": {
+    "en": "Register your works with LITA to collect your royalties",
+    "es": "Registra tus obras en LITA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/lita.png",
+   "priority": 500,
+   "title": {
+    "en": "LITA",
+    "es": "LITA"
+   }
+  },
+  "chatmu-pro-literar-mechana": {
+   "country": "AT",
+   "description": {
+    "en": "Register your works with Literar-Mechana to collect your royalties",
+    "es": "Registra tus obras en Literar-Mechana para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/literar-mechana.png",
+   "priority": 500,
+   "title": {
+    "en": "Literar-Mechana",
+    "es": "Literar-Mechana"
+   }
+  },
+  "chatmu-pro-macp": {
+   "country": "MY",
+   "description": {
+    "en": "Register your works with MACP to collect your royalties",
+    "es": "Registra tus obras en MACP para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/macp.png",
+   "priority": 500,
+   "title": {
+    "en": "MACP",
+    "es": "MACP"
+   }
+  },
+  "chatmu-pro-masa": {
+   "country": "MU",
+   "description": {
+    "en": "Register your works with MASA to collect your royalties",
+    "es": "Registra tus obras en MASA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/masa.svg",
+   "priority": 500,
+   "title": {
+    "en": "MASA",
+    "es": "MASA"
+   }
+  },
+  "chatmu-pro-mcps": {
+   "country": "GB",
+   "description": {
+    "en": "Register your works with MCPS (PRS for Music) to collect your royalties",
+    "es": "Registra tus obras en MCPS (PRS for Music) para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/mcps.png",
+   "priority": 500,
+   "title": {
+    "en": "MCPS (PRS for Music)",
+    "es": "MCPS (PRS for Music)"
+   }
+  },
+  "chatmu-pro-mcsc": {
+   "country": "CN",
+   "description": {
+    "en": "Register your works with MCSC to collect your royalties",
+    "es": "Registra tus obras en MCSC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/mcsc.png",
+   "priority": 500,
+   "title": {
+    "en": "MCSC",
+    "es": "MCSC"
+   }
+  },
+  "chatmu-pro-mcsk": {
+   "country": "KE",
+   "description": {
+    "en": "Register your works with MCSK to collect your royalties",
+    "es": "Registra tus obras en MCSK para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "MCSK",
+    "es": "MCSK"
+   }
+  },
+  "chatmu-pro-mct": {
+   "country": "TH",
+   "description": {
+    "en": "Register your works with MCT to collect your royalties",
+    "es": "Registra tus obras en MCT para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "MCT",
+    "es": "MCT"
+   }
+  },
+  "chatmu-pro-mesam": {
+   "country": "TR",
+   "description": {
+    "en": "Register your works with MESAM to collect your royalties",
+    "es": "Registra tus obras en MESAM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "MESAM",
+    "es": "MESAM"
+   }
+  },
+  "chatmu-pro-mrcsn": {
+   "country": "NP",
+   "description": {
+    "en": "Register your works with MRCSN to collect your royalties",
+    "es": "Registra tus obras en MRCSN para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/mrcsn.png",
+   "priority": 500,
+   "title": {
+    "en": "MRCSN",
+    "es": "MRCSN"
+   }
+  },
+  "chatmu-pro-mrights": {
+   "country": "IT",
+   "description": {
+    "en": "Register your works with MRIGHTS to collect your royalties",
+    "es": "Registra tus obras en MRIGHTS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/mrights.png",
+   "priority": 500,
+   "title": {
+    "en": "MRIGHTS",
+    "es": "MRIGHTS"
+   }
+  },
+  "chatmu-pro-msg": {
+   "country": "TR",
+   "description": {
+    "en": "Register your works with MSG to collect your royalties",
+    "es": "Registra tus obras en MSG para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "MSG",
+    "es": "MSG"
+   }
+  },
+  "chatmu-pro-musicnation": {
+   "country": "JO",
+   "description": {
+    "en": "Register your works with MusicNation to collect your royalties",
+    "es": "Registra tus obras en MusicNation para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "MusicNation",
+    "es": "MusicNation"
+   }
+  },
+  "chatmu-pro-must": {
+   "country": "TW",
+   "description": {
+    "en": "Register your works with MÜST to collect your royalties",
+    "es": "Registra tus obras en MÜST para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "MÜST",
+    "es": "MÜST"
+   }
+  },
+  "chatmu-pro-myndstef": {
+   "country": "IS",
+   "description": {
+    "en": "Register your works with Myndstef to collect your royalties",
+    "es": "Registra tus obras en Myndstef para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "Myndstef",
+    "es": "Myndstef"
+   }
+  },
+  "chatmu-pro-nascam": {
+   "country": "NA",
+   "description": {
+    "en": "Register your works with NASCAM to collect your royalties",
+    "es": "Registra tus obras en NASCAM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/nascam.png",
+   "priority": 500,
+   "title": {
+    "en": "NASCAM",
+    "es": "NASCAM"
+   }
+  },
+  "chatmu-pro-ncb": {
+   "country": "DK",
+   "description": {
+    "en": "Register your works with NCB to collect your royalties",
+    "es": "Registra tus obras en NCB para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/ncb.png",
+   "priority": 500,
+   "title": {
+    "en": "NCB",
+    "es": "NCB"
+   }
+  },
+  "chatmu-pro-ncip": {
+   "country": "BY",
+   "description": {
+    "en": "Register your works with NCIP to collect your royalties",
+    "es": "Registra tus obras en NCIP para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "NCIP",
+    "es": "NCIP"
+   }
+  },
+  "chatmu-pro-nextone": {
+   "country": "JP",
+   "description": {
+    "en": "Register your works with NexTone to collect your royalties",
+    "es": "Registra tus obras en NexTone para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/nextone.svg",
+   "priority": 500,
+   "title": {
+    "en": "NexTone",
+    "es": "NexTone"
+   }
+  },
+  "chatmu-pro-oaza": {
+   "country": "CZ",
+   "description": {
+    "en": "Register your works with OAZA to collect your royalties",
+    "es": "Registra tus obras en OAZA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "OAZA",
+    "es": "OAZA"
+   }
+  },
+  "chatmu-pro-omsa": {
+   "country": "MG",
+   "description": {
+    "en": "Register your works with OMDA to collect your royalties",
+    "es": "Registra tus obras en OMDA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/omsa.png",
+   "priority": 500,
+   "title": {
+    "en": "OMDA",
+    "es": "OMDA"
+   }
+  },
+  "chatmu-pro-onda": {
+   "country": "DZ",
+   "description": {
+    "en": "Register your works with ONDA to collect your royalties",
+    "es": "Registra tus obras en ONDA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "ONDA",
+    "es": "ONDA"
+   }
+  },
+  "chatmu-pro-ooa-s": {
+   "country": "CZ",
+   "description": {
+    "en": "Register your works with OOA-S to collect your royalties",
+    "es": "Registra tus obras en OOA-S para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "OOA-S",
+    "es": "OOA-S"
+   }
+  },
+  "chatmu-pro-osa": {
+   "country": "CZ",
+   "description": {
+    "en": "Register your works with OSA to collect your royalties",
+    "es": "Registra tus obras en OSA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/osa.svg",
+   "priority": 500,
+   "title": {
+    "en": "OSA",
+    "es": "OSA"
+   }
+  },
+  "chatmu-pro-pam-cg": {
+   "country": "ME",
+   "description": {
+    "en": "Register your works with PAM CG to collect your royalties",
+    "es": "Registra tus obras en PAM CG para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "PAM CG",
+    "es": "PAM CG"
+   }
+  },
+  "chatmu-pro-pictoright": {
+   "country": "NL",
+   "description": {
+    "en": "Register your works with Pictoright to collect your royalties",
+    "es": "Registra tus obras en Pictoright para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "Pictoright",
+    "es": "Pictoright"
+   }
+  },
+  "chatmu-pro-ppca": {
+   "country": "AU",
+   "description": {
+    "en": "Register your works with PPCA to collect your royalties",
+    "es": "Registra tus obras en PPCA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "PPCA",
+    "es": "PPCA"
+   }
+  },
+  "chatmu-pro-ppl": {
+   "country": "GB",
+   "description": {
+    "en": "Register your works with PPL to collect your royalties",
+    "es": "Registra tus obras en PPL para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "PPL",
+    "es": "PPL"
+   }
+  },
+  "chatmu-pro-pra-india": {
+   "country": "IN",
+   "description": {
+    "en": "Register your works with PPL India to collect your royalties",
+    "es": "Registra tus obras en PPL India para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "PPL India",
+    "es": "PPL India"
+   }
+  },
+  "chatmu-pro-prolitteris": {
+   "country": "CH",
+   "description": {
+    "en": "Register your works with ProLitteris to collect your royalties",
+    "es": "Registra tus obras en ProLitteris para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/prolitteris.svg",
+   "priority": 500,
+   "title": {
+    "en": "ProLitteris",
+    "es": "ProLitteris"
+   }
+  },
+  "chatmu-pro-prs": {
+   "country": "GB",
+   "description": {
+    "en": "Register your works with PRS for Music to collect your royalties",
+    "es": "Registra tus obras en PRS for Music para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/prs.png",
+   "priority": 6,
+   "title": {
+    "en": "PRS for Music",
+    "es": "PRS for Music"
+   }
+  },
+  "chatmu-pro-ra-nz": {
+   "country": "NZ",
+   "description": {
+    "en": "Register your works with Recorded Music NZ to collect your royalties",
+    "es": "Registra tus obras en Recorded Music NZ para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/ra-nz.svg",
+   "priority": 500,
+   "title": {
+    "en": "Recorded Music NZ",
+    "es": "Recorded Music NZ"
+   }
+  },
+  "chatmu-pro-rao": {
+   "country": "RU",
+   "description": {
+    "en": "Register your works with RAO to collect your royalties",
+    "es": "Registra tus obras en RAO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "RAO",
+    "es": "RAO"
+   }
+  },
+  "chatmu-pro-redes-sgc": {
+   "country": "CO",
+   "description": {
+    "en": "Register your works with REDES SGC to collect your royalties",
+    "es": "Registra tus obras en REDES SGC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "REDES SGC",
+    "es": "REDES SGC"
+   }
+  },
+  "chatmu-pro-rra": {
+   "country": "NZ",
+   "description": {
+    "en": "Register your works with RRA to collect your royalties",
+    "es": "Registra tus obras en RRA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "RRA",
+    "es": "RRA"
+   }
+  },
+  "chatmu-pro-sabam": {
+   "country": "BE",
+   "description": {
+    "en": "Register your works with SABAM to collect your royalties",
+    "es": "Registra tus obras en SABAM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sabam.svg",
+   "priority": 500,
+   "title": {
+    "en": "SABAM",
+    "es": "SABAM"
+   }
+  },
+  "chatmu-pro-sacd": {
+   "country": "FR",
+   "description": {
+    "en": "Register your works with SACD to collect your royalties",
+    "es": "Registra tus obras en SACD para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sacd.png",
+   "priority": 500,
+   "title": {
+    "en": "SACD",
+    "es": "SACD"
+   }
+  },
+  "chatmu-pro-sacem": {
+   "country": "FR",
+   "description": {
+    "en": "Register your works with SACEM to collect your royalties",
+    "es": "Registra tus obras en SACEM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sacem.svg",
+   "priority": 15,
+   "title": {
+    "en": "SACEM",
+    "es": "SACEM"
+   }
+  },
+  "chatmu-pro-sacemlux": {
+   "country": "LU",
+   "description": {
+    "en": "Register your works with SACEM Luxembourg to collect your royalties",
+    "es": "Registra tus obras en SACEM Luxembourg para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sacemlux.png",
+   "priority": 500,
+   "title": {
+    "en": "SACEM Luxembourg",
+    "es": "SACEM Luxembourg"
+   }
+  },
+  "chatmu-pro-sacenc": {
+   "country": "FR",
+   "description": {
+    "en": "Register your works with SACENC to collect your royalties",
+    "es": "Registra tus obras en SACENC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "SACENC",
+    "es": "SACENC"
+   }
+  },
+  "chatmu-pro-sacim": {
+   "country": "SV",
+   "description": {
+    "en": "Register your works with SACIM to collect your royalties",
+    "es": "Registra tus obras en SACIM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "SACIM",
+    "es": "SACIM"
+   }
+  },
+  "chatmu-pro-sack": {
+   "country": "KR",
+   "description": {
+    "en": "Register your works with SACK to collect your royalties",
+    "es": "Registra tus obras en SACK para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "SACK",
+    "es": "SACK"
+   }
+  },
+  "chatmu-pro-sacm": {
+   "country": "MX",
+   "description": {
+    "en": "Register your works with SACM to collect your royalties",
+    "es": "Registra tus obras en SACM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sacm.png",
+   "priority": 4,
+   "title": {
+    "en": "SACM",
+    "es": "SACM"
+   }
+  },
+  "chatmu-pro-sacven": {
+   "country": "VE",
+   "description": {
+    "en": "Register your works with SACVEN to collect your royalties",
+    "es": "Registra tus obras en SACVEN para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sacven.png",
+   "priority": 300,
+   "title": {
+    "en": "SACVEN",
+    "es": "SACVEN"
+   }
+  },
+  "chatmu-pro-sadaic": {
+   "country": "AR",
+   "description": {
+    "en": "Register your works with SADAIC to collect your royalties",
+    "es": "Registra tus obras en SADAIC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1008,
+   "title": {
+    "en": "SADAIC",
+    "es": "SADAIC"
+   }
+  },
+  "chatmu-pro-said": {
+   "country": "FR",
+   "description": {
+    "en": "Register your works with SAID to collect your royalties",
+    "es": "Registra tus obras en SAID para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "SAID",
+    "es": "SAID"
+   }
+  },
+  "chatmu-pro-samro": {
+   "country": "ZA",
+   "description": {
+    "en": "Register your works with SAMRO to collect your royalties",
+    "es": "Registra tus obras en SAMRO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/samro.svg",
+   "priority": 500,
+   "title": {
+    "en": "SAMRO",
+    "es": "SAMRO"
+   }
+  },
+  "chatmu-pro-sanasto": {
+   "country": "FI",
+   "description": {
+    "en": "Register your works with SANASTO to collect your royalties",
+    "es": "Registra tus obras en SANASTO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sanasto.png",
+   "priority": 500,
+   "title": {
+    "en": "SANASTO",
+    "es": "SANASTO"
+   }
+  },
+  "chatmu-pro-sar-ro": {
+   "country": "RO",
+   "description": {
+    "en": "Register your works with SAR to collect your royalties",
+    "es": "Registra tus obras en SAR para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "SAR",
+    "es": "SAR"
+   }
+  },
+  "chatmu-pro-sartec": {
+   "country": "CA",
+   "description": {
+    "en": "Register your works with SARTEC to collect your royalties",
+    "es": "Registra tus obras en SARTEC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sartec.png",
+   "priority": 300,
+   "title": {
+    "en": "SARTEC",
+    "es": "SARTEC"
+   }
+  },
+  "chatmu-pro-sasur": {
+   "country": "SR",
+   "description": {
+    "en": "Register your works with SASUR to collect your royalties",
+    "es": "Registra tus obras en SASUR para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "SASUR",
+    "es": "SASUR"
+   }
+  },
+  "chatmu-pro-sayce": {
+   "country": "EC",
+   "description": {
+    "en": "Register your works with SAYCE to collect your royalties",
+    "es": "Registra tus obras en SAYCE para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "SAYCE",
+    "es": "SAYCE"
+   }
+  },
+  "chatmu-pro-sayco": {
+   "country": "CO",
+   "description": {
+    "en": "Register your works with SAYCO to collect your royalties",
+    "es": "Registra tus obras en SAYCO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sayco.png",
+   "priority": 9,
+   "title": {
+    "en": "SAYCO",
+    "es": "SAYCO"
+   }
+  },
+  "chatmu-pro-sazas": {
+   "country": "SI",
+   "description": {
+    "en": "Register your works with SAZAS to collect your royalties",
+    "es": "Registra tus obras en SAZAS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sazas.png",
+   "priority": 500,
+   "title": {
+    "en": "SAZAS",
+    "es": "SAZAS"
+   }
+  },
+  "chatmu-pro-sbacem": {
+   "country": "BR",
+   "description": {
+    "en": "Register your works with SBACEM to collect your royalties",
+    "es": "Registra tus obras en SBACEM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "SBACEM",
+    "es": "SBACEM"
+   }
+  },
+  "chatmu-pro-scam": {
+   "country": "FR",
+   "description": {
+    "en": "Register your works with SCAM to collect your royalties",
+    "es": "Registra tus obras en SCAM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/scam.svg",
+   "priority": 500,
+   "title": {
+    "en": "SCAM",
+    "es": "SCAM"
+   }
+  },
+  "chatmu-pro-scd": {
+   "country": "CL",
+   "description": {
+    "en": "Register your works with SCD to collect your royalties",
+    "es": "Registra tus obras en SCD para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/scd.svg",
+   "priority": 13,
+   "title": {
+    "en": "SCD",
+    "es": "SCD"
+   }
+  },
+  "chatmu-pro-sdadv": {
+   "country": "AD",
+   "description": {
+    "en": "Register your works with SDADV to collect your royalties",
+    "es": "Registra tus obras en SDADV para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sdadv.png",
+   "priority": 500,
+   "title": {
+    "en": "SDADV",
+    "es": "SDADV"
+   }
+  },
+  "chatmu-pro-seda": {
+   "country": "ES",
+   "description": {
+    "en": "Register your works with SEDA to collect your royalties",
+    "es": "Registra tus obras en SEDA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1400,
+   "title": {
+    "en": "SEDA",
+    "es": "SEDA"
+   }
+  },
+  "chatmu-pro-sef": {
+   "country": "TR",
+   "description": {
+    "en": "Register your works with SEF to collect your royalties",
+    "es": "Registra tus obras en SEF para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sef.svg",
+   "priority": 500,
+   "title": {
+    "en": "SEF",
+    "es": "SEF"
+   }
+  },
+  "chatmu-pro-sena": {
+   "country": "NL",
+   "description": {
+    "en": "Register your works with SENA to collect your royalties",
+    "es": "Registra tus obras en SENA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sena.svg",
+   "priority": 500,
+   "title": {
+    "en": "SENA",
+    "es": "SENA"
+   }
+  },
+  "chatmu-pro-sesac": {
+   "country": "US",
+   "description": {
+    "en": "Register your works with SESAC to collect your royalties",
+    "es": "Registra tus obras en SESAC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sesac.svg",
+   "priority": 3,
+   "title": {
+    "en": "SESAC",
+    "es": "SESAC"
+   }
+  },
+  "chatmu-pro-sgacedom": {
+   "country": "DO",
+   "description": {
+    "en": "Register your works with SGACEDOM to collect your royalties",
+    "es": "Registra tus obras en SGACEDOM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sgacedom.png",
+   "priority": 300,
+   "title": {
+    "en": "SGACEDOM",
+    "es": "SGACEDOM"
+   }
+  },
+  "chatmu-pro-sgae": {
+   "country": "ES",
+   "description": {
+    "en": "Register your works with SGAE to collect your royalties",
+    "es": "Registra tus obras en SGAE para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sgae.svg",
+   "priority": 5,
+   "title": {
+    "en": "SGAE",
+    "es": "SGAE"
+   }
+  },
+  "chatmu-pro-siae": {
+   "country": "IT",
+   "description": {
+    "en": "Register your works with SIAE to collect your royalties",
+    "es": "Registra tus obras en SIAE para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/siae.svg",
+   "priority": 16,
+   "title": {
+    "en": "SIAE",
+    "es": "SIAE"
+   }
+  },
+  "chatmu-pro-sicam": {
+   "country": "BR",
+   "description": {
+    "en": "Register your works with SICAM to collect your royalties",
+    "es": "Registra tus obras en SICAM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sicam.png",
+   "priority": 300,
+   "title": {
+    "en": "SICAM",
+    "es": "SICAM"
+   }
+  },
+  "chatmu-pro-siip": {
+   "country": "UZ",
+   "description": {
+    "en": "Register your works with SIIP to collect your royalties",
+    "es": "Registra tus obras en SIIP para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "SIIP",
+    "es": "SIIP"
+   }
+  },
+  "chatmu-pro-sobodaycom": {
+   "country": "BO",
+   "description": {
+    "en": "Register your works with SOBODAYCOM to collect your royalties",
+    "es": "Registra tus obras en SOBODAYCOM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "SOBODAYCOM",
+    "es": "SOBODAYCOM"
+   }
+  },
+  "chatmu-pro-socan": {
+   "country": "CA",
+   "description": {
+    "en": "Register your works with SOCAN to collect your royalties",
+    "es": "Registra tus obras en SOCAN para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/socan.svg",
+   "priority": 7,
+   "title": {
+    "en": "SOCAN",
+    "es": "SOCAN"
+   }
+  },
+  "chatmu-pro-socinpro": {
+   "country": "BR",
+   "description": {
+    "en": "Register your works with SOCINPRO to collect your royalties",
+    "es": "Registra tus obras en SOCINPRO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/socinpro.svg",
+   "priority": 300,
+   "title": {
+    "en": "SOCINPRO",
+    "es": "SOCINPRO"
+   }
+  },
+  "chatmu-pro-sodav": {
+   "country": "SN",
+   "description": {
+    "en": "Register your works with SODAV to collect your royalties",
+    "es": "Registra tus obras en SODAV para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sodav.png",
+   "priority": 500,
+   "title": {
+    "en": "SODAV",
+    "es": "SODAV"
+   }
+  },
+  "chatmu-pro-sokoj": {
+   "country": "RS",
+   "description": {
+    "en": "Register your works with SOKOJ to collect your royalties",
+    "es": "Registra tus obras en SOKOJ para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/sokoj.png",
+   "priority": 500,
+   "title": {
+    "en": "SOKOJ",
+    "es": "SOKOJ"
+   }
+  },
+  "chatmu-pro-somaap": {
+   "country": "MX",
+   "description": {
+    "en": "Register your works with SOMAAP to collect your royalties",
+    "es": "Registra tus obras en SOMAAP para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1200,
+   "title": {
+    "en": "SOMAAP",
+    "es": "SOMAAP"
+   }
+  },
+  "chatmu-pro-soza": {
+   "country": "SK",
+   "description": {
+    "en": "Register your works with SOZA to collect your royalties",
+    "es": "Registra tus obras en SOZA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "SOZA",
+    "es": "SOZA"
+   }
+  },
+  "chatmu-pro-spa": {
+   "country": "PT",
+   "description": {
+    "en": "Register your works with SPA to collect your royalties",
+    "es": "Registra tus obras en SPA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/spa.png",
+   "priority": 500,
+   "title": {
+    "en": "SPA",
+    "es": "SPA"
+   }
+  },
+  "chatmu-pro-spac": {
+   "country": "PA",
+   "description": {
+    "en": "Register your works with SPAC to collect your royalties",
+    "es": "Registra tus obras en SPAC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/spac.png",
+   "priority": 300,
+   "title": {
+    "en": "SPAC",
+    "es": "SPAC"
+   }
+  },
+  "chatmu-pro-spacq": {
+   "country": "CA",
+   "description": {
+    "en": "Register your works with SPACQ-AE to collect your royalties",
+    "es": "Registra tus obras en SPACQ-AE para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1300,
+   "title": {
+    "en": "SPACQ-AE",
+    "es": "SPACQ-AE"
+   }
+  },
+  "chatmu-pro-spedidam": {
+   "country": "FR",
+   "description": {
+    "en": "Register your works with SPEDIDAM to collect your royalties",
+    "es": "Registra tus obras en SPEDIDAM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/spedidam.png",
+   "priority": 500,
+   "title": {
+    "en": "SPEDIDAM",
+    "es": "SPEDIDAM"
+   }
+  },
+  "chatmu-pro-ssa": {
+   "country": "CH",
+   "description": {
+    "en": "Register your works with SSA to collect your royalties",
+    "es": "Registra tus obras en SSA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "SSA",
+    "es": "SSA"
+   }
+  },
+  "chatmu-pro-stim": {
+   "country": "SE",
+   "description": {
+    "en": "Register your works with STIM to collect your royalties",
+    "es": "Registra tus obras en STIM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "STIM",
+    "es": "STIM"
+   }
+  },
+  "chatmu-pro-suisa": {
+   "country": "CH",
+   "description": {
+    "en": "Register your works with SUISA to collect your royalties",
+    "es": "Registra tus obras en SUISA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/suisa.svg",
+   "priority": 500,
+   "title": {
+    "en": "SUISA",
+    "es": "SUISA"
+   }
+  },
+  "chatmu-pro-suissimage": {
+   "country": "CH",
+   "description": {
+    "en": "Register your works with Suissimage to collect your royalties",
+    "es": "Registra tus obras en Suissimage para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/suissimage.svg",
+   "priority": 500,
+   "title": {
+    "en": "Suissimage",
+    "es": "Suissimage"
+   }
+  },
+  "chatmu-pro-tali": {
+   "country": "IL",
+   "description": {
+    "en": "Register your works with TALI to collect your royalties",
+    "es": "Registra tus obras en TALI para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "TALI",
+    "es": "TALI"
+   }
+  },
+  "chatmu-pro-teosto": {
+   "country": "FI",
+   "description": {
+    "en": "Register your works with TEOSTO to collect your royalties",
+    "es": "Registra tus obras en TEOSTO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/teosto.png",
+   "priority": 500,
+   "title": {
+    "en": "TEOSTO",
+    "es": "TEOSTO"
+   }
+  },
+  "chatmu-pro-tono": {
+   "country": "NO",
+   "description": {
+    "en": "Register your works with TONO to collect your royalties",
+    "es": "Registra tus obras en TONO para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/tono.png",
+   "priority": 500,
+   "title": {
+    "en": "TONO",
+    "es": "TONO"
+   }
+  },
+  "chatmu-pro-uacrr": {
+   "country": "UA",
+   "description": {
+    "en": "Register your works with UACRR to collect your royalties",
+    "es": "Registra tus obras en UACRR para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "UACRR",
+    "es": "UACRR"
+   }
+  },
+  "chatmu-pro-ubc": {
+   "country": "BR",
+   "description": {
+    "en": "Register your works with UBC to collect your royalties",
+    "es": "Registra tus obras en UBC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1011,
+   "title": {
+    "en": "UBC",
+    "es": "UBC"
+   }
+  },
+  "chatmu-pro-ucmr-ada": {
+   "country": "RO",
+   "description": {
+    "en": "Register your works with UCMR-ADA to collect your royalties",
+    "es": "Registra tus obras en UCMR-ADA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "UCMR-ADA",
+    "es": "UCMR-ADA"
+   }
+  },
+  "chatmu-pro-unac-sa": {
+   "country": "AO",
+   "description": {
+    "en": "Register your works with UNAC-SA to collect your royalties",
+    "es": "Registra tus obras en UNAC-SA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "UNAC-SA",
+    "es": "UNAC-SA"
+   }
+  },
+  "chatmu-pro-uprs": {
+   "country": "UG",
+   "description": {
+    "en": "Register your works with UPRS to collect your royalties",
+    "es": "Registra tus obras en UPRS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/uprs.png",
+   "priority": 500,
+   "title": {
+    "en": "UPRS",
+    "es": "UPRS"
+   }
+  },
+  "chatmu-pro-vapic": {
+   "country": "XK",
+   "description": {
+    "en": "Register your works with VAPIC to collect your royalties",
+    "es": "Registra tus obras en VAPIC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "VAPIC",
+    "es": "VAPIC"
+   }
+  },
+  "chatmu-pro-vcpmc": {
+   "country": "VN",
+   "description": {
+    "en": "Register your works with VCPMC to collect your royalties",
+    "es": "Registra tus obras en VCPMC para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "VCPMC",
+    "es": "VCPMC"
+   }
+  },
+  "chatmu-pro-vdfs": {
+   "country": "AT",
+   "description": {
+    "en": "Register your works with VdFS to collect your royalties",
+    "es": "Registra tus obras en VdFS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/vdfs.png",
+   "priority": 500,
+   "title": {
+    "en": "VdFS",
+    "es": "VdFS"
+   }
+  },
+  "chatmu-pro-vegap": {
+   "country": "ES",
+   "description": {
+    "en": "Register your works with VEGAP to collect your royalties",
+    "es": "Registra tus obras en VEGAP para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/vegap.png",
+   "priority": 400,
+   "title": {
+    "en": "VEGAP",
+    "es": "VEGAP"
+   }
+  },
+  "chatmu-pro-vevam": {
+   "country": "NL",
+   "description": {
+    "en": "Register your works with VEVAM to collect your royalties",
+    "es": "Registra tus obras en VEVAM para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "VEVAM",
+    "es": "VEVAM"
+   }
+  },
+  "chatmu-pro-vg-bild-kunst": {
+   "country": "DE",
+   "description": {
+    "en": "Register your works with VG Bild-Kunst to collect your royalties",
+    "es": "Registra tus obras en VG Bild-Kunst para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/vg-bild-kunst.svg",
+   "priority": 500,
+   "title": {
+    "en": "VG Bild-Kunst",
+    "es": "VG Bild-Kunst"
+   }
+  },
+  "chatmu-pro-vg-wort": {
+   "country": "DE",
+   "description": {
+    "en": "Register your works with VG WORT to collect your royalties",
+    "es": "Registra tus obras en VG WORT para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/vg-wort.png",
+   "priority": 500,
+   "title": {
+    "en": "VG WORT",
+    "es": "VG WORT"
+   }
+  },
+  "chatmu-pro-visarta": {
+   "country": "RO",
+   "description": {
+    "en": "Register your works with VISARTA to collect your royalties",
+    "es": "Registra tus obras en VISARTA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "VISARTA",
+    "es": "VISARTA"
+   }
+  },
+  "chatmu-pro-visda": {
+   "country": "DK",
+   "description": {
+    "en": "Register your works with VISDA to collect your royalties",
+    "es": "Registra tus obras en VISDA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/visda.png",
+   "priority": 500,
+   "title": {
+    "en": "VISDA",
+    "es": "VISDA"
+   }
+  },
+  "chatmu-pro-wami": {
+   "country": "ID",
+   "description": {
+    "en": "Register your works with WAMI to collect your royalties",
+    "es": "Registra tus obras en WAMI para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/wami.png",
+   "priority": 500,
+   "title": {
+    "en": "WAMI",
+    "es": "WAMI"
+   }
+  },
+  "chatmu-pro-zaiks": {
+   "country": "PL",
+   "description": {
+    "en": "Register your works with ZAiKS to collect your royalties",
+    "es": "Registra tus obras en ZAiKS para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "ZAiKS",
+    "es": "ZAiKS"
+   }
+  },
+  "chatmu-pro-zapa": {
+   "country": "PL",
+   "description": {
+    "en": "Register your works with ZAPA to collect your royalties",
+    "es": "Registra tus obras en ZAPA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "icon": "assets/logos/zapa.png",
+   "priority": 500,
+   "title": {
+    "en": "ZAPA",
+    "es": "ZAPA"
+   }
+  },
+  "chatmu-pro-zimura": {
+   "country": "ZW",
+   "description": {
+    "en": "Register your works with ZIMURA to collect your royalties",
+    "es": "Registra tus obras en ZIMURA para cobrar tus derechos de autor"
+   },
+   "group": "societies",
+   "priority": 1500,
+   "title": {
+    "en": "ZIMURA",
+    "es": "ZIMURA"
+   }
+  },
+  "chatmu-publishing": {
+   "description": {
+    "en": "Register your works and collect your publishing royalties",
+    "es": "Registra tus obras y cobra tus regalías de autor"
+   },
+   "group": "release",
+   "icon": "assets/icons/chatmu-publishing.svg",
+   "priority": 500,
+   "title": {
+    "en": "Publishing",
+    "es": "Publishing"
+   }
+  },
+  "chatmu-radio-promotion": {
+   "description": {
+    "en": "Radio campaign: stations, programmers and spin reports",
+    "es": "Campaña de radio: estaciones, programadores y reporte de spins"
+   },
+   "group": "promotion",
+   "icon": "assets/icons/chatmu-radio-promotion.svg",
+   "priority": 500,
+   "title": {
+    "en": "Radio promotion",
+    "es": "Promoción en radio"
+   }
+  },
+  "chatmu-reaper-compose-core": {
+   "description": {
+    "en": "Write melodies, chords, basslines and drums in REAPER",
+    "es": "Escribe melodías, acordes, bajos y baterías en REAPER"
+   },
+   "group": "studio",
+   "icon": "assets/logos/reaper.png",
+   "priority": 500,
+   "title": {
+    "en": "Compose MIDI in REAPER",
+    "es": "Componer MIDI en REAPER"
+   }
+  },
+  "chatmu-reaper-genre-guide": {
+   "description": {
+    "en": "BPM, key, chords and drums by genre in REAPER",
+    "es": "BPM, tonalidad, acordes y baterías por género en REAPER"
+   },
+   "group": "studio",
+   "icon": "assets/logos/reaper.png",
+   "priority": 500,
+   "title": {
+    "en": "Genres in REAPER",
+    "es": "Géneros en REAPER"
+   }
+  },
+  "chatmu-reaper-make-song": {
+   "description": {
+    "en": "A full song in REAPER: plan, tracks and parts",
+    "es": "Una canción completa en REAPER: plan, pistas y partes"
+   },
+   "group": "studio",
+   "icon": "assets/logos/reaper.png",
+   "priority": 500,
+   "title": {
+    "en": "Make a song in REAPER",
+    "es": "Hacer una canción en REAPER"
+   }
+  },
+  "chatmu-reaper-mix": {
+   "description": {
+    "en": "Mix in REAPER: levels, pan, EQ, compression and reverb",
+    "es": "Mezcla en REAPER: niveles, paneo, EQ, compresión y reverb"
+   },
+   "group": "studio",
+   "icon": "assets/logos/reaper.png",
+   "priority": 500,
+   "title": {
+    "en": "Mix in REAPER",
+    "es": "Mezclar en REAPER"
+   }
+  },
+  "chatmu-reaper-render": {
+   "description": {
+    "en": "Export your REAPER project to WAV, FLAC or MP3",
+    "es": "Exporta tu proyecto de REAPER a WAV, FLAC o MP3"
+   },
+   "group": "studio",
+   "icon": "assets/logos/reaper.png",
+   "priority": 500,
+   "title": {
+    "en": "Export from REAPER",
+    "es": "Exportar desde REAPER"
+   }
+  },
+  "chatmu-reg-agadu-uy": {
+   "country": "UY",
+   "description": {
+    "en": "Register your works with AGADU",
+    "es": "Registra tus obras en AGADU"
+   },
+   "group": "registries",
+   "icon": "assets/logos/agadu-uy.svg",
+   "priority": 300,
+   "title": {
+    "en": "AGADU",
+    "es": "AGADU"
+   }
+  },
+  "chatmu-reg-bn-eda": {
+   "country": "BR",
+   "description": {
+    "en": "Register your works with Fundação Biblioteca Nacional (EDA)",
+    "es": "Registra tus obras en Fundação Biblioteca Nacional (EDA)"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "Fundação Biblioteca Nacional (EDA)",
+    "es": "Fundação Biblioteca Nacional (EDA)"
+   }
+  },
+  "chatmu-reg-bunka-jp": {
+   "country": "JP",
+   "description": {
+    "en": "Register your works with Agency for Cultural Affairs",
+    "es": "Registra tus obras en Agency for Cultural Affairs"
+   },
+   "group": "registries",
+   "priority": 1500,
+   "title": {
+    "en": "Agency for Cultural Affairs",
+    "es": "Agency for Cultural Affairs"
+   }
+  },
+  "chatmu-reg-cenda-cu": {
+   "country": "CU",
+   "description": {
+    "en": "Register your works with CENDA",
+    "es": "Registra tus obras en CENDA"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "CENDA",
+    "es": "CENDA"
+   }
+  },
+  "chatmu-reg-cipc-za": {
+   "country": "ZA",
+   "description": {
+    "en": "Register your works with CIPC",
+    "es": "Registra tus obras en CIPC"
+   },
+   "group": "registries",
+   "priority": 1500,
+   "title": {
+    "en": "CIPC",
+    "es": "CIPC"
+   }
+  },
+  "chatmu-reg-cipo": {
+   "country": "CA",
+   "description": {
+    "en": "Register your works with CIPO",
+    "es": "Registra tus obras en CIPO"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "CIPO",
+    "es": "CIPO"
+   }
+  },
+  "chatmu-reg-copyright-in": {
+   "country": "IN",
+   "description": {
+    "en": "Register your works with Copyright Office of India",
+    "es": "Registra tus obras en Copyright Office of India"
+   },
+   "group": "registries",
+   "priority": 1500,
+   "title": {
+    "en": "Copyright Office of India",
+    "es": "Copyright Office of India"
+   }
+  },
+  "chatmu-reg-dinapi": {
+   "country": "PY",
+   "description": {
+    "en": "Register your works with DINAPI",
+    "es": "Registra tus obras en DINAPI"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "DINAPI",
+    "es": "DINAPI"
+   }
+  },
+  "chatmu-reg-dnda-ar": {
+   "country": "AR",
+   "description": {
+    "en": "Register your works with DNDA Argentina",
+    "es": "Registra tus obras en DNDA Argentina"
+   },
+   "group": "registries",
+   "priority": 1003,
+   "title": {
+    "en": "DNDA Argentina",
+    "es": "DNDA Argentina"
+   }
+  },
+  "chatmu-reg-dnda-co": {
+   "country": "CO",
+   "description": {
+    "en": "Register your works with DNDA Colombia",
+    "es": "Registra tus obras en DNDA Colombia"
+   },
+   "group": "registries",
+   "priority": 1004,
+   "title": {
+    "en": "DNDA Colombia",
+    "es": "DNDA Colombia"
+   }
+  },
+  "chatmu-reg-dnda-pa": {
+   "country": "PA",
+   "description": {
+    "en": "Register your works with DNDA Panamá",
+    "es": "Registra tus obras en DNDA Panamá"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "DNDA Panamá",
+    "es": "DNDA Panamá"
+   }
+  },
+  "chatmu-reg-dpi-hn": {
+   "country": "HN",
+   "description": {
+    "en": "Register your works with Dirección de Propiedad Intelectual Honduras",
+    "es": "Registra tus obras en Dirección de Propiedad Intelectual Honduras"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "Dirección de Propiedad Intelectual Honduras",
+    "es": "Dirección de Propiedad Intelectual Honduras"
+   }
+  },
+  "chatmu-reg-dpma-de": {
+   "country": "DE",
+   "description": {
+    "en": "Register your works with DPMA",
+    "es": "Registra tus obras en DPMA"
+   },
+   "group": "registries",
+   "icon": "assets/logos/dpma-de.svg",
+   "priority": 500,
+   "title": {
+    "en": "DPMA",
+    "es": "DPMA"
+   }
+  },
+  "chatmu-reg-indautor": {
+   "country": "MX",
+   "description": {
+    "en": "Register your works with INDAUTOR",
+    "es": "Registra tus obras en INDAUTOR"
+   },
+   "group": "registries",
+   "icon": "assets/logos/indautor.png",
+   "priority": 2,
+   "title": {
+    "en": "INDAUTOR",
+    "es": "INDAUTOR"
+   }
+  },
+  "chatmu-reg-indecopi": {
+   "country": "PE",
+   "description": {
+    "en": "Register your works with INDECOPI",
+    "es": "Registra tus obras en INDECOPI"
+   },
+   "group": "registries",
+   "priority": 1005,
+   "title": {
+    "en": "INDECOPI",
+    "es": "INDECOPI"
+   }
+  },
+  "chatmu-reg-inpi-fr": {
+   "country": "FR",
+   "description": {
+    "en": "Register your works with INPI",
+    "es": "Registra tus obras en INPI"
+   },
+   "group": "registries",
+   "icon": "assets/logos/inpi-fr.png",
+   "priority": 500,
+   "title": {
+    "en": "INPI",
+    "es": "INPI"
+   }
+  },
+  "chatmu-reg-ipa-au": {
+   "country": "AU",
+   "description": {
+    "en": "Register your works with IP Australia",
+    "es": "Registra tus obras en IP Australia"
+   },
+   "group": "registries",
+   "icon": "assets/logos/ipa-au.svg",
+   "priority": 500,
+   "title": {
+    "en": "IP Australia",
+    "es": "IP Australia"
+   }
+  },
+  "chatmu-reg-ipo-uk": {
+   "country": "GB",
+   "description": {
+    "en": "Register your works with UK IPO",
+    "es": "Registra tus obras en UK IPO"
+   },
+   "group": "registries",
+   "priority": 1500,
+   "title": {
+    "en": "UK IPO",
+    "es": "UK IPO"
+   }
+  },
+  "chatmu-reg-ipophil-ph": {
+   "country": "PH",
+   "description": {
+    "en": "Register your works with IPOPHL",
+    "es": "Registra tus obras en IPOPHL"
+   },
+   "group": "registries",
+   "priority": 1500,
+   "title": {
+    "en": "IPOPHL",
+    "es": "IPOPHL"
+   }
+  },
+  "chatmu-reg-kcc-kr": {
+   "country": "KR",
+   "description": {
+    "en": "Register your works with Korea Copyright Commission",
+    "es": "Registra tus obras en Korea Copyright Commission"
+   },
+   "group": "registries",
+   "icon": "assets/logos/kcc-kr.png",
+   "priority": 500,
+   "title": {
+    "en": "Korea Copyright Commission",
+    "es": "Korea Copyright Commission"
+   }
+  },
+  "chatmu-reg-kecobo": {
+   "country": "KE",
+   "description": {
+    "en": "Register your works with KECOBO",
+    "es": "Registra tus obras en KECOBO"
+   },
+   "group": "registries",
+   "priority": 1500,
+   "title": {
+    "en": "KECOBO",
+    "es": "KECOBO"
+   }
+  },
+  "chatmu-reg-ncac-cn": {
+   "country": "CN",
+   "description": {
+    "en": "Register your works with NCAC",
+    "es": "Registra tus obras en NCAC"
+   },
+   "group": "registries",
+   "priority": 1500,
+   "title": {
+    "en": "NCAC",
+    "es": "NCAC"
+   }
+  },
+  "chatmu-reg-ncc-ng": {
+   "country": "NG",
+   "description": {
+    "en": "Register your works with Nigerian Copyright Commission",
+    "es": "Registra tus obras en Nigerian Copyright Commission"
+   },
+   "group": "registries",
+   "priority": 1500,
+   "title": {
+    "en": "Nigerian Copyright Commission",
+    "es": "Nigerian Copyright Commission"
+   }
+  },
+  "chatmu-reg-onda-do": {
+   "country": "DO",
+   "description": {
+    "en": "Register your works with ONDA",
+    "es": "Registra tus obras en ONDA"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "ONDA",
+    "es": "ONDA"
+   }
+  },
+  "chatmu-reg-rcpi-es": {
+   "country": "ES",
+   "description": {
+    "en": "Register your works with Registro Central de la Propiedad Intelectual",
+    "es": "Registra tus obras en Registro Central de la Propiedad Intelectual"
+   },
+   "group": "registries",
+   "priority": 1007,
+   "title": {
+    "en": "Registro Central de la Propiedad Intelectual",
+    "es": "Registro Central de la Propiedad Intelectual"
+   }
+  },
+  "chatmu-reg-registro-cl": {
+   "country": "CL",
+   "description": {
+    "en": "Register your works with Registro de Propiedad Intelectual Chile",
+    "es": "Registra tus obras en Registro de Propiedad Intelectual Chile"
+   },
+   "group": "registries",
+   "priority": 1006,
+   "title": {
+    "en": "Registro de Propiedad Intelectual Chile",
+    "es": "Registro de Propiedad Intelectual Chile"
+   }
+  },
+  "chatmu-reg-rospatent": {
+   "country": "RU",
+   "description": {
+    "en": "Register your works with Rospatent",
+    "es": "Registra tus obras en Rospatent"
+   },
+   "group": "registries",
+   "priority": 1500,
+   "title": {
+    "en": "Rospatent",
+    "es": "Rospatent"
+   }
+  },
+  "chatmu-reg-rpi-cr": {
+   "country": "CR",
+   "description": {
+    "en": "Register your works with RPI Costa Rica",
+    "es": "Registra tus obras en RPI Costa Rica"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "RPI Costa Rica",
+    "es": "RPI Costa Rica"
+   }
+  },
+  "chatmu-reg-rpi-gt": {
+   "country": "GT",
+   "description": {
+    "en": "Register your works with RPI Guatemala",
+    "es": "Registra tus obras en RPI Guatemala"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "RPI Guatemala",
+    "es": "RPI Guatemala"
+   }
+  },
+  "chatmu-reg-rpi-ni": {
+   "country": "NI",
+   "description": {
+    "en": "Register your works with RPI Nicaragua",
+    "es": "Registra tus obras en RPI Nicaragua"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "RPI Nicaragua",
+    "es": "RPI Nicaragua"
+   }
+  },
+  "chatmu-reg-rpi-sv": {
+   "country": "SV",
+   "description": {
+    "en": "Register your works with RPI El Salvador",
+    "es": "Registra tus obras en RPI El Salvador"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "RPI El Salvador",
+    "es": "RPI El Salvador"
+   }
+  },
+  "chatmu-reg-sapi-ve": {
+   "country": "VE",
+   "description": {
+    "en": "Register your works with SAPI",
+    "es": "Registra tus obras en SAPI"
+   },
+   "group": "registries",
+   "icon": "assets/logos/sapi-ve.png",
+   "priority": 300,
+   "title": {
+    "en": "SAPI",
+    "es": "SAPI"
+   }
+  },
+  "chatmu-reg-senadi": {
+   "country": "EC",
+   "description": {
+    "en": "Register your works with SENADI",
+    "es": "Registra tus obras en SENADI"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "SENADI",
+    "es": "SENADI"
+   }
+  },
+  "chatmu-reg-senapi": {
+   "country": "BO",
+   "description": {
+    "en": "Register your works with SENAPI",
+    "es": "Registra tus obras en SENAPI"
+   },
+   "group": "registries",
+   "priority": 1300,
+   "title": {
+    "en": "SENAPI",
+    "es": "SENAPI"
+   }
+  },
+  "chatmu-reg-usco": {
+   "country": "US",
+   "description": {
+    "en": "Register your works with U.S. Copyright Office",
+    "es": "Registra tus obras en U.S. Copyright Office"
+   },
+   "group": "registries",
+   "priority": 1001,
+   "title": {
+    "en": "U.S. Copyright Office",
+    "es": "U.S. Copyright Office"
+   }
+  },
+  "chatmu-reg-wipo": {
+   "description": {
+    "en": "Register your works with WIPO",
+    "es": "Registra tus obras en WIPO"
+   },
+   "group": "registries",
+   "priority": 1008,
+   "title": {
+    "en": "WIPO",
+    "es": "WIPO"
+   }
+  },
+  "chatmu-release": {
+   "description": {
+    "en": "Plan your release: date, pitch and everything to deliver",
+    "es": "Planea tu lanzamiento: fecha, pitch y lo que hace falta entregar"
+   },
+   "featured": 6,
+   "group": "release",
+   "icon": "assets/icons/chatmu-release.svg",
+   "priority": 1,
+   "title": {
+    "en": "Release plan",
+    "es": "Plan de lanzamiento"
+   }
+  },
+  "chatmu-royalties": {
+   "description": {
+    "en": "Audit your royalty statements and find what you haven't been paid",
+    "es": "Audita tus estados de regalías y encuentra lo que no te han pagado"
+   },
+   "group": "release",
+   "icon": "assets/icons/chatmu-royalties.svg",
+   "priority": 500,
+   "title": {
+    "en": "Royalty audit",
+    "es": "Auditoría de regalías"
+   }
+  },
+  "chatmu-royalty-adami": {
+   "country": "FR",
+   "description": {
+    "en": "Collect your royalties with ADAMI",
+    "es": "Cobra tus regalías con ADAMI"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/adami.svg",
+   "priority": 500,
+   "title": {
+    "en": "ADAMI",
+    "es": "ADAMI"
+   }
+  },
+  "chatmu-royalty-adrev": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with AdRev",
+    "es": "Cobra tus regalías con AdRev"
+   },
+   "group": "royalties",
+   "priority": 1100,
+   "title": {
+    "en": "AdRev",
+    "es": "AdRev"
+   }
+  },
+  "chatmu-royalty-artisti": {
+   "country": "CA",
+   "description": {
+    "en": "Collect your royalties with ARTISTI",
+    "es": "Cobra tus regalías con ARTISTI"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/artisti.png",
+   "priority": 300,
+   "title": {
+    "en": "ARTISTI",
+    "es": "ARTISTI"
+   }
+  },
+  "chatmu-royalty-artlist": {
+   "description": {
+    "en": "Collect your royalties with Artlist",
+    "es": "Cobra tus regalías con Artlist"
+   },
+   "group": "royalties",
+   "priority": 1500,
+   "title": {
+    "en": "Artlist",
+    "es": "Artlist"
+   }
+  },
+  "chatmu-royalty-audiam": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with Audiam",
+    "es": "Cobra tus regalías con Audiam"
+   },
+   "group": "royalties",
+   "priority": 1100,
+   "title": {
+    "en": "Audiam",
+    "es": "Audiam"
+   }
+  },
+  "chatmu-royalty-biem": {
+   "description": {
+    "en": "Collect your royalties with BIEM",
+    "es": "Cobra tus regalías con BIEM"
+   },
+   "group": "royalties",
+   "priority": 1500,
+   "title": {
+    "en": "BIEM",
+    "es": "BIEM"
+   }
+  },
+  "chatmu-royalty-cmrra": {
+   "country": "CA",
+   "description": {
+    "en": "Collect your royalties with CMRRA",
+    "es": "Cobra tus regalías con CMRRA"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/cmrra.png",
+   "priority": 300,
+   "title": {
+    "en": "CMRRA",
+    "es": "CMRRA"
+   }
+  },
+  "chatmu-royalty-cpra": {
+   "country": "CA",
+   "description": {
+    "en": "Collect your royalties with Re:Sound",
+    "es": "Cobra tus regalías con Re:Sound"
+   },
+   "group": "royalties",
+   "priority": 1300,
+   "title": {
+    "en": "Re:Sound",
+    "es": "Re:Sound"
+   }
+  },
+  "chatmu-royalty-downtown-publishing": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with Downtown Music Publishing",
+    "es": "Cobra tus regalías con Downtown Music Publishing"
+   },
+   "group": "royalties",
+   "priority": 1100,
+   "title": {
+    "en": "Downtown Music Publishing",
+    "es": "Downtown Music Publishing"
+   }
+  },
+  "chatmu-royalty-gvl": {
+   "country": "DE",
+   "description": {
+    "en": "Collect your royalties with GVL",
+    "es": "Cobra tus regalías con GVL"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/gvl.png",
+   "priority": 500,
+   "title": {
+    "en": "GVL",
+    "es": "GVL"
+   }
+  },
+  "chatmu-royalty-identifyy": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with Identifyy",
+    "es": "Cobra tus regalías con Identifyy"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/identifyy.png",
+   "priority": 100,
+   "title": {
+    "en": "Identifyy",
+    "es": "Identifyy"
+   }
+  },
+  "chatmu-royalty-iswc-cisac": {
+   "description": {
+    "en": "Collect your royalties with ISWC (CISAC)",
+    "es": "Cobra tus regalías con ISWC (CISAC)"
+   },
+   "group": "royalties",
+   "priority": 1500,
+   "title": {
+    "en": "ISWC (CISAC)",
+    "es": "ISWC (CISAC)"
+   }
+  },
+  "chatmu-royalty-kobalt": {
+   "country": "GB",
+   "description": {
+    "en": "Collect your royalties with Kobalt",
+    "es": "Cobra tus regalías con Kobalt"
+   },
+   "group": "royalties",
+   "priority": 1008,
+   "title": {
+    "en": "Kobalt",
+    "es": "Kobalt"
+   }
+  },
+  "chatmu-royalty-marmoset": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with Marmoset",
+    "es": "Cobra tus regalías con Marmoset"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/marmoset.png",
+   "priority": 100,
+   "title": {
+    "en": "Marmoset",
+    "es": "Marmoset"
+   }
+  },
+  "chatmu-royalty-mcps": {
+   "country": "GB",
+   "description": {
+    "en": "Collect your royalties with MCPS (PRS for Music)",
+    "es": "Cobra tus regalías con MCPS (PRS for Music)"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/mcps.png",
+   "priority": 500,
+   "title": {
+    "en": "MCPS (PRS for Music)",
+    "es": "MCPS (PRS for Music)"
+   }
+  },
+  "chatmu-royalty-music-vine": {
+   "country": "GB",
+   "description": {
+    "en": "Collect your royalties with Music Vine",
+    "es": "Cobra tus regalías con Music Vine"
+   },
+   "group": "royalties",
+   "priority": 1500,
+   "title": {
+    "en": "Music Vine",
+    "es": "Music Vine"
+   }
+  },
+  "chatmu-royalty-musicbed": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with Musicbed",
+    "es": "Cobra tus regalías con Musicbed"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/musicbed.png",
+   "priority": 100,
+   "title": {
+    "en": "Musicbed",
+    "es": "Musicbed"
+   }
+  },
+  "chatmu-royalty-ppl": {
+   "country": "GB",
+   "description": {
+    "en": "Collect your royalties with PPL",
+    "es": "Cobra tus regalías con PPL"
+   },
+   "group": "royalties",
+   "priority": 1009,
+   "title": {
+    "en": "PPL",
+    "es": "PPL"
+   }
+  },
+  "chatmu-royalty-reservoir": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with Reservoir",
+    "es": "Cobra tus regalías con Reservoir"
+   },
+   "group": "royalties",
+   "priority": 1100,
+   "title": {
+    "en": "Reservoir",
+    "es": "Reservoir"
+   }
+  },
+  "chatmu-royalty-riaa-isrc": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with RIAA (US ISRC Agency)",
+    "es": "Cobra tus regalías con RIAA (US ISRC Agency)"
+   },
+   "group": "royalties",
+   "priority": 1100,
+   "title": {
+    "en": "RIAA (US ISRC Agency)",
+    "es": "RIAA (US ISRC Agency)"
+   }
+  },
+  "chatmu-royalty-sena": {
+   "country": "NL",
+   "description": {
+    "en": "Collect your royalties with SENA",
+    "es": "Cobra tus regalías con SENA"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/sena.svg",
+   "priority": 500,
+   "title": {
+    "en": "SENA",
+    "es": "SENA"
+   }
+  },
+  "chatmu-royalty-sentric": {
+   "country": "GB",
+   "description": {
+    "en": "Collect your royalties with Sentric Music",
+    "es": "Cobra tus regalías con Sentric Music"
+   },
+   "group": "royalties",
+   "priority": 1500,
+   "title": {
+    "en": "Sentric Music",
+    "es": "Sentric Music"
+   }
+  },
+  "chatmu-royalty-songtradr-sync": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with Songtradr",
+    "es": "Cobra tus regalías con Songtradr"
+   },
+   "group": "royalties",
+   "priority": 1100,
+   "title": {
+    "en": "Songtradr",
+    "es": "Songtradr"
+   }
+  },
+  "chatmu-royalty-songtrust": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with Songtrust",
+    "es": "Cobra tus regalías con Songtrust"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/songtrust.png",
+   "priority": 6,
+   "title": {
+    "en": "Songtrust",
+    "es": "Songtrust"
+   }
+  },
+  "chatmu-royalty-soundexchange": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with SoundExchange",
+    "es": "Cobra tus regalías con SoundExchange"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/soundexchange.svg",
+   "priority": 2,
+   "title": {
+    "en": "SoundExchange",
+    "es": "SoundExchange"
+   }
+  },
+  "chatmu-royalty-spedidam": {
+   "country": "FR",
+   "description": {
+    "en": "Collect your royalties with SPEDIDAM",
+    "es": "Cobra tus regalías con SPEDIDAM"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/spedidam.png",
+   "priority": 500,
+   "title": {
+    "en": "SPEDIDAM",
+    "es": "SPEDIDAM"
+   }
+  },
+  "chatmu-royalty-the-mlc": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with The MLC",
+    "es": "Cobra tus regalías con The MLC"
+   },
+   "featured": 4,
+   "group": "royalties",
+   "icon": "assets/logos/the-mlc.png",
+   "priority": 1,
+   "title": {
+    "en": "The MLC",
+    "es": "The MLC"
+   }
+  },
+  "chatmu-royalty-the-mlc-correcciones": {
+   "country": "US",
+   "group": "royalties",
+   "icon": "assets/logos/the-mlc.png",
+   "priority": 4,
+   "title": {
+    "en": "The MLC: fix works",
+    "es": "The MLC: corregir obras"
+   }
+  },
+  "chatmu-royalty-tunecore-publishing": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with TuneCore Publishing",
+    "es": "Cobra tus regalías con TuneCore Publishing"
+   },
+   "group": "royalties",
+   "priority": 1007,
+   "title": {
+    "en": "TuneCore Publishing",
+    "es": "TuneCore Publishing"
+   }
+  },
+  "chatmu-royalty-youtube-cms": {
+   "country": "US",
+   "description": {
+    "en": "Collect your royalties with YouTube",
+    "es": "Cobra tus regalías con YouTube"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/youtube-cms.svg",
+   "priority": 5,
+   "title": {
+    "en": "YouTube",
+    "es": "YouTube"
+   }
+  },
+  "chatmu-session-prep": {
+   "description": {
+    "en": "Prep the Ableton session for mixing: names, order and buses",
+    "es": "Prepara la sesión de Ableton para mezclar: nombres, orden y buses"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-session-prep.svg",
+   "priority": 500,
+   "title": {
+    "en": "Prep the mix session",
+    "es": "Preparar la sesión de mezcla"
+   }
+  },
+  "chatmu-show-producer": {
+   "description": {
+    "en": "Produce a full show: venue, sponsors, poster and budget",
+    "es": "Produce un show completo: venue, patrocinios, cartel y presupuesto"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-show-producer.svg",
+   "priority": 500,
+   "title": {
+    "en": "Show production",
+    "es": "Producción de shows"
+   }
+  },
+  "chatmu-show-viability": {
+   "description": {
+    "en": "Estimate how many tickets you can sell in a city",
+    "es": "Calcula cuántos boletos puedes vender en una ciudad"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-show-viability.svg",
+   "priority": 500,
+   "title": {
+    "en": "Ticket forecast",
+    "es": "Cuántos boletos vendes"
+   }
+  },
+  "chatmu-social-campaign": {
+   "description": {
+    "en": "Plan, publish and measure your release's social campaign",
+    "es": "Planea, publica y mide la campaña en redes de tu lanzamiento"
+   },
+   "group": "promotion",
+   "icon": "assets/icons/chatmu-social-campaign.svg",
+   "priority": 500,
+   "title": {
+    "en": "Social campaign",
+    "es": "Campaña en redes"
+   }
+  },
+  "chatmu-social-featurefm-audiencia": {
+   "country": "US",
+   "group": "promotion",
+   "icon": "assets/logos/featurefm.svg",
+   "priority": 100,
+   "title": {
+    "en": "Feature.fm: audience",
+    "es": "Feature.fm: audiencia"
+   }
+  },
+  "chatmu-social-featurefm-futuresave": {
+   "country": "US",
+   "group": "promotion",
+   "icon": "assets/logos/featurefm.svg",
+   "priority": 100,
+   "title": {
+    "en": "Feature.fm: Future Save",
+    "es": "Feature.fm: Future Save"
+   }
+  },
+  "chatmu-social-featurefm-mapa": {
+   "country": "US",
+   "group": "promotion",
+   "icon": "assets/logos/featurefm.svg",
+   "priority": 100,
+   "title": {
+    "en": "Feature.fm: console map",
+    "es": "Feature.fm: mapa de la consola"
+   }
+  },
+  "chatmu-social-featurefm-presave": {
+   "country": "US",
+   "group": "promotion",
+   "icon": "assets/logos/featurefm.svg",
+   "priority": 100,
+   "title": {
+    "en": "Feature.fm: Pre-Save",
+    "es": "Feature.fm: Pre-Save"
+   }
+  },
+  "chatmu-social-featurefm-shortlink-biolink": {
+   "country": "US",
+   "group": "promotion",
+   "icon": "assets/logos/featurefm.svg",
+   "priority": 100,
+   "title": {
+    "en": "Feature.fm: Short Link and Bio Link",
+    "es": "Feature.fm: Short Link y Bio Link"
+   }
+  },
+  "chatmu-social-featurefm-smartlink": {
+   "country": "US",
+   "group": "promotion",
+   "icon": "assets/logos/featurefm.svg",
+   "priority": 100,
+   "title": {
+    "en": "Feature.fm: Smart Link",
+    "es": "Feature.fm: Smart Link"
+   }
+  },
+  "chatmu-studio-afro-cuban-rhythms": {
+   "description": {
+    "en": "Afro-Cuban grooves on the right clave",
+    "es": "Grooves afrocubanos sobre la clave correcta"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-afro-cuban-rhythms.svg",
+   "priority": 500,
+   "title": {
+    "en": "Afro Cuban rhythms",
+    "es": "Ritmos afrocubanos"
+   }
+  },
+  "chatmu-studio-arrangement": {
+   "description": {
+    "en": "Shape the song by sections and energy",
+    "es": "Estructura la canción por secciones y energía"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-arrangement.svg",
+   "priority": 500,
+   "title": {
+    "en": "Arrangement",
+    "es": "Arreglo y estructura"
+   }
+  },
+  "chatmu-studio-automation": {
+   "description": {
+    "en": "Filter sweeps, volume rises and movement with automation",
+    "es": "Barridos de filtro, subidas de volumen y movimiento con automatización"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-automation.svg",
+   "priority": 500,
+   "title": {
+    "en": "Automation",
+    "es": "Automatización"
+   }
+  },
+  "chatmu-studio-bass-lines": {
+   "description": {
+    "en": "Basslines and 808s that follow the chords and lock with the kick",
+    "es": "Bajos y 808 que siguen los acordes y amarran con el bombo"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-bass-lines.svg",
+   "priority": 500,
+   "title": {
+    "en": "Bass lines and 808s",
+    "es": "Líneas de bajo y 808"
+   }
+  },
+  "chatmu-studio-breakbeats": {
+   "description": {
+    "en": "Breakbeats built from funk drumming",
+    "es": "Breakbeats con los elementos de la batería funk"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-breakbeats.svg",
+   "priority": 500,
+   "title": {
+    "en": "Breakbeats",
+    "es": "Breakbeats"
+   }
+  },
+  "chatmu-studio-clone-sound": {
+   "description": {
+    "en": "Recreate a recording's sound in Chatmu Sound",
+    "es": "Recrea el sonido de una grabación en Chatmu Sound"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-clone-sound.svg",
+   "priority": 500,
+   "title": {
+    "en": "Clone a sound",
+    "es": "Clonar un sonido"
+   }
+  },
+  "chatmu-studio-compose-core": {
+   "description": {
+    "en": "Write melodies, chords, basslines and drums in MIDI",
+    "es": "Escribe melodías, acordes, bajos y baterías en MIDI"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-compose-core.svg",
+   "priority": 500,
+   "title": {
+    "en": "Compose MIDI",
+    "es": "Componer MIDI"
+   }
+  },
+  "chatmu-studio-counter-melody": {
+   "description": {
+    "en": "Second voices and counter-melodies that don't fight the lead",
+    "es": "Segundas voces y contramelodías que no pelean con la principal"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-counter-melody.svg",
+   "priority": 500,
+   "title": {
+    "en": "Counter melodies",
+    "es": "Contramelodías"
+   }
+  },
+  "chatmu-studio-drop-buildup": {
+   "description": {
+    "en": "Build-ups and drops with tension and release",
+    "es": "Subidas y drops con tensión y descarga"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-drop-buildup.svg",
+   "priority": 500,
+   "title": {
+    "en": "Build up and drop",
+    "es": "Subida y drop"
+   }
+  },
+  "chatmu-studio-drum-rack": {
+   "description": {
+    "en": "Build and tune a Drum Rack kit",
+    "es": "Arma y afina un kit de batería en Drum Rack"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-drum-rack.svg",
+   "priority": 500,
+   "title": {
+    "en": "Drum kit",
+    "es": "Kit de batería"
+   }
+  },
+  "chatmu-studio-drums-by-genre": {
+   "description": {
+    "en": "Drum patterns by genre",
+    "es": "Patrones de batería según el género"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-drums-by-genre.svg",
+   "priority": 500,
+   "title": {
+    "en": "Drums by genre",
+    "es": "Baterías por género"
+   }
+  },
+  "chatmu-studio-export": {
+   "description": {
+    "en": "Export your song, a section or stems to WAV or MP3",
+    "es": "Exporta tu canción, una parte o los stems en WAV o MP3"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-export.svg",
+   "priority": 500,
+   "title": {
+    "en": "Export the song",
+    "es": "Exportar la canción"
+   }
+  },
+  "chatmu-studio-genre-afrobeats-amapiano": {
+   "description": {
+    "en": "Afrobeats and amapiano with their swing and log drum",
+    "es": "Afrobeats y amapiano con su swing y su log drum"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-afrobeats-amapiano.svg",
+   "priority": 500,
+   "title": {
+    "en": "Afrobeats and amapiano",
+    "es": "Afrobeats y amapiano"
+   }
+  },
+  "chatmu-studio-genre-ambient": {
+   "description": {
+    "en": "Ambient, chill and meditation with evolving pads",
+    "es": "Ambient, chill y meditación con pads que evolucionan"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-ambient.svg",
+   "priority": 500,
+   "title": {
+    "en": "Ambient",
+    "es": "Ambient"
+   }
+  },
+  "chatmu-studio-genre-cinematic": {
+   "description": {
+    "en": "Orchestral, epic or suspense music for film",
+    "es": "Música orquestal, épica o de suspenso para cine"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-cinematic.svg",
+   "priority": 500,
+   "title": {
+    "en": "Cinematic",
+    "es": "Música de cine"
+   }
+  },
+  "chatmu-studio-genre-dark-trap": {
+   "description": {
+    "en": "Dark trap and drill with gliding 808s",
+    "es": "Trap oscuro y drill con 808 deslizantes"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-dark-trap.svg",
+   "priority": 500,
+   "title": {
+    "en": "Dark trap and drill",
+    "es": "Trap oscuro y drill"
+   }
+  },
+  "chatmu-studio-genre-dnb-garage": {
+   "description": {
+    "en": "Drum and bass, jungle, UK garage and dubstep",
+    "es": "Drum and bass, jungle, UK garage y dubstep"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-dnb-garage.svg",
+   "priority": 500,
+   "title": {
+    "en": "Drum and bass and garage",
+    "es": "Drum and bass y garage"
+   }
+  },
+  "chatmu-studio-genre-fusion": {
+   "description": {
+    "en": "Blend two genres into one coherent track",
+    "es": "Mezcla dos géneros en una canción que suene coherente"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-fusion.svg",
+   "priority": 500,
+   "title": {
+    "en": "Genre fusion",
+    "es": "Fusión de géneros"
+   }
+  },
+  "chatmu-studio-genre-hiphop": {
+   "description": {
+    "en": "Boom bap, lo-fi and modern hip hop",
+    "es": "Boom bap, lo-fi y hip hop moderno"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-hiphop.svg",
+   "priority": 500,
+   "title": {
+    "en": "Hip hop",
+    "es": "Hip hop"
+   }
+  },
+  "chatmu-studio-genre-house-techno": {
+   "description": {
+    "en": "DJ-ready house, tech house and techno",
+    "es": "House, tech house y techno listos para DJ"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-house-techno.svg",
+   "priority": 500,
+   "title": {
+    "en": "House and techno",
+    "es": "House y techno"
+   }
+  },
+  "chatmu-studio-genre-jazz": {
+   "description": {
+    "en": "Jazz: ii–V–I, voicings, walking bass and swing",
+    "es": "Jazz: ii–V–I, voicings, walking bass y swing"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-jazz.svg",
+   "priority": 500,
+   "title": {
+    "en": "Jazz",
+    "es": "Jazz"
+   }
+  },
+  "chatmu-studio-genre-latin-tropical": {
+   "description": {
+    "en": "Salsa, cumbia, bachata and merengue with the right clave and tumbao",
+    "es": "Salsa, cumbia, bachata y merengue con su clave y su tumbao"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-latin-tropical.svg",
+   "priority": 500,
+   "title": {
+    "en": "Latin tropical",
+    "es": "Tropical latino"
+   }
+  },
+  "chatmu-studio-genre-oriental-hiphop": {
+   "description": {
+    "en": "Hip hop, trap and drill with an Arabic colour",
+    "es": "Hip hop, trap y drill con color árabe"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-oriental-hiphop.svg",
+   "priority": 500,
+   "title": {
+    "en": "Hip hop with Arabic colour",
+    "es": "Hip hop con color árabe"
+   }
+  },
+  "chatmu-studio-genre-pop": {
+   "description": {
+    "en": "Modern pop with the hook in the first 10 seconds",
+    "es": "Pop moderno con el hook en los primeros 10 segundos"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-pop.svg",
+   "priority": 500,
+   "title": {
+    "en": "Pop",
+    "es": "Pop"
+   }
+  },
+  "chatmu-studio-genre-reggaeton": {
+   "description": {
+    "en": "Reggaetón with dembow, tresillo bass and its progressions",
+    "es": "Reggaetón con dembow, bajo en tresillo y sus progresiones"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-reggaeton.svg",
+   "priority": 500,
+   "title": {
+    "en": "Reggaeton",
+    "es": "Reggaetón"
+   }
+  },
+  "chatmu-studio-genre-regional-mx": {
+   "description": {
+    "en": "Corridos tumbados, sierreño, norteño and banda",
+    "es": "Corridos tumbados, sierreño, norteño y banda"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-regional-mx.svg",
+   "priority": 500,
+   "title": {
+    "en": "Regional Mexican",
+    "es": "Regional mexicano"
+   }
+  },
+  "chatmu-studio-genre-rnb": {
+   "description": {
+    "en": "R&B and neo-soul with extended chords and laid-back swing",
+    "es": "R&B y neo soul con acordes extendidos y swing relajado"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-rnb.svg",
+   "priority": 500,
+   "title": {
+    "en": "R&B and neo soul",
+    "es": "R&B y neo soul"
+   }
+  },
+  "chatmu-studio-genre-rock": {
+   "description": {
+    "en": "Riff-first rock with double-tracked guitars and live-feel drums",
+    "es": "Rock desde el riff, con guitarras dobladas y batería humana"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-rock.svg",
+   "priority": 500,
+   "title": {
+    "en": "Rock",
+    "es": "Rock"
+   }
+  },
+  "chatmu-studio-genre-templates": {
+   "description": {
+    "en": "Starter templates by genre",
+    "es": "Plantillas de arranque por género"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-templates.svg",
+   "priority": 500,
+   "title": {
+    "en": "Genre templates",
+    "es": "Plantillas por género"
+   }
+  },
+  "chatmu-studio-guide-vocal": {
+   "description": {
+    "en": "Hear your lyrics sung on the melody before recording them",
+    "es": "Escucha tu letra cantada sobre la melodía antes de grabarla"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-guide-vocal.svg",
+   "priority": 500,
+   "title": {
+    "en": "Guide vocal",
+    "es": "Voz guía"
+   }
+  },
+  "chatmu-studio-harmonize-melody": {
+   "description": {
+    "en": "Put chords under a melody you already have",
+    "es": "Pon acordes debajo de una melodía que ya tienes"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-harmonize-melody.svg",
+   "priority": 500,
+   "title": {
+    "en": "Harmonize a melody",
+    "es": "Armonizar una melodía"
+   }
+  },
+  "chatmu-studio-harmony": {
+   "description": {
+    "en": "Chord progressions with function, genre colour and good voicings",
+    "es": "Progresiones de acordes con función, color de género y buenos voicings"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-harmony.svg",
+   "priority": 500,
+   "title": {
+    "en": "Harmony and chords",
+    "es": "Armonía y acordes"
+   }
+  },
+  "chatmu-studio-harmony-voicing": {
+   "description": {
+    "en": "Chord progressions and voicings",
+    "es": "Progresiones y voicings de acordes"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-harmony-voicing.svg",
+   "priority": 500,
+   "title": {
+    "en": "Progressions and voicings",
+    "es": "Progresiones y voicings"
+   }
+  },
+  "chatmu-studio-hook-melody": {
+   "description": {
+    "en": "Hooks and melodies that stick",
+    "es": "Hooks y melodías que se quedan en la cabeza"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-hook-melody.svg",
+   "priority": 500,
+   "title": {
+    "en": "Catchy hooks",
+    "es": "Melodías pegajosas"
+   }
+  },
+  "chatmu-studio-humanize": {
+   "description": {
+    "en": "Swing, timing and velocity so MIDI feels played",
+    "es": "Swing, timing y velocidad para que el MIDI suene tocado"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-humanize.svg",
+   "priority": 500,
+   "title": {
+    "en": "Humanize MIDI",
+    "es": "Humanizar el MIDI"
+   }
+  },
+  "chatmu-studio-listen-troubleshooting": {
+   "description": {
+    "en": "Listen to your Ableton session reliably",
+    "es": "Escucha tu sesión de Ableton sin errores"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-listen-troubleshooting.svg",
+   "priority": 500,
+   "title": {
+    "en": "Listen to the session",
+    "es": "Escuchar la sesión"
+   }
+  },
+  "chatmu-studio-lyrics-prosody": {
+   "description": {
+    "en": "Write lyrics that sit naturally on the melody",
+    "es": "Escribe letras que caen bien sobre la melodía"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-lyrics-prosody.svg",
+   "priority": 500,
+   "title": {
+    "en": "Singable lyrics",
+    "es": "Letra que se canta"
+   }
+  },
+  "chatmu-studio-make-song": {
+   "description": {
+    "en": "A full song from one request: idea, arrangement, mix and master",
+    "es": "Una canción completa desde una frase: idea, arreglo, mezcla y máster"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-make-song.svg",
+   "priority": 1,
+   "title": {
+    "en": "Make a full song",
+    "es": "Hacer una canción completa"
+   }
+  },
+  "chatmu-studio-melody-over-chords": {
+   "description": {
+    "en": "Read every bar's chord and write melodies over it",
+    "es": "Lee los acordes de cada compás y escribe melodías encima"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-melody-over-chords.svg",
+   "priority": 500,
+   "title": {
+    "en": "Melody over chords",
+    "es": "Melodía sobre acordes"
+   }
+  },
+  "chatmu-studio-record": {
+   "description": {
+    "en": "Record in Ableton with count-in, arming and quantization",
+    "es": "Graba en Ableton con conteo, armado y cuantización"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-record.svg",
+   "priority": 500,
+   "title": {
+    "en": "Record",
+    "es": "Grabar"
+   }
+  },
+  "chatmu-studio-reference": {
+   "description": {
+    "en": "Compare your mix with a reference song at matched loudness",
+    "es": "Compara tu mezcla con una canción de referencia al mismo volumen"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-reference.svg",
+   "priority": 500,
+   "title": {
+    "en": "Compare with a reference",
+    "es": "Comparar con una referencia"
+   }
+  },
+  "chatmu-studio-remake-song": {
+   "description": {
+    "en": "Turn a song into an editable Ableton project",
+    "es": "Convierte una canción en un proyecto de Ableton editable"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-remake-song.svg",
+   "priority": 500,
+   "title": {
+    "en": "Remake a song",
+    "es": "Rehacer una canción"
+   }
+  },
+  "chatmu-studio-sampling": {
+   "description": {
+    "en": "Dig, chop and flip a sample into a new beat",
+    "es": "Busca, corta y transforma un sample en un beat nuevo"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sampling.svg",
+   "priority": 500,
+   "title": {
+    "en": "Sampling",
+    "es": "Samplear"
+   }
+  },
+  "chatmu-studio-separate-stems": {
+   "description": {
+    "en": "Split a song into vocals, drums, bass and other instruments",
+    "es": "Separa una canción en voz, batería, bajo y demás instrumentos"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-separate-stems.svg",
+   "priority": 3,
+   "title": {
+    "en": "Separate stems",
+    "es": "Separar stems"
+   }
+  },
+  "chatmu-studio-session-vs-arrangement": {
+   "description": {
+    "en": "Tell Session from Arrangement in Ableton to play or move the music",
+    "es": "Entiende Session y Arrangement en Ableton para tocar o mover la música"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-session-vs-arrangement.svg",
+   "priority": 500,
+   "title": {
+    "en": "Session and Arrangement",
+    "es": "Session y Arrangement"
+   }
+  },
+  "chatmu-studio-sidechain": {
+   "description": {
+    "en": "Sidechain and pumping from the kick, with values by genre",
+    "es": "Sidechain y pumping desde el bombo, con valores por género"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sidechain.svg",
+   "priority": 500,
+   "title": {
+    "en": "Sidechain",
+    "es": "Sidechain"
+   }
+  },
+  "chatmu-studio-song-structure": {
+   "description": {
+    "en": "Song structure: intro, verse, chorus and bridge",
+    "es": "Estructura de la canción: intro, verso, coro y puente"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-song-structure.svg",
+   "priority": 500,
+   "title": {
+    "en": "Song structure",
+    "es": "Estructura de la canción"
+   }
+  },
+  "chatmu-studio-sound": {
+   "description": {
+    "en": "Control Chatmu Sound: knobs, modulations and presets",
+    "es": "Controla Chatmu Sound: perillas, modulaciones y presets"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sound.svg",
+   "priority": 500,
+   "title": {
+    "en": "Synth control",
+    "es": "Controlar el sintetizador"
+   }
+  },
+  "chatmu-studio-sound-design": {
+   "description": {
+    "en": "Any sound in Chatmu Sound, by instrument, genre or character",
+    "es": "Cualquier sonido en Chatmu Sound, por instrumento, género o carácter"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sound-design.svg",
+   "priority": 500,
+   "title": {
+    "en": "Sound design",
+    "es": "Diseño de sonido"
+   }
+  },
+  "chatmu-studio-sound-profile-build": {
+   "description": {
+    "en": "Learn how your project sounds from your sessions and masters",
+    "es": "Aprende cómo suena tu proyecto a partir de tus sesiones y másters"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sound-profile-build.svg",
+   "priority": 500,
+   "title": {
+    "en": "Learn your sound",
+    "es": "Aprender tu sonido"
+   }
+  },
+  "chatmu-studio-sound-profile-edit": {
+   "description": {
+    "en": "Edit the rules of your sound profile",
+    "es": "Edita las reglas de tu perfil de sonido"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sound-profile-edit.svg",
+   "priority": 500,
+   "title": {
+    "en": "Edit your sound",
+    "es": "Editar tu sonido"
+   }
+  },
+  "chatmu-studio-sound-profile-produce": {
+   "description": {
+    "en": "Sketches in your own sound: your template, samples and chains",
+    "es": "Bocetos con tu propio sonido: tu plantilla, tus samples y tus cadenas"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-sound-profile-produce.svg",
+   "priority": 500,
+   "title": {
+    "en": "Produce with your sound",
+    "es": "Producir con tu sonido"
+   }
+  },
+  "chatmu-studio-spatial-panning": {
+   "description": {
+    "en": "Panning and depth that still work in mono",
+    "es": "Paneo y profundidad que funcionan también en mono"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-spatial-panning.svg",
+   "priority": 500,
+   "title": {
+    "en": "Panning and depth",
+    "es": "Paneo y profundidad"
+   }
+  },
+  "chatmu-studio-synth": {
+   "description": {
+    "en": "Control the previous synth",
+    "es": "Controla el sintetizador anterior"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-synth.svg",
+   "priority": 500,
+   "title": {
+    "en": "Synth control (legacy)",
+    "es": "Controlar el sintetizador (anterior)"
+   }
+  },
+  "chatmu-studio-track-organization": {
+   "description": {
+    "en": "Rename, reorder, group and color your tracks",
+    "es": "Renombra, ordena, agrupa y colorea tus pistas"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-track-organization.svg",
+   "priority": 500,
+   "title": {
+    "en": "Organize tracks",
+    "es": "Ordenar las pistas"
+   }
+  },
+  "chatmu-studio-verify-ai": {
+   "description": {
+    "en": "Measure how AI-like a song sounds before and after a remake",
+    "es": "Mide cuánto suena a IA una canción antes y después de rehacerla"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-verify-ai.svg",
+   "priority": 500,
+   "title": {
+    "en": "AI detection check",
+    "es": "Medir detección de IA"
+   }
+  },
+  "chatmu-studio-vocal-chops": {
+   "description": {
+    "en": "Chop a vocal into syllables, tune them and play the melody",
+    "es": "Corta una voz en sílabas, afínalas y toca la melodía"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-vocal-chops.svg",
+   "priority": 500,
+   "title": {
+    "en": "Vocal chops",
+    "es": "Vocal chops"
+   }
+  },
+  "chatmu-studio-world-scales": {
+   "description": {
+    "en": "Arabic maqam and Indian raga, with their drone and ornaments",
+    "es": "Maqam árabe y raga indio, con su dron y sus adornos"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-world-scales.svg",
+   "priority": 500,
+   "title": {
+    "en": "Maqam and raga",
+    "es": "Maqam y raga"
+   }
+  },
+  "chatmu-studiopro-compose-core": {
+   "description": {
+    "en": "Write melodies, chords, basslines and drums in Studio Pro",
+    "es": "Escribe melodías, acordes, bajos y baterías en Studio Pro"
+   },
+   "group": "studio",
+   "priority": 1500,
+   "title": {
+    "en": "Compose MIDI in Studio Pro",
+    "es": "Componer MIDI en Studio Pro"
+   }
+  },
+  "chatmu-studiopro-export": {
+   "description": {
+    "en": "Export your song or stems from Studio Pro",
+    "es": "Exporta tu canción o los stems desde Studio Pro"
+   },
+   "group": "studio",
+   "priority": 1500,
+   "title": {
+    "en": "Export from Studio Pro",
+    "es": "Exportar desde Studio Pro"
+   }
+  },
+  "chatmu-studiopro-genre-guide": {
+   "description": {
+    "en": "BPM, key, chords and drums by genre in Studio Pro",
+    "es": "BPM, tonalidad, acordes y baterías por género en Studio Pro"
+   },
+   "group": "studio",
+   "priority": 1500,
+   "title": {
+    "en": "Genres in Studio Pro",
+    "es": "Géneros en Studio Pro"
+   }
+  },
+  "chatmu-studiopro-make-song": {
+   "description": {
+    "en": "A full song in Studio Pro: plan, parts and instruments",
+    "es": "Una canción completa en Studio Pro: plan, partes e instrumentos"
+   },
+   "group": "studio",
+   "priority": 1500,
+   "title": {
+    "en": "Make a song in Studio Pro",
+    "es": "Hacer una canción en Studio Pro"
+   }
+  },
+  "chatmu-studiopro-mix": {
+   "description": {
+    "en": "Mix in Studio Pro: faders, pan and effects",
+    "es": "Mezcla en Studio Pro: faders, paneo y efectos"
+   },
+   "group": "studio",
+   "priority": 1500,
+   "title": {
+    "en": "Mix in Studio Pro",
+    "es": "Mezclar en Studio Pro"
+   }
+  },
+  "chatmu-studiopro-session": {
+   "description": {
+    "en": "Read, organize and record your Studio Pro session",
+    "es": "Lee, ordena y graba tu sesión de Studio Pro"
+   },
+   "group": "studio",
+   "priority": 1500,
+   "title": {
+    "en": "Studio Pro session",
+    "es": "Sesión de Studio Pro"
+   }
+  },
+  "chatmu-sync-licensing": {
+   "description": {
+    "en": "Prep your catalog for film, TV and ads, and negotiate the license",
+    "es": "Prepara tu catálogo para cine, TV y publicidad, y negocia la licencia"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-sync-licensing.svg",
+   "priority": 500,
+   "title": {
+    "en": "Sync licensing",
+    "es": "Sync para cine y TV"
+   }
+  },
+  "chatmu-tour-routing": {
+   "description": {
+    "en": "Plan your tour route and anchor dates",
+    "es": "Planea la ruta de tu gira y las fechas ancla"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-tour-routing.svg",
+   "priority": 500,
+   "title": {
+    "en": "Tour routing",
+    "es": "Ruta de gira"
+   }
+  },
+  "chatmu-video-content": {
+   "description": {
+    "en": "Lyric videos, visualizers and 9:16 videos with templates",
+    "es": "Lyric videos, visualizers y videos 9:16 con plantillas"
+   },
+   "group": "promotion",
+   "icon": "assets/icons/chatmu-video-content.svg",
+   "priority": 500,
+   "title": {
+    "en": "Short music videos",
+    "es": "Videos musicales cortos"
+   }
+  }
+ },
+ "version": 1
+}
