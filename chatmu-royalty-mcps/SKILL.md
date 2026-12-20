@@ -4,7 +4,7 @@ description: >
   Registra, reclama y reconcilia regalías en MCPS (PRS for Music) (Regalías mechanical) usando el
   navegador del artista. Úsala SIEMPRE que el usuario pida "cobrar regalías",
   "reclamar mis canciones en MCPS (PRS for Music)", "revisar si me deben", "registrar mi
-  catálogo en MCPS (PRS for Music)", "SoundExchange", "MLC", "neighboring rights", o cuando
+  catálogo en MCPS (PRS for Music)", o cuando
   haya que cruzar el catálogo de Chatmu con lo que la entidad tiene registrado,
   aunque no diga "skill".
 compatibility: claude.ai

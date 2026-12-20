@@ -4,7 +4,7 @@ description: >
   Registra, reclama y reconcilia regalías en Downtown Music Publishing (Administración de publishing) usando el
   navegador del artista. Úsala SIEMPRE que el usuario pida "cobrar regalías",
   "reclamar mis canciones en Downtown Music Publishing", "revisar si me deben", "registrar mi
-  catálogo en Downtown Music Publishing", "SoundExchange", "MLC", "neighboring rights", o cuando
+  catálogo en Downtown Music Publishing", o cuando
   haya que cruzar el catálogo de Chatmu con lo que la entidad tiene registrado,
   aunque no diga "skill".
 compatibility: claude.ai

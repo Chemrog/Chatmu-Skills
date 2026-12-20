@@ -13,14 +13,14 @@ subcategory: registries
 shortDesc: >-
   Registra obras ante Registro de Propiedad Intelectual (Chile) y entrega comprobantes.
 tags: [copyright, registration, evidence, registro-de-obra, proteger-obra, copyright-office, registro-cl, cl]
-version: "1.0"
+version: "1.1"
 ---
 
 # Registro de Propiedad Intelectual — Registro de obra (Chile)
 
 **País:** Chile
 
-- Web: https://www.registropi.cl
+- Web: https://www.propiedadintelectual.gob.cl
 - Portal: https://www.registropi.cl
 - Formularios: Solicitud de registro de obra musical
 - Costo: consultar
@@ -31,7 +31,6 @@ version: "1.0"
 - [Inscribe obras intelectuales en línea](https://www.patrimoniocultural.gob.cl/servicios/inscribe-obras-intelectuales-en-linea) (online)
 - [Inscribe obras (guía)](https://www.propiedadintelectual.gob.cl/servicios/1-inscribe-obras) (guide)
 - Auth detectado: unknown
-- URL final de login: https://www.registropi.cl
 
 ## Antes de empezar: qué significa registrar
 
@@ -39,6 +38,12 @@ En la mayoría de países el derecho de autor **nace con la obra** (Convenio de
 Berne); el registro **no es obligatorio**. Sirve como **prueba** de autoría y
 fecha. En EE.UU. sí conviene registrar antes de demandar (daños estatutarios).
 Díselo al artista en una frase, sin dar cátedra.
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: Plataforma CRIN con cuenta (Clave Única, RUT o pasaporte), abierta a cualquier persona: titulares, título, género, tipo y archivo de la obra; pago por Tesorería. Los fonogramas van por otra vía. **La URL anterior (registropi.cl) no resuelve.**
+
+No hay tutorial de YouTube de los últimos 12 meses que muestre este flujo. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 

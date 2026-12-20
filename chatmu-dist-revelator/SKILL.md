@@ -13,7 +13,7 @@ subcategory: distribution
 shortDesc: >-
   Sube y publica un release en Revelator con el navegador del artista.
 tags: [distribution, release, upload, distributor, spotify, apple-music, dsp, distribuir, lanzamiento, revelator, global]
-version: "1.0"
+version: "1.1"
 ---
 
 # Revelator — Distribución de un lanzamiento
@@ -25,10 +25,20 @@ version: "1.0"
 - Dashboard: https://auth.revelator.pro/
 - Precio/plan: % / white-label
 - Notas: API REST completa; requiere onboarding/contrato. Ideal para distribución propia de Chatmu.
-- Perfil de flujo: api_preferred
+- Perfil de flujo: label_workflow (acceso por contrato o invitación, sin formulario público; antes figuraba como api_preferred)
 - Auth detectado: password
 - URL final de login: https://auth.revelator.pro/
 - Verificación: URL verificada.
+
+## Estado del flujo (léelo antes de actuar)
+
+La sección **Flujo** es **genérica y no está validada con tutoriales**: en los últimos 12 meses solo hay
+**un** tutorial específico de Revelator Pro de un canal independiente (MuzeVaib, 2026-08-23,
+https://www.youtube.com/watch?v=O-upMiKweOU, en hindi, con posible promoción), y los demás videos son
+comparativas de distribución white-label. No hay base para describir pantallas ni etiquetas. Revelator se
+contrata por onboarding/contrato (B2B) y no se vio un formulario público de alta. **Sin ✓ en ninguna etiqueta.**
+Si la pantalla real no coincide, **manda la pantalla** (`browser_screenshot` + `browser_read`) y sigue lo que
+ves, no esta página. Las etiquetas pueden estar en otro idioma: busca por significado.
 
 ## Regla de oro
 
@@ -47,7 +57,7 @@ presente para dar Allow, detente y pídeselo.
    - Tipo: Single / EP / Album.
    - Título del release y de cada track.
    - Género principal y secundario, idioma.
-   - Fecha de lanzamiento (mínimo 14 días; si es menos, avisa).
+   - Fecha de lanzamiento (el plazo mínimo varía por plataforma y plan; usa el primer día que permita el selector y avisa si es muy pronto).
    - Sello o "Independiente", línea © y línea ℗ (año + titular).
    - ISRC (opcional; si no hay, se asigna), UPC (si aplica).
    - Créditos: compositores, letristas, productores, intérpretes y rol.
@@ -57,10 +67,12 @@ presente para dar Allow, detente y pídeselo.
 3. Verifica que tengas **URLs públicas HTTPS** de audio y portada para
    `browser_upload`.
 
-> **Límite real:** `browser_upload` acepta archivos de **máximo 10 MB**. Un WAV
-> master casi siempre pesa más. Si el audio pesa más de 10 MB, **no intentes
-> subirlo con la tool**: pide al usuario que arrastre el WAV al campo de la página
-> y tú sigues con el resto. La portada normalmente sí cabe.
+> **`browser_upload` ya no tiene tope de 10 MB.** Con Chatmu Browser 0.1.6 o más reciente, la
+> extensión descarga el archivo y lo pasa a la página por partes, así que un WAV master grande
+> sube bien **si está en el almacenamiento de Chatmu** (`data.chatmu.io`, `*.chatmu.io` o R2). Si el
+> archivo está solo en el disco del usuario, primero hay que subirlo a Chatmu (Chatmu Desktop lo hace
+> solo; en la web, el usuario lo adjunta al chat y usas esa URL). Si la extensión es anterior, pide
+> al usuario que arrastre el WAV al campo y sigues con el resto.
 
 ### Perfil: API primero
 
@@ -71,7 +83,7 @@ Revelator tiene API (rest). Si el usuario es cliente/partner con credenciales de
 ## Flujo
 
 ### 1. Permisos y apertura
-1. `browser_allow_sites` con `["https://revelator.com", "https://auth.revelator.pro/", "https://auth.revelator.pro/"]`
+1. `browser_allow_sites` con `["https://revelator.com", "https://auth.revelator.pro/"]`
    (máx. 20). Pide al usuario que apruebe en Chrome.
 2. `browser_open` en `https://auth.revelator.pro/`.
 
@@ -100,9 +112,10 @@ Llena en el orden en que la página los pida. Usa `browser_read` antes de cada
 API: artists → releases → distribution → analytics.
 
 ### 5. Archivos
-1. Portada: `browser_upload` con la URL pública (≤10 MB).
-2. Audio: si pesa ≤10 MB, `browser_upload`; si no, pide al usuario que lo
-   arrastre manualmente y espera a que confirme.
+1. Portada: `browser_upload` con la URL pública (en el almacenamiento de Chatmu).
+2. Audio: `browser_upload` con la URL pública del WAV en el almacenamiento de Chatmu (sin tope de 10 MB
+   desde Chatmu Browser 0.1.6). Si la extensión es anterior, pide al usuario que arrastre el WAV
+   manualmente y espera a que confirme.
 3. Espera a que termine el procesamiento (`browser_wait` con el texto de
    "uploaded"/"processing"/"complete").
 4. Si hay waveform/preview, verifica que el track correcto quedó asociado.
@@ -130,7 +143,7 @@ API: artists → releases → distribution → analytics.
 - Si hubo errores de metadata, explica en palabras simples y ofrece corregirlos.
 
 ## Requisitos de archivo
-Según spec
+No confirmados para Revelator. Usa los del pre-flight (WAV, portada cuadrada) y deja que el formulario valide y avise.
 
 
 
@@ -140,10 +153,14 @@ Según spec
   está en un menú lateral.
 - **Error de metadata:** lee el mensaje exacto y corrige solo ese campo.
 - **Sesión expirada:** vuelve al paso 2.
-- **Audio >10 MB:** el usuario lo sube a mano; tú continúas.
+- **El WAV no sube:** confirma que la URL esté en el almacenamiento de Chatmu (`data.chatmu.io`, `*.chatmu.io` o R2) y que Chatmu Browser sea 0.1.6 o más reciente; si es anterior o el archivo solo está en el disco del usuario, que lo arrastre él al campo y tú continúas.
 - **Pago/checkout:** si hay que pagar, **detente** y deja que el usuario pague.
   Nunca ingreses tarjetas.
 
 ## Éxito
 El release queda en estado "submitted"/"in review" y el usuario ve su ID o
 confirmación. Si la plataforma manda email de confirmación, recuérdale revisarlo.
+
+## Pendiente de validar con una cuenta real
+Todo el flujo: etiquetas, orden de pantallas, si hay API o UI según el contrato, requisitos de archivo, tiendas,
+splits/créditos y cobros. Revelator es B2B: confirma con el usuario que ya tiene acceso antes de abrir el navegador.

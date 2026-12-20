@@ -13,7 +13,7 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en APA (Paraguay) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, apa, py]
-version: "1.0"
+version: "1.1"
 ---
 
 # APA — Registro de obras (Paraguay)
@@ -21,7 +21,7 @@ version: "1.0"
 **País:** Paraguay · **Región:** LATAM
 
 - Web: https://www.apa.org.py
-- Portal: https://www.apa.org.py
+- Portal: https://mi.apa.org.py/login
 - Ruta típica: Registro de obras
 - Auth detectado: password+email
 - URL final de login: https://www.apa.org.py
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: portal de socios en mi.apa.org.py/login, solicitud de ingreso y requisitos en la web, y declaración de obras en línea (declarante, título, tipo, género, duración, expediente DINAPI, hasta 8 titulares con rol y porcentajes de ejecución, mecánico y sincronización, adjuntos); después hay una declaración jurada firmada e impresa en oficina. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos del release o de la obra los confirma el usuario.
 
 ## Regla de oro
 

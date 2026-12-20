@@ -1,0 +1,117 @@
+# slug	nombre_es	nombre_en	grupo	glifo_lucide
+chatmu-analytics	Analítica del artista	Artist analytics	business	chart-line
+chatmu-anr	A&R y búsqueda de talento	A&R and talent scouting	business	binoculars
+chatmu-artist-report	Reporte del artista	Artist report	business	file-chart-column
+chatmu-booking	Booking de shows	Show booking	business	ticket
+chatmu-brand-partnerships	Alianzas con marcas	Brand partnerships	business	handshake
+chatmu-career-roadmap	Plan de carrera	Career roadmap	business	route
+chatmu-content-strategy	Estrategia de contenido	Content strategy	promotion	clapperboard
+chatmu-contract-drafting	Redacción de contratos	Contract drafting	legal	pen-line
+chatmu-contracts	Plantillas de contratos	Contract templates	legal	file-signature
+chatmu-distribution	Distribución digital	Digital distribution	release	send
+chatmu-emerging-artist	Lanzar a un artista nuevo	Launch a new artist	business	sprout
+chatmu-fan-dna	ADN de tus fans	Fan DNA	business	fingerprint
+chatmu-flow-capture	Capturar un flujo	Capture a flow	release	scan-line
+chatmu-label-roster	Roster de sellos	Label rosters	business	library-big
+chatmu-manager	Manager del artista	Artist manager	business	briefcase-business
+chatmu-market-research	Investigación de mercado	Market research	business	globe
+chatmu-master-chain	Cadena de masterización	Mastering chain	studio	link
+chatmu-master-check	Revisar el máster	Master check	studio	badge-check
+chatmu-merch	Merch	Merch	business	shirt
+chatmu-mix-by-genre	Mezcla por género	Mix by genre	studio	sliders-vertical
+chatmu-mix-compression	Compresión	Compression	studio	shrink
+chatmu-mix-effects	Efectos de mezcla	Mix effects	studio	sparkle
+chatmu-mix-eq	Ecualización	EQ	studio	audio-lines
+chatmu-mixing-progressive	Mezcla paso a paso	Mix step by step	studio	list-ordered
+chatmu-music-browser	Elegir la plataforma correcta	Pick the right platform	release	compass
+chatmu-music-supervision	Supervisión musical	Music supervision	business	film
+chatmu-onboarding	Primeros pasos	Getting started	business	flag
+chatmu-playlist-pitching	Pitch a playlists	Playlist pitching	promotion	list-music
+chatmu-pr-presskit	Prensa y press kit	Press and press kit	promotion	newspaper
+chatmu-publishing	Publishing	Publishing	release	book-open-text
+chatmu-radio-promotion	Promoción en radio	Radio promotion	promotion	radio
+chatmu-release	Plan de lanzamiento	Release plan	release	calendar-check
+chatmu-royalties	Auditoría de regalías	Royalty audit	release	coins
+chatmu-session-prep	Preparar la sesión de mezcla	Prep the mix session	studio	layers
+chatmu-show-producer	Producción de shows	Show production	business	theater
+chatmu-show-viability	Cuántos boletos vendes	Ticket forecast	business	calculator
+chatmu-social-campaign	Campaña en redes	Social campaign	promotion	megaphone
+chatmu-studio-afro-cuban-rhythms	Ritmos afrocubanos	Afro Cuban rhythms	studio	drum
+chatmu-studio-arrangement	Arreglo y estructura	Arrangement	studio	layout-list
+chatmu-studio-automation	Automatización	Automation	studio	spline
+chatmu-studio-bass-lines	Líneas de bajo y 808	Bass lines and 808s	studio	activity
+chatmu-studio-breakbeats	Breakbeats	Breakbeats	studio	scissors
+chatmu-studio-clone-sound	Clonar un sonido	Clone a sound	studio	copy
+chatmu-studio-compose-core	Componer MIDI	Compose MIDI	studio	piano
+chatmu-studio-counter-melody	Contramelodías	Counter melodies	studio	git-merge
+chatmu-studio-drum-rack	Kit de batería	Drum kit	studio	grid-3x3
+chatmu-studio-export	Exportar la canción	Export the song	studio	download
+chatmu-studio-genre-afrobeats-amapiano	Afrobeats y amapiano	Afrobeats and amapiano	studio	sun
+chatmu-studio-genre-ambient	Ambient	Ambient	studio	cloud
+chatmu-studio-genre-cinematic	Música de cine	Cinematic	studio	popcorn
+chatmu-studio-genre-dark-trap	Trap oscuro y drill	Dark trap and drill	studio	moon
+chatmu-studio-genre-dnb-garage	Drum and bass y garage	Drum and bass and garage	studio	zap
+chatmu-studio-genre-fusion	Fusión de géneros	Genre fusion	studio	blend
+chatmu-studio-genre-hiphop	Hip hop	Hip hop	studio	mic-vocal
+chatmu-studio-genre-house-techno	House y techno	House and techno	studio	disc-3
+chatmu-studio-genre-jazz	Jazz	Jazz	studio	music-2
+chatmu-studio-genre-latin-tropical	Tropical latino	Latin tropical	studio	palmtree
+chatmu-studio-genre-oriental-hiphop	Hip hop con color árabe	Hip hop with Arabic colour	studio	moon-star
+chatmu-studio-genre-pop	Pop	Pop	studio	star
+chatmu-studio-genre-reggaeton	Reggaetón	Reggaeton	studio	flame
+chatmu-studio-genre-regional-mx	Regional mexicano	Regional Mexican	studio	guitar
+chatmu-studio-genre-rnb	R&B y neo soul	R&B and neo soul	studio	heart
+chatmu-studio-genre-rock	Rock	Rock	studio	mountain
+chatmu-studio-guide-vocal	Voz guía	Guide vocal	studio	mic
+chatmu-studio-harmonize-melody	Armonizar una melodía	Harmonize a melody	studio	music-3
+chatmu-studio-harmony	Armonía y acordes	Harmony and chords	studio	music-4
+chatmu-studio-hook-melody	Melodías pegajosas	Catchy hooks	studio	magnet
+chatmu-studio-humanize	Humanizar el MIDI	Humanize MIDI	studio	hand
+chatmu-studio-listen-troubleshooting	Escuchar la sesión	Listen to the session	studio	headphones
+chatmu-studio-lyrics-prosody	Letra que se canta	Singable lyrics	studio	text-quote
+chatmu-studio-make-song	Hacer una canción completa	Make a full song	studio	wand-sparkles
+chatmu-studio-melody-over-chords	Melodía sobre acordes	Melody over chords	studio	music
+chatmu-studio-record	Grabar	Record	studio	circle-dot
+chatmu-studio-reference	Comparar con una referencia	Compare with a reference	studio	git-compare
+chatmu-studio-remake-song	Rehacer una canción	Remake a song	studio	refresh-cw
+chatmu-studio-sampling	Samplear	Sampling	studio	disc
+chatmu-studio-separate-stems	Separar stems	Separate stems	studio	split
+chatmu-studio-session-vs-arrangement	Session y Arrangement	Session and Arrangement	studio	columns-2
+chatmu-studio-sidechain	Sidechain	Sidechain	studio	waves
+chatmu-studio-sound-design	Diseño de sonido	Sound design	studio	audio-waveform
+chatmu-studio-sound-profile-build	Aprender tu sonido	Learn your sound	studio	user-search
+chatmu-studio-sound-profile-edit	Editar tu sonido	Edit your sound	studio	user-pen
+chatmu-studio-sound-profile-produce	Producir con tu sonido	Produce with your sound	studio	user-check
+chatmu-studio-sound	Controlar el sintetizador	Synth control	studio	sliders-horizontal
+chatmu-studio-spatial-panning	Paneo y profundidad	Panning and depth	studio	move-horizontal
+chatmu-studio-track-organization	Ordenar las pistas	Organize tracks	studio	folder-tree
+chatmu-studio-verify-ai	Medir detección de IA	AI detection check	studio	shield-check
+chatmu-studio-vocal-chops	Vocal chops	Vocal chops	studio	slice
+chatmu-studio-world-scales	Maqam y raga	Maqam and raga	studio	globe-2
+chatmu-sync-licensing	Sync para cine y TV	Sync licensing	business	tv
+chatmu-tour-routing	Ruta de gira	Tour routing	business	map
+chatmu-video-content	Videos musicales cortos	Short music videos	promotion	video
+chatmu-legal-cesion-vs-licencia	Cesión o licencia	Assignment or license	legal	scale
+chatmu-legal-dmca-takedown	Aviso DMCA	DMCA notice	legal	shield-alert
+chatmu-legal-licencia-exclusiva-vs-no-exclusiva	Licencia exclusiva o no	Exclusive or nonexclusive license	legal	key-round
+chatmu-legal-mapa-de-contratos	Mapa de contratos	Contract map	legal	map-pinned
+chatmu-legal-reversion-y-terminacion	Recuperar tus derechos	Get your rights back	legal	undo-2
+chatmu-legal-split-sheet-reglas	Split sheet	Split sheet	legal	pie-chart
+chatmu-studio-drop-buildup	Subida y drop	Build up and drop	studio	trending-up
+chatmu-studio-drums-by-genre	Baterías por género	Drums by genre	studio	layout-grid
+chatmu-studio-genre-templates	Plantillas por género	Genre templates	studio	layout-template
+chatmu-studio-harmony-voicing	Progresiones y voicings	Progressions and voicings	studio	align-vertical-space-around
+chatmu-studio-song-structure	Estructura de la canción	Song structure	studio	rows-3
+chatmu-studio-synth	Controlar el sintetizador (anterior)	Synth control (legacy)	studio	sliders
+chatmu-reaper-compose-core	Componer MIDI en REAPER	Compose MIDI in REAPER	studio	@reaper
+chatmu-reaper-genre-guide	Géneros en REAPER	Genres in REAPER	studio	@reaper
+chatmu-reaper-make-song	Hacer una canción en REAPER	Make a song in REAPER	studio	@reaper
+chatmu-reaper-mix	Mezclar en REAPER	Mix in REAPER	studio	@reaper
+chatmu-reaper-render	Exportar desde REAPER	Export from REAPER	studio	@reaper
+chatmu-studiopro-compose-core	Componer MIDI en Studio Pro	Compose MIDI in Studio Pro	studio	@studiopro
+chatmu-studiopro-export	Exportar desde Studio Pro	Export from Studio Pro	studio	@studiopro
+chatmu-studiopro-genre-guide	Géneros en Studio Pro	Genres in Studio Pro	studio	@studiopro
+chatmu-studiopro-make-song	Hacer una canción en Studio Pro	Make a song in Studio Pro	studio	@studiopro
+chatmu-studiopro-mix	Mezclar en Studio Pro	Mix in Studio Pro	studio	@studiopro
+chatmu-studiopro-session	Sesión de Studio Pro	Studio Pro session	studio	@studiopro
+chatmu-mlc-audit	Auditoría en The MLC	The MLC audit	royalties	@the-mlc

@@ -13,15 +13,15 @@ subcategory: publishing
 shortDesc: >-
   Da de alta obras y splits en COSOTA (Tanzania) con el navegador.
 tags: [pro, performance, royalties, register-work, copyright, regalias, registro-de-obra, derechos-de-autor, cosota, tz]
-version: "1.0"
+version: "1.1"
 ---
 
 # COSOTA — Registro de obras (Tanzania)
 
 **País:** Tanzania · **Región:** AFRICA
 
-- Web: No especificado
-- Portal: No especificado
+- Web: https://www.cosota.go.tz
+- Portal: https://hakimiliki.co.tz
 - Ruta típica: buscar 'Register work' / 'Alta de obra'
 - Auth detectado: unknown
 - URL final de login: —
@@ -33,6 +33,10 @@ normalmente no registra el master). El registro aquí es para que las regalías 
 autor lleguen a las personas correctas. Si el artista además quiere registrar la
 obra como evidencia legal, eso es el registro nacional (ver skill de registro de
 obras del país).
+
+## Estado del flujo (léelo antes de actuar)
+
+Revisado en la web oficial pública el 4 dic 2026, sin iniciar sesión: el botón «Jisajili» lleva al sistema hakimiliki.co.tz para registrar obra y pagar licencia; hay una sección de formularios. No consta quién puede afiliarse. El sitio muestra enlaces ajenos sospechosos (posible compromiso): verifica el dominio antes de dar datos. **El Flujo de abajo es genérico y no está validado:** si la pantalla real no coincide, `browser_screenshot` + `browser_read` y sigue lo que ves; no inventes pasos. Los datos de IPI, porcentajes y autoría los confirma el usuario.
 
 ## Regla de oro
 
