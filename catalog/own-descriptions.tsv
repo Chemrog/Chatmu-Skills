@@ -134,3 +134,12 @@ chatmu-letra-topline	Hook, versos, métrica y rima para tu canción	Hook, verses
 chatmu-guia-grabacion	Sala, micrófono, niveles y tomas, sin necesitar un DAW	Room, mic, levels and takes, no DAW needed
 chatmu-diseno-sonido	Patches y texturas a partir de una descripción o referencia	Patches and textures from a description or reference
 chatmu-coach-vocal	Calentamiento, tono, respiración y plan de tomas	Warm-up, key, breathing and take planning
+chatmu-royalty-curve	Qué se puede hacer en Curve desde el chat y cómo hacerlo sin dañar datos	What you can do in Curve from the chat, without damaging data
+chatmu-royalty-curve-rutina	La rutina del mes en Curve, en el orden que evita ventas sin reconocer	The monthly Curve routine, in the order that avoids unrecognized sales
+chatmu-royalty-curve-contratos	Crea payees y contratos en Curve con su reparto y sus términos	Create payees and contracts in Curve with splits and terms
+chatmu-royalty-curve-catalogo	Sube tracks y releases a Curve y los liga a su contrato	Add tracks and releases to Curve and link them to their contract
+chatmu-royalty-curve-ventas	Revisa ventas en Curve y resuelve lo que no se reconoció	Review Curve sales and resolve what was not recognized
+chatmu-royalty-curve-costos	Carga gastos en Curve sin duplicar y ligados a su contrato	Load expenses into Curve without duplicates, tied to their contract
+chatmu-royalty-curve-cierre	Revisa, calcula y comprueba un periodo de Curve antes de publicarlo	Check, calculate and review a Curve period before publishing
+chatmu-royalty-curve-consultas	Pregunta por saldos, contratos, costos y ventas de Curve; solo lectura	Ask about Curve balances, contracts, costs and sales; read only
+chatmu-royalty-curve-navegador	Usa la web de Curve para subir ventas y ver estados de cuenta	Use the Curve website to upload sales and view statements

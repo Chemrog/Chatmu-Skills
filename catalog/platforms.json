@@ -1022,6 +1022,26 @@
    "chatmu-pro-cscs"
   ]
  },
+ "curve": {
+  "country": "GB",
+  "file": "curve.svg",
+  "name": "Curve Royalty Systems",
+  "notes": "Mismo icono que usa el conector de Curve en la web de Chatmu.",
+  "slugs": [
+   "chatmu-royalty-curve",
+   "chatmu-royalty-curve-rutina",
+   "chatmu-royalty-curve-contratos",
+   "chatmu-royalty-curve-catalogo",
+   "chatmu-royalty-curve-ventas",
+   "chatmu-royalty-curve-costos",
+   "chatmu-royalty-curve-cierre",
+   "chatmu-royalty-curve-consultas",
+   "chatmu-royalty-curve-navegador"
+  ],
+  "source": "chatmu-desktop/src/assets/icons/mcp-curve.svg",
+  "sourceType": "in-house",
+  "website": "https://www.curveroyaltysystems.com"
+ },
  "dac-ar": {
   "country": "AR",
   "file": "dac-ar.svg",

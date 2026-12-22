@@ -29,7 +29,7 @@ def tsv(name):
 
 def platform_key(slug):
     k = re.sub(r"^chatmu-(pro|dist|reg|royalty|social)-", "", slug)
-    for base in ("revelator", "featurefm", "the-mlc"):
+    for base in ("revelator", "featurefm", "the-mlc", "curve"):
         if k.startswith(base + "-"):
             return base
     return k
