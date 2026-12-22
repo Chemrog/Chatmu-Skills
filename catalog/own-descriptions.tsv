@@ -115,3 +115,14 @@ chatmu-studiopro-make-song	Una canción completa en Studio Pro: plan, partes e i
 chatmu-studiopro-mix	Mezcla en Studio Pro: faders, paneo y efectos	Mix in Studio Pro: faders, pan and effects
 chatmu-studiopro-session	Lee, ordena y graba tu sesión de Studio Pro	Read, organize and record your Studio Pro session
 chatmu-mlc-audit	Cruza tu catálogo con The MLC y encuentra obras sin registrar	Match your catalog against The MLC and find unregistered works
+chatmu-royalties-guide	Cómo funcionan tus regalías y qué puede hacer la IA con ellas	How your royalties work and what the AI can do with them
+chatmu-royalties-monthly	La rutina del mes en orden: catálogo, contratos, ventas, costos y cálculo	The monthly routine in order: catalog, contracts, sales, costs and calculation
+chatmu-royalties-catalog	Da de alta artistas, tracks y lanzamientos sin duplicados	Add artists, tracks and releases without duplicates
+chatmu-royalties-contracts	Arma contratos completos: reparto, términos, derechos, fechas y documentos	Build complete contracts: splits, terms, rights, dates and documents
+chatmu-royalties-import	Sube el reporte de una distribuidora y deja las ventas listas	Upload a distributor report and get sales ready
+chatmu-royalties-unmapped	Resuelve en lote las ventas que no reconocen tu catálogo	Resolve in bulk the sales your catalog does not recognize
+chatmu-royalties-templates	Enseña a leer el archivo de cada distribuidora y pruébalo antes de aprobar	Teach how to read each distributor file and test it before approving
+chatmu-royalties-costs	Carga gastos sin duplicar y ligados a su contrato	Load expenses without duplicates, tied to their contract
+chatmu-royalties-close-month	Calcula el periodo y revisa el resultado antes de publicar	Calculate the period and review the result before publishing
+chatmu-royalties-close-period	Publica los statements, cierra el periodo y registra pagos con tu aprobación	Publish statements, close the period and register payments with your approval
+chatmu-royalties-review	Pregunta qué se vendió, por qué un saldo es el que es y qué cambió	Ask what sold, why a balance is what it is and what changed
