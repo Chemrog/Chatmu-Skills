@@ -115,3 +115,14 @@ chatmu-studiopro-make-song	Hacer una canción en Studio Pro	Make a song in Studi
 chatmu-studiopro-mix	Mezclar en Studio Pro	Mix in Studio Pro	studio	@studiopro
 chatmu-studiopro-session	Sesión de Studio Pro	Studio Pro session	studio	@studiopro
 chatmu-mlc-audit	Auditoría en The MLC	The MLC audit	royalties	@the-mlc
+chatmu-royalties-guide	Guía de Regalías	Royalties guide	royalties	book-open
+chatmu-royalties-monthly	Rutina mensual de regalías	Monthly royalties routine	royalties	calendar-check
+chatmu-royalties-catalog	Catálogo y beneficiarios	Catalog and payees	royalties	library
+chatmu-royalties-contracts	Contratos de regalías	Royalty contracts	royalties	file-signature
+chatmu-royalties-import	Importar ventas	Import sales	royalties	file-up
+chatmu-royalties-unmapped	Pendientes de mapeo	Unmapped sales lines	royalties	unlink
+chatmu-royalties-templates	Plantillas de ingesta	Ingestion templates	royalties	file-cog
+chatmu-royalties-costs	Costos recuperables	Recoupable costs	royalties	receipt
+chatmu-royalties-close-month	Calcular el mes	Calculate the month	royalties	calculator
+chatmu-royalties-close-period	Publicar y cerrar el periodo	Publish and close the period	royalties	lock
+chatmu-royalties-review	Revisar regalías	Review royalties	royalties	search-check

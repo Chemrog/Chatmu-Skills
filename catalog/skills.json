@@ -5487,6 +5487,149 @@
     "es": "Auditoría de regalías"
    }
   },
+  "chatmu-royalties-catalog": {
+   "description": {
+    "en": "Add artists, tracks and releases without duplicates",
+    "es": "Da de alta artistas, tracks y lanzamientos sin duplicados"
+   },
+   "group": "royalties",
+   "icon": "assets/icons/chatmu-royalties-catalog.svg",
+   "priority": 500,
+   "title": {
+    "en": "Catalog and payees",
+    "es": "Catálogo y beneficiarios"
+   }
+  },
+  "chatmu-royalties-close-month": {
+   "description": {
+    "en": "Calculate the period and review the result before publishing",
+    "es": "Calcula el periodo y revisa el resultado antes de publicar"
+   },
+   "group": "royalties",
+   "icon": "assets/icons/chatmu-royalties-close-month.svg",
+   "priority": 500,
+   "title": {
+    "en": "Calculate the month",
+    "es": "Calcular el mes"
+   }
+  },
+  "chatmu-royalties-close-period": {
+   "description": {
+    "en": "Publish statements, close the period and register payments with your approval",
+    "es": "Publica los statements, cierra el periodo y registra pagos con tu aprobación"
+   },
+   "group": "royalties",
+   "icon": "assets/icons/chatmu-royalties-close-period.svg",
+   "priority": 500,
+   "title": {
+    "en": "Publish and close the period",
+    "es": "Publicar y cerrar el periodo"
+   }
+  },
+  "chatmu-royalties-contracts": {
+   "description": {
+    "en": "Build complete contracts: splits, terms, rights, dates and documents",
+    "es": "Arma contratos completos: reparto, términos, derechos, fechas y documentos"
+   },
+   "group": "royalties",
+   "icon": "assets/icons/chatmu-royalties-contracts.svg",
+   "priority": 500,
+   "title": {
+    "en": "Royalty contracts",
+    "es": "Contratos de regalías"
+   }
+  },
+  "chatmu-royalties-costs": {
+   "description": {
+    "en": "Load expenses without duplicates, tied to their contract",
+    "es": "Carga gastos sin duplicar y ligados a su contrato"
+   },
+   "group": "royalties",
+   "icon": "assets/icons/chatmu-royalties-costs.svg",
+   "priority": 500,
+   "title": {
+    "en": "Recoupable costs",
+    "es": "Costos recuperables"
+   }
+  },
+  "chatmu-royalties-guide": {
+   "description": {
+    "en": "How your royalties work and what the AI can do with them",
+    "es": "Cómo funcionan tus regalías y qué puede hacer la IA con ellas"
+   },
+   "group": "royalties",
+   "icon": "assets/icons/chatmu-royalties-guide.svg",
+   "priority": 500,
+   "title": {
+    "en": "Royalties guide",
+    "es": "Guía de Regalías"
+   }
+  },
+  "chatmu-royalties-import": {
+   "description": {
+    "en": "Upload a distributor report and get sales ready",
+    "es": "Sube el reporte de una distribuidora y deja las ventas listas"
+   },
+   "group": "royalties",
+   "icon": "assets/icons/chatmu-royalties-import.svg",
+   "priority": 500,
+   "title": {
+    "en": "Import sales",
+    "es": "Importar ventas"
+   }
+  },
+  "chatmu-royalties-monthly": {
+   "description": {
+    "en": "The monthly routine in order: catalog, contracts, sales, costs and calculation",
+    "es": "La rutina del mes en orden: catálogo, contratos, ventas, costos y cálculo"
+   },
+   "group": "royalties",
+   "icon": "assets/icons/chatmu-royalties-monthly.svg",
+   "priority": 500,
+   "title": {
+    "en": "Monthly royalties routine",
+    "es": "Rutina mensual de regalías"
+   }
+  },
+  "chatmu-royalties-review": {
+   "description": {
+    "en": "Ask what sold, why a balance is what it is and what changed",
+    "es": "Pregunta qué se vendió, por qué un saldo es el que es y qué cambió"
+   },
+   "group": "royalties",
+   "icon": "assets/icons/chatmu-royalties-review.svg",
+   "priority": 500,
+   "title": {
+    "en": "Review royalties",
+    "es": "Revisar regalías"
+   }
+  },
+  "chatmu-royalties-templates": {
+   "description": {
+    "en": "Teach how to read each distributor file and test it before approving",
+    "es": "Enseña a leer el archivo de cada distribuidora y pruébalo antes de aprobar"
+   },
+   "group": "royalties",
+   "icon": "assets/icons/chatmu-royalties-templates.svg",
+   "priority": 500,
+   "title": {
+    "en": "Ingestion templates",
+    "es": "Plantillas de ingesta"
+   }
+  },
+  "chatmu-royalties-unmapped": {
+   "description": {
+    "en": "Resolve in bulk the sales your catalog does not recognize",
+    "es": "Resuelve en lote las ventas que no reconocen tu catálogo"
+   },
+   "group": "royalties",
+   "icon": "assets/icons/chatmu-royalties-unmapped.svg",
+   "priority": 500,
+   "title": {
+    "en": "Unmapped sales lines",
+    "es": "Pendientes de mapeo"
+   }
+  },
   "chatmu-royalty-adami": {
    "country": "FR",
    "description": {
