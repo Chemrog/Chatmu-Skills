@@ -26,6 +26,19 @@
     "es": "A&R y búsqueda de talento"
    }
   },
+  "chatmu-armonia-melodia": {
+   "description": {
+    "en": "Keys, chords, melodies and bass lines",
+    "es": "Tonalidad, acordes, melodías y líneas de bajo"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-armonia-melodia.svg",
+   "priority": 500,
+   "title": {
+    "en": "Composing: harmony and melody",
+    "es": "Composición: armonía y melodía"
+   }
+  },
   "chatmu-artist-report": {
    "description": {
     "en": "Weekly, monthly or release report with diagnostics and content plan",
@@ -79,6 +92,19 @@
     "es": "Plan de carrera"
    }
   },
+  "chatmu-coach-vocal": {
+   "description": {
+    "en": "Warm-up, key, breathing and take planning",
+    "es": "Calentamiento, tono, respiración y plan de tomas"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-coach-vocal.svg",
+   "priority": 500,
+   "title": {
+    "en": "Vocal coach",
+    "es": "Coach vocal"
+   }
+  },
   "chatmu-content-strategy": {
    "description": {
     "en": "9:16 content strategy with hooks and weekly batches for your release",
@@ -116,6 +142,19 @@
    "title": {
     "en": "Contract templates",
     "es": "Plantillas de contratos"
+   }
+  },
+  "chatmu-diseno-sonido": {
+   "description": {
+    "en": "Patches and textures from a description or reference",
+    "es": "Patches y texturas a partir de una descripción o referencia"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-diseno-sonido.svg",
+   "priority": 500,
+   "title": {
+    "en": "Sound design",
+    "es": "Diseño de sonido"
    }
   },
   "chatmu-dist-absolute-label-services": {
@@ -1593,6 +1632,19 @@
     "es": "ADN de tus fans"
    }
   },
+  "chatmu-fans": {
+   "description": {
+    "en": "Smart links, pages, audience and fan emails",
+    "es": "Smart links, páginas, audiencia y correos a tus fans"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-fans.svg",
+   "priority": 500,
+   "title": {
+    "en": "Your fans",
+    "es": "Tus fans"
+   }
+  },
   "chatmu-flow-capture": {
    "description": {
     "en": "Save a flow you just did in your browser so it can be repeated later",
@@ -1604,6 +1656,45 @@
    "title": {
     "en": "Capture a flow",
     "es": "Capturar un flujo"
+   }
+  },
+  "chatmu-guia-grabacion": {
+   "description": {
+    "en": "Room, mic, levels and takes, no DAW needed",
+    "es": "Sala, micrófono, niveles y tomas, sin necesitar un DAW"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-guia-grabacion.svg",
+   "priority": 500,
+   "title": {
+    "en": "Recording advice",
+    "es": "Consejos de grabación"
+   }
+  },
+  "chatmu-guia-master": {
+   "description": {
+    "en": "Loudness, limiting and release-ready export",
+    "es": "Volumen, limitador y exportación lista para publicar"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-guia-master.svg",
+   "priority": 500,
+   "title": {
+    "en": "Mastering advice",
+    "es": "Consejos de masterización"
+   }
+  },
+  "chatmu-guia-mezcla": {
+   "description": {
+    "en": "Balance, EQ, compression and effects, with or without a DAW",
+    "es": "Balance, ecualización, compresión y efectos, con o sin DAW"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-guia-mezcla.svg",
+   "priority": 500,
+   "title": {
+    "en": "Mixing advice",
+    "es": "Consejos de mezcla"
    }
   },
   "chatmu-label-roster": {
@@ -1695,6 +1786,19 @@
    "title": {
     "en": "Split sheet",
     "es": "Split sheet"
+   }
+  },
+  "chatmu-letra-topline": {
+   "description": {
+    "en": "Hook, verses, meter and rhyme for your song",
+    "es": "Hook, versos, métrica y rima para tu canción"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-letra-topline.svg",
+   "priority": 500,
+   "title": {
+    "en": "Lyrics and topline",
+    "es": "Letras y topline"
    }
   },
   "chatmu-manager": {
@@ -4895,6 +4999,19 @@
     "es": "ZIMURA"
    }
   },
+  "chatmu-produccion-arreglo": {
+   "description": {
+    "en": "Groove, structure, sounds and samples to build your song",
+    "es": "Ritmo, estructura, sonidos y samples para armar tu canción"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-produccion-arreglo.svg",
+   "priority": 500,
+   "title": {
+    "en": "Production and arrangement",
+    "es": "Producción y arreglo"
+   }
+  },
   "chatmu-publishing": {
    "description": {
     "en": "Register your works and collect your publishing royalties",
@@ -6192,6 +6309,32 @@
    "title": {
     "en": "Ticket forecast",
     "es": "Cuántos boletos vendes"
+   }
+  },
+  "chatmu-shows": {
+   "description": {
+    "en": "Tours, day sheets, advance, guest list and settlement",
+    "es": "Giras, hojas del día, avance, invitados y liquidación"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-shows.svg",
+   "priority": 500,
+   "title": {
+    "en": "Shows and tours",
+    "es": "Shows y giras"
+   }
+  },
+  "chatmu-sign-flow": {
+   "description": {
+    "en": "Send contracts for signature, follow up and download",
+    "es": "Envía contratos a firma, da seguimiento y descarga el firmado"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-sign-flow.svg",
+   "priority": 500,
+   "title": {
+    "en": "Sign documents",
+    "es": "Firmar documentos"
    }
   },
   "chatmu-social-campaign": {
