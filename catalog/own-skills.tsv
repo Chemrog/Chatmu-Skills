@@ -126,3 +126,8 @@ chatmu-royalties-costs	Costos recuperables	Recoupable costs	royalties	receipt
 chatmu-royalties-close-month	Calcular el mes	Calculate the month	royalties	calculator
 chatmu-royalties-close-period	Publicar y cerrar el periodo	Publish and close the period	royalties	lock
 chatmu-royalties-review	Revisar regalías	Review royalties	royalties	search-check
+chatmu-produccion-arreglo	Producción y arreglo	Production and arrangement	studio	drum
+chatmu-armonia-melodia	Composición: armonía y melodía	Composing: harmony and melody	studio	piano
+chatmu-guia-mezcla	Consejos de mezcla	Mixing advice	studio	sliders-horizontal
+chatmu-guia-master	Consejos de masterización	Mastering advice	studio	gauge
+chatmu-letra-topline	Letras y topline	Lyrics and topline	studio	mic

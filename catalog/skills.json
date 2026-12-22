@@ -26,6 +26,19 @@
     "es": "A&R y búsqueda de talento"
    }
   },
+  "chatmu-armonia-melodia": {
+   "description": {
+    "en": "Keys, chords, melodies and bass lines",
+    "es": "Tonalidad, acordes, melodías y líneas de bajo"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-armonia-melodia.svg",
+   "priority": 500,
+   "title": {
+    "en": "Composing: harmony and melody",
+    "es": "Composición: armonía y melodía"
+   }
+  },
   "chatmu-artist-report": {
    "description": {
     "en": "Weekly, monthly or release report with diagnostics and content plan",
@@ -1606,6 +1619,32 @@
     "es": "Capturar un flujo"
    }
   },
+  "chatmu-guia-master": {
+   "description": {
+    "en": "Loudness, limiting and release-ready export",
+    "es": "Volumen, limitador y exportación lista para publicar"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-guia-master.svg",
+   "priority": 500,
+   "title": {
+    "en": "Mastering advice",
+    "es": "Consejos de masterización"
+   }
+  },
+  "chatmu-guia-mezcla": {
+   "description": {
+    "en": "Balance, EQ, compression and effects, with or without a DAW",
+    "es": "Balance, ecualización, compresión y efectos, con o sin DAW"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-guia-mezcla.svg",
+   "priority": 500,
+   "title": {
+    "en": "Mixing advice",
+    "es": "Consejos de mezcla"
+   }
+  },
   "chatmu-label-roster": {
    "description": {
     "en": "Analyze a label's roster, signings and signing signals",
@@ -1695,6 +1734,19 @@
    "title": {
     "en": "Split sheet",
     "es": "Split sheet"
+   }
+  },
+  "chatmu-letra-topline": {
+   "description": {
+    "en": "Hook, verses, meter and rhyme for your song",
+    "es": "Hook, versos, métrica y rima para tu canción"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-letra-topline.svg",
+   "priority": 500,
+   "title": {
+    "en": "Lyrics and topline",
+    "es": "Letras y topline"
    }
   },
   "chatmu-manager": {
@@ -4893,6 +4945,19 @@
    "title": {
     "en": "ZIMURA",
     "es": "ZIMURA"
+   }
+  },
+  "chatmu-produccion-arreglo": {
+   "description": {
+    "en": "Groove, structure, sounds and samples to build your song",
+    "es": "Ritmo, estructura, sonidos y samples para armar tu canción"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-produccion-arreglo.svg",
+   "priority": 500,
+   "title": {
+    "en": "Production and arrangement",
+    "es": "Producción y arreglo"
    }
   },
   "chatmu-publishing": {

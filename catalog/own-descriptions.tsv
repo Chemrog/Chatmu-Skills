@@ -126,3 +126,8 @@ chatmu-royalties-costs	Carga gastos sin duplicar y ligados a su contrato	Load ex
 chatmu-royalties-close-month	Calcula el periodo y revisa el resultado antes de publicar	Calculate the period and review the result before publishing
 chatmu-royalties-close-period	Publica los statements, cierra el periodo y registra pagos con tu aprobación	Publish statements, close the period and register payments with your approval
 chatmu-royalties-review	Pregunta qué se vendió, por qué un saldo es el que es y qué cambió	Ask what sold, why a balance is what it is and what changed
+chatmu-produccion-arreglo	Ritmo, estructura, sonidos y samples para armar tu canción	Groove, structure, sounds and samples to build your song
+chatmu-armonia-melodia	Tonalidad, acordes, melodías y líneas de bajo	Keys, chords, melodies and bass lines
+chatmu-guia-mezcla	Balance, ecualización, compresión y efectos, con o sin DAW	Balance, EQ, compression and effects, with or without a DAW
+chatmu-guia-master	Volumen, limitador y exportación lista para publicar	Loudness, limiting and release-ready export
+chatmu-letra-topline	Hook, versos, métrica y rima para tu canción	Hook, verses, meter and rhyme for your song
