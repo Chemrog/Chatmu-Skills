@@ -17,7 +17,7 @@ shortDesc: >-
 
 ## Three rules that never bend
 1. **You never calculate money.** The engine does (integers in minor units + currency). Quote `display`/`minor` + currency exactly as returned. No sums, rounding, FX conversion or "about" in your own words.
-2. **Every change is propose → show → apply.** `royalties_propose_*` returns `proposalId`, a preview (what changes, only the differences) and `warnings`. Show them in plain words, wait for a clear yes, then `royalties_apply_proposal`. `royalties_reject_proposal` cancels. A proposal expires in 30 minutes; propose again if it did.
+2. **Every change is propose → show → apply.** Each `propose_<action>` tool (full name with the `royalties_` prefix) returns `proposalId`, a preview (what changes, only the differences) and `warnings`. Show them in plain words, wait for a clear yes, then `royalties_apply_proposal`. `royalties_reject_proposal` cancels. A proposal expires in 30 minutes; propose again if it did.
 3. **Nothing is deleted.** Lists hide archived items (`archived: exclude|include|only`; bulk with `royalties_propose_archive_items`). Mistakes in published data are fixed by restatement or void with a reason, never by editing history.
 
 ## Tool families (find the exact tool by the verb; every real name has the `royalties_` prefix, shortened here)
