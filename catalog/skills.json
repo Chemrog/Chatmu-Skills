@@ -5735,6 +5735,132 @@
     "es": "Re:Sound"
    }
   },
+  "chatmu-royalty-curve": {
+   "country": "GB",
+   "description": {
+    "en": "What you can do in Curve from the chat, without damaging data",
+    "es": "Qué se puede hacer en Curve desde el chat y cómo hacerlo sin dañar datos"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/curve.svg",
+   "priority": 500,
+   "title": {
+    "en": "Curve: guide",
+    "es": "Curve: guía"
+   }
+  },
+  "chatmu-royalty-curve-catalogo": {
+   "country": "GB",
+   "description": {
+    "en": "Add tracks and releases to Curve and link them to their contract",
+    "es": "Sube tracks y releases a Curve y los liga a su contrato"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/curve.svg",
+   "priority": 500,
+   "title": {
+    "en": "Curve: catalog",
+    "es": "Curve: catálogo"
+   }
+  },
+  "chatmu-royalty-curve-cierre": {
+   "country": "GB",
+   "description": {
+    "en": "Check, calculate and review a Curve period before publishing",
+    "es": "Revisa, calcula y comprueba un periodo de Curve antes de publicarlo"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/curve.svg",
+   "priority": 500,
+   "title": {
+    "en": "Curve: close a period",
+    "es": "Curve: cerrar periodo"
+   }
+  },
+  "chatmu-royalty-curve-consultas": {
+   "country": "GB",
+   "description": {
+    "en": "Ask about Curve balances, contracts, costs and sales; read only",
+    "es": "Pregunta por saldos, contratos, costos y ventas de Curve; solo lectura"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/curve.svg",
+   "priority": 500,
+   "title": {
+    "en": "Curve: lookups",
+    "es": "Curve: consultas"
+   }
+  },
+  "chatmu-royalty-curve-contratos": {
+   "country": "GB",
+   "description": {
+    "en": "Create payees and contracts in Curve with splits and terms",
+    "es": "Crea payees y contratos en Curve con su reparto y sus términos"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/curve.svg",
+   "priority": 500,
+   "title": {
+    "en": "Curve: contracts and payees",
+    "es": "Curve: contratos y payees"
+   }
+  },
+  "chatmu-royalty-curve-costos": {
+   "country": "GB",
+   "description": {
+    "en": "Load expenses into Curve without duplicates, tied to their contract",
+    "es": "Carga gastos en Curve sin duplicar y ligados a su contrato"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/curve.svg",
+   "priority": 500,
+   "title": {
+    "en": "Curve: costs",
+    "es": "Curve: costos"
+   }
+  },
+  "chatmu-royalty-curve-navegador": {
+   "country": "GB",
+   "description": {
+    "en": "Use the Curve website to upload sales and view statements",
+    "es": "Usa la web de Curve para subir ventas y ver estados de cuenta"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/curve.svg",
+   "priority": 500,
+   "title": {
+    "en": "Curve: in the browser",
+    "es": "Curve: en el navegador"
+   }
+  },
+  "chatmu-royalty-curve-rutina": {
+   "country": "GB",
+   "description": {
+    "en": "The monthly Curve routine, in the order that avoids unrecognized sales",
+    "es": "La rutina del mes en Curve, en el orden que evita ventas sin reconocer"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/curve.svg",
+   "priority": 500,
+   "title": {
+    "en": "Curve: monthly routine",
+    "es": "Curve: rutina del mes"
+   }
+  },
+  "chatmu-royalty-curve-ventas": {
+   "country": "GB",
+   "description": {
+    "en": "Review Curve sales and resolve what was not recognized",
+    "es": "Revisa ventas en Curve y resuelve lo que no se reconoció"
+   },
+   "group": "royalties",
+   "icon": "assets/logos/curve.svg",
+   "priority": 500,
+   "title": {
+    "en": "Curve: sales",
+    "es": "Curve: ventas"
+   }
+  },
   "chatmu-royalty-downtown-publishing": {
    "country": "US",
    "description": {
