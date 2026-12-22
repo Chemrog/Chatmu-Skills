@@ -131,3 +131,6 @@ chatmu-armonia-melodia	Composición: armonía y melodía	Composing: harmony and 
 chatmu-guia-mezcla	Consejos de mezcla	Mixing advice	studio	sliders-horizontal
 chatmu-guia-master	Consejos de masterización	Mastering advice	studio	gauge
 chatmu-letra-topline	Letras y topline	Lyrics and topline	studio	mic
+chatmu-guia-grabacion	Consejos de grabación	Recording advice	studio	mic-vocal
+chatmu-diseno-sonido	Diseño de sonido	Sound design	studio	audio-waveform
+chatmu-coach-vocal	Coach vocal	Vocal coach	studio	mic-2
