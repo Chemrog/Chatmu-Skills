@@ -1632,6 +1632,19 @@
     "es": "ADN de tus fans"
    }
   },
+  "chatmu-fans": {
+   "description": {
+    "en": "Smart links, pages, audience and fan emails",
+    "es": "Smart links, páginas, audiencia y correos a tus fans"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-fans.svg",
+   "priority": 500,
+   "title": {
+    "en": "Your fans",
+    "es": "Tus fans"
+   }
+  },
   "chatmu-flow-capture": {
    "description": {
     "en": "Save a flow you just did in your browser so it can be repeated later",
@@ -6296,6 +6309,32 @@
    "title": {
     "en": "Ticket forecast",
     "es": "Cuántos boletos vendes"
+   }
+  },
+  "chatmu-shows": {
+   "description": {
+    "en": "Tours, day sheets, advance, guest list and settlement",
+    "es": "Giras, hojas del día, avance, invitados y liquidación"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-shows.svg",
+   "priority": 500,
+   "title": {
+    "en": "Shows and tours",
+    "es": "Shows y giras"
+   }
+  },
+  "chatmu-sign-flow": {
+   "description": {
+    "en": "Send contracts for signature, follow up and download",
+    "es": "Envía contratos a firma, da seguimiento y descarga el firmado"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-sign-flow.svg",
+   "priority": 500,
+   "title": {
+    "en": "Sign documents",
+    "es": "Firmar documentos"
    }
   },
   "chatmu-social-campaign": {

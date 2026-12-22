@@ -143,3 +143,6 @@ chatmu-royalty-curve-costos	Carga gastos en Curve sin duplicar y ligados a su co
 chatmu-royalty-curve-cierre	Revisa, calcula y comprueba un periodo de Curve antes de publicarlo	Check, calculate and review a Curve period before publishing
 chatmu-royalty-curve-consultas	Pregunta por saldos, contratos, costos y ventas de Curve; solo lectura	Ask about Curve balances, contracts, costs and sales; read only
 chatmu-royalty-curve-navegador	Usa la web de Curve para subir ventas y ver estados de cuenta	Use the Curve website to upload sales and view statements
+chatmu-sign-flow	Envía contratos a firma, da seguimiento y descarga el firmado	Send contracts for signature, follow up and download
+chatmu-shows	Giras, hojas del día, avance, invitados y liquidación	Tours, day sheets, advance, guest list and settlement
+chatmu-fans	Smart links, páginas, audiencia y correos a tus fans	Smart links, pages, audience and fan emails

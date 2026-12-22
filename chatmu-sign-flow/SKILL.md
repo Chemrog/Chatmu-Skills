@@ -33,9 +33,17 @@ Chatmu Sign does not have.
    - They already have a PDF → `sign_open_document_uploader` (a drop box opens in the chat). Wait for the message with the draft envelope id. If the client cannot show it, ask for the file path and use `sign_create_envelope`.
    - They need a contract written → draft it with `chatmu-contracts` (or `chatmu-contract-drafting` to review one), **show it and get approval**, then `sign_create_envelope_from_text` with that text.
 2. **Signers** → ask who signs, in what order, and their emails. Never guess an email. Then `sign_set_signers` (same `order` number = they sign at the same time; use order 1, 2, 3 when one must go first). Roles: signs / approves / only receives a copy.
-3. **Place the fields** → `sign_open_fields_editor`. The person drags signature, date and text fields onto the document and can send from there. If it cannot be shown, give them the link from `sign_editor_link`. If the position is obvious and they asked for it, you may use `sign_set_fields` (coordinates 0–1, origin top-left).
+3. **Place the fields** → `sign_auto_place_fields` right after the signers: it places every signature, name, date and initials line and returns a picture. Check the picture and show it; fix with `sign_set_fields` (coordinates 0–1, origin top-left) or look again with `sign_view_page`. If the person prefers to drag them, `sign_open_fields_editor`, or give the link from `sign_editor_link`.
 4. **Send** → only after the person says to send. Confirm the signer list once ("I'll send it to Ana, then Luis"). Then `sign_send`. Sending notifies people by email: it cannot be undone except with `sign_recall`.
 5. **Follow up** → `sign_get` (who signed), `sign_list` (everything), `sign_remind` (nudge the current signer), `sign_recall` (stop it; signing links stop working), `sign_download_signed` (final PDF), `sign_verify_audit` (integrity of the audit trail).
+
+---
+
+## Templates
+
+- Same document again → `sign_list_templates`, pick the signers' language, `sign_create_from_template`, check with `sign_view_page`, then send.
+- After a good envelope, offer `sign_save_template` (saves the document and roles, never names or emails).
+- A file attached in the chat or saved in the workspace: pass its `https://data.chatmu.io` URL as `fileUrl` to `sign_create_envelope`; never convert it to base64 yourself.
 
 ---
 
