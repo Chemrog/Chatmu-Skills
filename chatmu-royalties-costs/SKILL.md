@@ -33,3 +33,6 @@ shortDesc: >-
 
 ## Verify
 `royalties_list_costs` for the month: count and total per currency as returned by the tool, vs. what the user gave you.
+
+## Never
+Load a cost without a contract, treat an advance or a payment as a cost, or force a duplicate invoice. If the user insists on a repeated invoice, show the existing cost first and let them decide.
