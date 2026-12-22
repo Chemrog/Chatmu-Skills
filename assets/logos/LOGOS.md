@@ -5,7 +5,7 @@ registro, empresas de regalías, DAW). Se usan **solo para identificar la plataf
 alterarlos; las marcas son de sus dueños y su uso no implica patrocinio ni relación con Chatmu.
 Simple Icons publica sus SVG bajo CC0 con el color oficial de cada marca, que es el que se aplica aquí.
 
-Con logo: **209** · sin logo: **174** (la app muestra un icono genérico).
+Con logo: **210** · sin logo: **174** (la app muestra un icono genérico).
 
 | Empresa | Archivo | País | Fuente |
 |---|---|---|---|
@@ -64,6 +64,7 @@ Con logo: **209** · sin logo: **174** (la app muestra un icono genérico).
 | COTT | `cott.png` | TT | official-site: https://i0.wp.com/cott.org.tt/wp-content/uploads/2019/06/cropped-logo_home-1.png |
 | Creaimagen | `creaimagen.png` | CL | official-site: https://static.wixstatic.com/media/e90f00_08d51f249339423d91ed34ade29e2e86~mv2.png |
 | Create Music Group | `create-music-group.svg` | US | official-site: https://createmusicgroup.com/svg/desktop-logo.svg |
+| Curve Royalty Systems | `curve.svg` | GB | in-house: chatmu-desktop/src/assets/icons/mcp-curve.svg |
 | DAC | `dac-ar.svg` | AR | official-site: https://dac.org.ar//img/logos/dac_simple.svg |
 | DAMA | `dama.svg` | ES | official-site: https://damautor.es/wp-content/uploads/2026/05/FAV.svg |
 | DEG (Directors & Editors Guild of Aotearoa NZ) | `deganx.png` | NZ | official-app-icon: https://deg.nz/hubfs/DEG-favicon-512.png |
