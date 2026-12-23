@@ -1,6 +1,7 @@
 ---
 name: chatmu-mix-eq
 description: >
+  Works in Chatmu Sessions (web) and in Ableton Live.
   Use in Co-Producer (Ableton Live) whenever you EQ a track, a bus or the mix:
   high-pass where it helps, cut mud/boxiness/harshness, make room between kick
   and bass or vocal and synths, add air or presence. Engineer's method (listen in
@@ -14,16 +15,28 @@ description: >
 compatibility: chatmu
 category: creative
 subcategory: studio
-shortDesc: "EQ like an engineer: cut before boost, frequency map, starting points by source, EQ Eight in real units, verified"
-version: "1.0"
-tags: [studio, ableton, mixing, mezcla, eq, ecualización, eq-eight, masking, co-producer]
-requiresTools: ["local_ableton_snapshot", "local_ableton_devices", "local_ableton_device_params", "local_ableton_set_device_param", "local_ableton_apply", "local_ableton_load_devices", "local_ableton_undo", "local_ears_track_levels", "local_ears_listen"]
+shortDesc: "EQ like an engineer: cut before boost, frequency map, starting points by source, verified"
+version: "1.1"
+tags: [studio, ableton, mixing, mezcla, eq, ecualización, eq-eight, masking, co-producer, sessions, web]
+requiresTools: ["local_ableton_snapshot", "local_ableton_devices", "local_ableton_device_params", "local_ableton_set_device_param", "local_ableton_apply", "local_ableton_load_devices", "local_ableton_undo", "local_ears_track_levels", "local_ears_listen", "sessions_get", "sessions_set_mix", "sessions_add_insert", "sessions_analyze_track", "sessions_render"]
 ---
 
 # Chatmu — EQ
-**Version:** 1.0
+**Version:** 1.1
 **Requires:** Chatmu Desktop ≥ 0.1.59 (parameters in real units), Ableton Live, Chatmu Ears.
 **Related:** chatmu-mix-compression, chatmu-mixing-progressive, chatmu-studio-sidechain (kick vs bass in time).
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+1. `sessions_render`, then `sessions_analyze_track` `{ track, start_bar, end_bar }`: bands, centroid and `problems`, each with a suggested `set_mix` to pass to `sessions_set_mix`.
+2. **Read `sessions_get` first:** tracks start with EQ by role (bass hp 35 and a cut at 250 Hz; keys hp 80 and cut 300; pad hp 150; lead hp 120; vocal hp 90). Adjust it, don't stack a second cut.
+3. Simple moves: `sessions_set_mix` `{ track, hp_hz, lp_hz, low_shelf: {hz, db}, bell: {hz, db, q}, high_shelf: {hz, db} }`. Same on `group` for a submix.
+4. More than one bell, or a notch: `sessions_add_insert` `{ type: "eq", params: { b4_on: 1, b4_type: "bell", b4_hz: 3000, b4_db: -3, b4_q: 4 } }` (8 bands, `b1`…`b8`). Change it with `sessions_set_insert`.
+5. Returns: `sessions_set_return` `{ ret: "Reverb", params: { hp_hz: 250, lp_hz: 8000 } }`.
+6. Render and analyze the same bars again; keep or `sessions_undo`. There is no masking-pair report: compare the two tracks' bands yourself (Chatmu Ears helps when connected).
 
 ## What does this Skill do?
 

@@ -1,6 +1,7 @@
 ---
 name: chatmu-mix-by-genre
 description: >
+  Works in Chatmu Sessions (web) and in Ableton Live.
   Balances a mix to the conventions of its genre in the user's Ableton Live set:
   who owns the low end, how far the vocal or lead sits above the beat, how loud
   drums, bass, chords and FX are relative to the mix, how wide and how wet each
@@ -14,8 +15,8 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Genre-correct balance: low-end owner, vocal over beat, relative levels, width, space, measured per track"
-version: "1.0"
-tags: [mixing, studio, ableton, balance, genre, levels, ears]
+version: "1.1"
+tags: [mixing, studio, ableton, balance, genre, levels, ears, sessions, web]
 requiresTools:
   - local_ableton_snapshot
   - local_ableton_tracks
@@ -24,6 +25,9 @@ requiresTools:
   - local_ableton_mixer
   - local_ableton_apply
   - local_ableton_undo
+  - sessions_get
+  - sessions_set_mix
+  - sessions_render
 ---
 
 # Chatmu — Mix by genre
@@ -33,6 +37,18 @@ with a vocal 8 LU over the band sounds "wrong" even when each sound is good. Thi
 the **balance** (levels, low-end ownership, width, space) to the genre, measures it, and
 corrects it. Tone shaping (EQ, compression, chains) stays in `chatmu-mixing-progressive`,
 `chatmu-mix-eq`, `chatmu-mix-compression`; preparing the session in `chatmu-session-prep`.
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+Same balance targets; measure with the render instead of `local_ears_track_levels`.
+1. `sessions_get` (tracks, current mix, `render_is_current`), then `sessions_render`. The report has LUFS per stem and for the mix. For the loudest section: `sessions_render_preview` `{ start_bar, end_bar }`, adding `solo: ["808"]` per track when you need its own number.
+2. `vs_mix_lu` ≈ track LUFS − mix LUFS. This is integrated, not short-term, so treat the table as a looser guide.
+3. Move levels with `sessions_set_mix` `{ track, trim_db }` (fader offset) or `target_lufs` (the stem level the render balances to). Defaults: drums -19, beat -18, vocal -20, bass -21, lead -22, keys and guitar -23, pad -26.
+4. Width and space: `pan`; `sessions_add_return` (reverb, delay) + `sends`; `sessions_add_insert` `widener` or `chorus`. Kick vs 808: `sessions_set_sidechain`.
+5. Master target: `sessions_set_master` `{ target_lufs }`. Render again, compare the same numbers, keep or `sessions_undo`.
 
 ## When to use
 After the arrangement is done (or at approval 3 of `chatmu-studio-make-song`), or when the user

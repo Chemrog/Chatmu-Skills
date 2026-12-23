@@ -1,6 +1,7 @@
 ---
 name: chatmu-studio-harmony
 description: >
+  Works in Chatmu Sessions (web) and in Ableton Live.
   Writes chords and chord progressions in the user's Ableton Live set with real
   function, cadences, genre colour, voicings and voice leading — and reharmonizes
   existing progressions. Covers major/minor/modal harmony, progressions by genre
@@ -14,8 +15,8 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Chords with function, cadences, genre colour, voicings and voice leading; reharmonization"
-version: "1.0"
-tags: [studio, ableton, harmony, chords, voicing, cadence, reharmonization]
+version: "1.1"
+tags: [studio, ableton, harmony, chords, voicing, cadence, reharmonization, sessions, web]
 requiresTools:
   - local_music_theory
   - local_harmony_map
@@ -24,6 +25,9 @@ requiresTools:
   - local_ableton_write_notes
   - local_ableton_get_notes
   - local_ableton_fire
+  - sessions_get
+  - sessions_write_clip
+  - sessions_edit_notes
 ---
 
 # Chatmu Studio — Harmony
@@ -36,6 +40,16 @@ then the rhythm (how it is played). Merges the former `harmony-functional` and
 Related: chords under an existing melody → `chatmu-studio-harmonize-melody`; melody over
 chords → `chatmu-studio-hook-melody` / `chatmu-studio-melody-over-chords`; clip basics and
 the pitch map (MIDI 60 = C3 in Live) → `chatmu-studio-compose-core`.
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+- Read what exists with `sessions_get` `{ full: true }`. There is no `local_harmony_map` or `local_music_theory`: name the chord of each bar from the notes yourself and build voicings from the tables below.
+- Write one track of chords with `sessions_write_clip` (role `keys` or `pad`), one note per voice, duration ≈ 0.9–1 × chord length, velocity 70–95. Bass roots go on their own `bass` track.
+- Reharmonizing one section: `sessions_write_clip` with `replace_range: true`, or `sessions_edit_notes` on one clip. Changing the key of one clip: `sessions_edit_notes` `{ transpose }`. The song's `key` field is fixed at creation.
+- Verify with `sessions_get` `{ full: true }`, bar by bar; listen with `sessions_render_track` or render and `sessions_open_song`.
 
 ## When to use
 Writing a chord track, choosing what chord goes where, fixing a progression that "sounds

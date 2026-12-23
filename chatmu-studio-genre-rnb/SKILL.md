@@ -33,6 +33,11 @@ requiresTools:
   - local_harmony_map
   - local_ears_track_levels
   - local_ears_listen
+  - sessions_create
+  - sessions_add_track
+  - sessions_write_clip
+  - sessions_set_mix
+  - sessions_render
 ---
 
 # Chatmu Studio — Contemporary R&B and neo-soul

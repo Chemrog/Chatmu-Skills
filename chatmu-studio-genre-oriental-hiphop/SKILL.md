@@ -33,6 +33,11 @@ requiresTools:
   - local_ableton_browser
   - local_ableton_load_device
   - local_harmony_map
+  - sessions_create
+  - sessions_add_track
+  - sessions_write_clip
+  - sessions_set_mix
+  - sessions_render
 ---
 
 # Chatmu Studio — Hip hop with Arabic / oriental colour

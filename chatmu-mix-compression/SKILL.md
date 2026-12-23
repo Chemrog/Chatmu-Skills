@@ -1,6 +1,7 @@
 ---
 name: chatmu-mix-compression
 description: >
+  Works in Chatmu Sessions (web) and in Ableton Live.
   Use in Co-Producer (Ableton Live) whenever you add or adjust compression on a
   track, a bus or the mix: vocals, kick, snare, drum bus, bass, 808, keys, pads,
   guitars, brass, parallel and glue compression. How an audio engineer sets a
@@ -15,15 +16,27 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Compressors like an engineer: threshold first, ratio by goal, attack/release by source, target GR, verified"
-version: "1.0"
-tags: [studio, ableton, mixing, mezcla, compression, compresión, compressor, glue, co-producer]
-requiresTools: ["local_ableton_snapshot", "local_ableton_devices", "local_ableton_device_params", "local_ableton_set_device_param", "local_ableton_apply", "local_ableton_load_devices", "local_ableton_undo", "local_ears_track_levels", "local_ears_listen", "local_ableton_transport"]
+version: "1.1"
+tags: [studio, ableton, mixing, mezcla, compression, compresión, compressor, glue, co-producer, sessions, web]
+requiresTools: ["local_ableton_snapshot", "local_ableton_devices", "local_ableton_device_params", "local_ableton_set_device_param", "local_ableton_apply", "local_ableton_load_devices", "local_ableton_undo", "local_ears_track_levels", "local_ears_listen", "local_ableton_transport", "sessions_get", "sessions_set_mix", "sessions_add_insert", "sessions_set_sidechain", "sessions_render"]
 ---
 
 # Chatmu — Compression
-**Version:** 1.0
+**Version:** 1.1
 **Requires:** Chatmu Desktop ≥ 0.1.59 (parameters in real units: `display: "-18 dB"`, `"2:1"`), Ableton Live, Chatmu Ears.
 **Related:** chatmu-mixing-progressive (when in the mix flow), chatmu-mix-eq (EQ before/after), chatmu-session-prep (gain staging first).
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+- **Read first** (`sessions_get`): several roles already have a compressor, and a vocal track starts with a `compressor` insert plus a `limiter`. Adjust what is there.
+- **Channel compressor:** `sessions_set_mix` `{ track, comp: { ratio, attack_ms, release_ms, target_gr_db } }`. The threshold is computed from the measured level, so ask for the gain reduction you want (table below); `threshold_db` only if you need a fixed one.
+- **Knee, makeup, parallel or a second stage:** `sessions_add_insert` `{ type: "compressor", params: { ratio, attack_ms, release_ms, auto_gr_db, knee_db, makeup_db, mix } }` (`mix` < 1 = parallel). Also `limiter`, `clipper`, `multiband`, `transient`, `deesser`, `gate`.
+- **Drum bus / glue:** `sessions_add_group` `{ name: "Drums", tracks }` → `sessions_set_mix` `{ group: "Drums", comp: {...} }`. Mix bus: `sessions_set_mix` with `comp` and no track or group.
+- **Sidechain:** `sessions_set_sidechain` `{ track, source, depth_db, attack_ms, release_ms }`.
+- **Verify:** `sessions_render`, then `sessions_get` shows the computed threshold and makeup; compare crest factor and peaks with `sessions_analyze_track` before and after. The render rebalances loudness to the track's target, so A/B is already level-matched.
 
 ## What does this Skill do?
 

@@ -1,6 +1,7 @@
 ---
 name: chatmu-studio-bass-lines
 description: >
+  Works in Chatmu Sessions (web) and in Ableton Live.
   Use in Co-Producer to write basslines and 808s in Ableton Live that follow
   the chords and lock with the kick: root/octave/fifth patterns, approach notes,
   808 glides, off-beat house bass, reggaetón tresillo bass. Trigger phrases:
@@ -11,15 +12,27 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Basslines and 808s that follow the chords and lock with the kick"
-version: "1.1"
-tags: ["studio", "ableton", "bass", "bajo", "808", "co-producer"]
-requiresTools: ["local_ableton_get_notes", "local_ableton_create_clip", "local_ableton_write_notes", "local_ableton_device_params", "local_ableton_set_device_param"]
+version: "1.2"
+tags: ["studio", "ableton", "bass", "bajo", "808", "co-producer", "sessions", "web"]
+requiresTools: ["local_ableton_get_notes", "local_ableton_create_clip", "local_ableton_write_notes", "local_ableton_device_params", "local_ableton_set_device_param", "sessions_get", "sessions_add_track", "sessions_write_clip", "sessions_set_sidechain"]
 ---
 
 # Chatmu Studio — Bass Lines
-**Version:** 1.1
+**Version:** 1.2
 **Use with:** `chatmu-studio-compose-core` (pitch map: MIDI 60 = C3 in Live),
 `chatmu-studio-harmony`, the genre skill (`chatmu-studio-genre-*`).
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+- Read chords and kick: `sessions_get` `{ full: true }` (kick = pitch 36 on the drum track).
+- Track: `sessions_list_presets` `{ instrument: "808" }` or `{ instrument: "Bass" }` (quick picks: `bass/Chatmu 808`, `bass/Hip-Hop Bass Warm`, `bass/Bajo Acústico`) → `sessions_add_track` `{ role: "bass" }`.
+- Write with `sessions_write_clip`; same patterns, ranges and approach notes as below.
+- **No glide:** Sessions has no portamento control and no pitch bend. Don't promise a slide; suggest it with a short approach note or an octave jump, and say it is not a real glide.
+- Lock with the kick: `sessions_set_sidechain` `{ track: "808", source: "Drums", depth_db: 3–8, release_ms: 100–200 }` (keys on the kick only).
+- Level and tone: the track already has a high-pass at 35 Hz and light compression; adjust with `sessions_set_mix`. On phones, add `sessions_add_insert` `{ type: "saturation", params: { drive_db: 4, mix: 0.4 } }`.
 
 ## 1. Before writing
 

@@ -1,6 +1,7 @@
 ---
 name: chatmu-studio-hook-melody
 description: >
+  Works in Chatmu Sessions (web) and in Ableton Live.
   Writes melodies that people remember — hooks, chorus top-lines, synth leads,
   riffs and instrumental motifs — in the user's Ableton Live set, for any genre.
   Builds a short motif with a signature rhythm, repeats and varies it, plans one
@@ -14,8 +15,8 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Hooks that stick: motif + signature rhythm, one peak, question/answer, anti-AI self-check"
-version: "1.0"
-tags: [studio, ableton, melody, hook, top-line, riff, songwriting]
+version: "1.1"
+tags: [studio, ableton, melody, hook, top-line, riff, songwriting, sessions, web]
 requiresTools:
   - local_ableton_snapshot
   - local_ableton_tracks
@@ -26,6 +27,9 @@ requiresTools:
   - local_ableton_get_notes
   - local_ableton_fire
   - local_sing
+  - sessions_get
+  - sessions_add_track
+  - sessions_write_clip
 ---
 
 # Chatmu Studio — Hook melody
@@ -37,6 +41,17 @@ This skill writes the idea first and the notes last.
 Basics (clip flow, MIDI 60 = C3 in Live): `chatmu-studio-compose-core`.
 Chords already exist and you only need a line over them: this skill still applies; it reads
 the harmony itself in step 2.
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+- Read the chords with `sessions_get` `{ full: true }`. Compute pitches from the scale table of `chatmu-studio-compose-core` (no `local_music_theory`); role ranges below apply as MIDI numbers.
+- Sound: `sessions_list_presets` → `sessions_add_track` `{ name: "Lead", role: "lead", instrument }`.
+- Write the hook with `sessions_write_clip` (e.g. 4 bars), place repeats with `sessions_copy_clips`.
+- **Hook B:** a second clip at another bar of the same track, or keep A with `sessions_checkpoint`, overwrite, and go back with `sessions_restore` if A wins. Compare with `sessions_render_preview` on each range.
+- There is no sung guide (`local_sing`) in Sessions: the user sings and uploads it, then `sessions_import_audio`.
 
 ## Why AI melodies don't stick (and what this skill does instead)
 

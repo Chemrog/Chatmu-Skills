@@ -35,6 +35,11 @@ requiresTools:
   - local_ableton_device_params
   - local_ears_track_levels
   - local_harmony_map
+  - sessions_create
+  - sessions_add_track
+  - sessions_write_clip
+  - sessions_set_mix
+  - sessions_render
 ---
 
 # Chatmu Studio — Dark trap & drill
