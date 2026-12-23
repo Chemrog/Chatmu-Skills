@@ -1,7 +1,8 @@
 ---
 name: chatmu-studio-make-song
 description: >
-  Produces a complete song in the user's Ableton Live set from a request like
+  Works in Chatmu Sessions (web) and in Ableton Live.
+  Produces a complete song in Chatmu Sessions or the user's Ableton Live set from a request like
   "make me a dark trap song" or "a calm ambient track for studying": turns the
   request into a brief, picks the genre skill, builds an 8-bar idea, gets the
   user's OK, arranges the full song, mixes and masters it, step by step and
@@ -14,8 +15,8 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "A full song from one request: brief → 8-bar idea → arrangement → mix → master, with 3 approvals"
-version: "1.0"
-tags: [studio, ableton, song, production, workflow, co-producer]
+version: "1.1"
+tags: [studio, ableton, song, production, workflow, co-producer, sessions, web]
 requiresTools:
   - local_ableton_status
   - local_ableton_snapshot
@@ -36,6 +37,14 @@ requiresTools:
   - local_sound_find_preset
   - local_ears_listen
   - local_ears_track_levels
+  - sessions_get
+  - sessions_create
+  - sessions_add_track
+  - sessions_write_clip
+  - sessions_set_sections
+  - sessions_set_mix
+  - sessions_render
+  - sessions_open_song
 ---
 
 # Chatmu Studio — Make a song
@@ -46,6 +55,29 @@ decision in one line, and stopping whenever they say so. The result must sound l
 made it: specific choices, a hook, contrast between sections, a real mix.
 
 This skill is the conductor. The music itself comes from the specialist skills it calls.
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+There is no Session view, scenes or locators: you build an 8-bar idea at bar 0 and grow it on one timeline.
+Bars count from 0. 4/4 only.
+
+| Phase | Calls |
+|---|---|
+| 0 Brief | `sessions_get` (or `sessions_list` if the user names a song) before touching anything. New song: `sessions_create` `{ name, bpm, key, bars: 8, genre, swing }` (`genre` sets the loudness target: lofi, pop, rnb, rock, hiphop, trap, reggaeton, edm; pick the closest). Empty beat skeleton (Drums, Bass, Keys): `template: "make_a_beat"` |
+| 1 Sounds and tracks | `sessions_list_presets` `{ genre, instrument, character }` → `sessions_add_track` `{ name, role, instrument }` (role: drums, bass, keys, pad, lead, vocal). Drums: `drums:chatmu_basic`. Change a sound later: `sessions_set_instrument` |
+| 1 Notes | `sessions_write_clip` `{ track, start_bar: 0, bars: 8, notes }`. Then `sessions_open_song` so the user hears it grow |
+| 2 Sections | `sessions_duplicate_section` `{ from_bar: 0, to_bar: 8, to_start_bar, variant: "Verso" }` or `sessions_copy_clips`, then subtract: `sessions_delete_clip`, `sessions_edit_notes`, or a thinner `sessions_write_clip` |
+| 3 Form | `sessions_set_sections` with every part; transitions with `sessions_set_automation`. Before a big change: `sessions_checkpoint` |
+| 4 Mix | `sessions_add_return` (one reverb, one delay) → `sessions_set_mix` (levels, pan, EQ, comp, sends) → `sessions_set_sidechain` |
+| 5 Master and deliver | `sessions_set_master` → `sessions_render` → read LUFS, true peak and `warnings` → `sessions_share_master` (`kind`: wav, mp3, mix, stems, midi) and paste the link |
+
+- Load `chatmu-studio-compose-core` before writing notes, plus the genre skill. There is no `local_music_theory`: work out notes from the pitch map and scale tables, and check each one against its chord.
+- The three approvals still apply (idea, arrangement, mix). They are creative questions; never ask permission per tool call.
+- Undo and versions: `sessions_undo` / `sessions_redo`, `sessions_checkpoint` / `sessions_versions` / `sessions_restore`.
+- A voice or loop from the user: `sessions_import_audio` with the chat's `upload:up_…` reference. You cannot record or play through the user's computer from here.
 
 ## The specialist skills
 | Need | Skill |

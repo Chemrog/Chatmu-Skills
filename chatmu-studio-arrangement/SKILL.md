@@ -1,6 +1,7 @@
 ---
 name: chatmu-studio-arrangement
 description: >
+  Works in Chatmu Sessions (web) and in Ableton Live.
   Song form and arrangement in the user's Ableton Live set, end to end: plans
   the sections of a new song (intro, verse, pre-chorus, chorus, bridge, drop,
   outro) with bars and an energy story, builds them as scenes or locators,
@@ -18,9 +19,9 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Song form end to end: plan sections and energy, build scenes/locators, review the arrangement, build-ups and drops"
-version: "2.0"
-tags: ["studio", "ableton", "arrangement", "arreglo", "estructura", "structure", "sections", "energy", "drop", "build-up"]
-requiresTools: ["local_ableton_snapshot", "local_ableton_edit_track", "local_ableton_scene_name", "local_ableton_fire", "local_ableton_arrangement", "local_ableton_transport", "local_ableton_song", "local_ableton_record", "local_ableton_tempo_map", "local_ableton_status", "local_ears_listen", "local_ears_analyze_file", "local_ears_render", "local_ableton_create_clip", "local_ableton_write_notes", "local_ableton_undo", "local_ableton_lom", "local_ableton_load_devices", "local_sound_list_params", "local_sound_set_params"]
+version: "2.1"
+tags: ["studio", "ableton", "arrangement", "arreglo", "estructura", "structure", "sections", "energy", "drop", "build-up", "sessions", "web"]
+requiresTools: ["local_ableton_snapshot", "local_ableton_edit_track", "local_ableton_scene_name", "local_ableton_fire", "local_ableton_arrangement", "local_ableton_transport", "local_ableton_song", "local_ableton_record", "local_ableton_tempo_map", "local_ableton_status", "local_ears_listen", "local_ears_analyze_file", "local_ears_render", "local_ableton_create_clip", "local_ableton_write_notes", "local_ableton_undo", "local_ableton_lom", "local_ableton_load_devices", "local_sound_list_params", "local_sound_set_params", "sessions_get", "sessions_set_sections", "sessions_duplicate_section", "sessions_set_automation"]
 ---
 
 # Chatmu Studio — Arrangement (form, review, build-ups and drops)
@@ -34,6 +35,27 @@ One skill for everything about the shape of a song. Three parts:
 
 Genre forms and lengths also live in each `chatmu-studio-genre-*` skill; when one is active,
 its form wins over the generic tables here. Full-song workflow: `chatmu-studio-make-song`.
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+One timeline: no scenes, locators or Session view. Bars count from **0** here and `end_bar` is exclusive (show the user bars from 1). 4/4 only: no 3/4 or 6/8.
+
+| Need | Sessions call |
+|---|---|
+| Read the form | `sessions_get` (`sections`, clips per track) |
+| Mark sections (Part A, B) | `sessions_set_sections` `{ sections: [{ name, start_bar, end_bar }] }` (replaces the whole list) |
+| Build sections from the idea | `sessions_duplicate_section` `{ from_bar, to_bar, to_start_bar, tracks, variant, insert }`; `insert: true` pushes later material, `false` overwrites |
+| Copy one part | `sessions_copy_clips`, `sessions_move_clip` |
+| Remove elements | `sessions_delete_clip`, `sessions_write_clip` with `replace_range: true`, or mute a range with `sessions_set_automation` `volume_db` -80 |
+| Energy curve (Part B) | `sessions_render_preview` `{ start_bar, end_bar }` per section, compare LUFS and count active tracks |
+| Build-up and drop (Part C) | snare roll: `sessions_write_clip`; filter: `sessions_set_automation` `lp_hz` / `hp_hz`; riser: one long synth note with `lp_hz` and `volume_db` rising; hole: `volume_db` -80 for the last beat; send throw: `send:Delay` |
+| Loop or play from a section | The user does it in the Song widget (`sessions_open_song`) |
+
+- Run `sessions_checkpoint` before restructuring; `sessions_undo` reverts one step.
+- No noise generator, reverse or crash sample: say so when a build asks for them (the user can upload one and you place it with `sessions_import_audio` + `sessions_place_audio`).
 
 ## Part A — Plan and build the form
 

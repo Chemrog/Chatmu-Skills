@@ -1,7 +1,8 @@
 ---
 name: chatmu-studio-humanize
 description: >
-  Use in Co-Producer to make MIDI in Ableton feel played instead of robotic:
+  Works in Chatmu Sessions (web) and in Ableton Live.
+  Use in Co-Producer to make MIDI (Sessions or Ableton) feel played instead of robotic:
   swing, micro-timing, velocity variation, accents, ghost notes, rolled chords,
   and when NOT to humanize. Works by rewriting note starts/velocities with
   write_notes. Trigger phrases: "humaniza", "humanizar", "humanize", "suena
@@ -10,19 +11,35 @@ description: >
 compatibility: chatmu
 category: creative
 subcategory: studio
-shortDesc: "Swing, timing and velocity humanization for Ableton MIDI, by genre"
-version: "1.0"
-tags: ["studio", "ableton", "humanize", "swing", "groove", "midi", "co-producer"]
-requiresTools: ["local_ableton_get_notes", "local_ableton_write_notes", "local_ableton_status"]
+shortDesc: "Swing, timing and velocity humanization for MIDI (Sessions or Ableton), by genre"
+version: "1.1"
+tags: ["studio", "ableton", "humanize", "swing", "groove", "midi", "co-producer", "sessions", "web"]
+requiresTools: ["local_ableton_get_notes", "local_ableton_write_notes", "local_ableton_status", "sessions_get", "sessions_edit_notes", "sessions_quantize"]
 ---
 
 # Chatmu Studio — Humanize
-**Version:** 1.0
+**Version:** 1.1
 **Use with:** `chatmu-studio-compose-core`.
 
 Live's Groove Pool is not reachable from the tools, so the feel is written into the
 notes themselves: you read the clip, compute new `start` / `velocity` values and write
 the clip back with `replace: true` + `expectClipName` (the user approves on screen).
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+| Need | Sessions call |
+|---|---|
+| Song-wide swing | `swing` in `sessions_create` (0.5 straight, 0.58 lazy, 0.66 triplet). It moves only notes starting exactly on off-beat **8ths** (x.5), and it cannot be changed later |
+| 16th swing | Write it: move starts x.25 and x.75 later with `sessions_edit_notes` `{ track, clip_index, notes }` |
+| Timing jitter / tighten | `sessions_quantize` `{ track, clip_index, grid, strength, humanize_ms, seed }`. `strength: 0.6` tightens a played part; to add jitter without quantizing use `strength: 0` with `humanize_ms` |
+| Velocity, accents, ghost notes, rolled chords | Read with `sessions_get` `{ full: true }`, compute, send the whole clip to `sessions_edit_notes` `notes` |
+
+- `humanize_ms` moves **every** note of the clip, kick included. For house, techno or reggaetón, don't use it on the drum clip: edit hats and snares by hand.
+- With song swing on, don't also write 8th offsets (double swing), and remember that a note nudged off x.5 stops swinging.
+- `sessions_quantize` to a straight grid erases hand-written swing. Listen with `sessions_render` + `sessions_open_song`; take it back with `sessions_undo`.
 
 ## 1. Units
 

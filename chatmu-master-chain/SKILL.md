@@ -1,6 +1,7 @@
 ---
 name: chatmu-master-chain
 description: >
+  Works in Chatmu Sessions (web) and in Ableton Live.
   Use in Co-Producer (Chatmu Desktop + Ableton Live) to build or adjust the
   mastering chain on Live's Master track: gentle EQ, glue compression, optional
   width/bass mono, optional saturation and a limiter with a −1 dBTP ceiling,
@@ -17,16 +18,36 @@ description: >
 compatibility: chatmu
 category: creative
 subcategory: studio
-shortDesc: "Mastering chain on Live's Master: EQ, glue, limiter to a LUFS target, verified on the exported WAV"
-version: "1.1"
-tags: ["studio", "ableton", "master", "mastering", "limiter", "limitador", "loudness", "lufs", "co-producer"]
-requiresTools: ["local_ableton_snapshot", "local_ableton_status", "local_ableton_browser", "local_ableton_load_devices", "local_ableton_device_params", "local_ableton_set_device_param", "local_ableton_move_device", "local_ableton_mixer", "local_ableton_lom", "local_ableton_undo", "local_ableton_export", "local_ears_analyze_file", "local_ears_listen", "local_ears_ensure_plugin"]
+shortDesc: "Mastering to a LUFS target (Sessions or Ableton): EQ, glue, limiter, verified on the file"
+version: "1.2"
+tags: ["studio", "ableton", "master", "mastering", "limiter", "limitador", "loudness", "lufs", "co-producer", "sessions", "web"]
+requiresTools: ["local_ableton_snapshot", "local_ableton_status", "local_ableton_browser", "local_ableton_load_devices", "local_ableton_device_params", "local_ableton_set_device_param", "local_ableton_move_device", "local_ableton_mixer", "local_ableton_lom", "local_ableton_undo", "local_ableton_export", "local_ears_analyze_file", "local_ears_listen", "local_ears_ensure_plugin", "sessions_get", "sessions_set_master", "sessions_render", "sessions_share_master"]
 ---
 
 # Chatmu Studio — Master chain
 **Version:** 1.0
 **Requires:** Chatmu Desktop bridge + Ableton Live (AbletonMCP patched Remote Script 1.10.0-chatmu for real units and Master devices) + Chatmu Ears.
 **Pairs with:** `chatmu-master-check` (the chain does, the check verifies). **Before:** `chatmu-mixing-progressive` (a master can't fix a mix). **Export:** `chatmu-studio-export`.
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+The master is built in: loudness to the target plus a true-peak limiter. **There are no master inserts.**
+
+| Need | Sessions call |
+|---|---|
+| Recon | `sessions_get` (master target, ceiling, `render_is_current`), then `sessions_render` and read LUFS, true peak, `limiter_gr_db` and `warnings` |
+| Loudness and ceiling | `sessions_set_master` `{ target_lufs, ceiling_dbtp: -1 }`. Set the target from the table below: the genre default is often quieter |
+| Fades | `sessions_set_master` `{ fade_in_bars, fade_out: { start_bar, end_bar } }` |
+| Glue | `sessions_set_mix` `{ comp: { ratio: 2, attack_ms: 20, release_ms: 150, target_gr_db: 2 } }` with no track or group |
+| EQ, saturation, multiband, widener, clipper on the whole mix | `sessions_add_group` `{ name: "Mix", tracks: [all] }` → `sessions_add_insert` `{ group: "Mix", type, params }`. Returns (reverb, delay) bypass it: say so. With groups already, nest them: `sessions_set_group` `{ group, move_into: "Mix" }` |
+| Verify and deliver | `sessions_render` (the report measures the real file) → `sessions_share_master` `{ kind: "wav" }` or `"mp3"`; `"mix"` gives the unmastered mix |
+
+- If `limiter_gr_db` passes about 6 dB or `warnings` name a track, fix that track before pushing louder.
+- There is no crest-factor number for the master: use true peak − LUFS as a rough proxy and say it is one. A reference song can only be compared through Chatmu Ears, when connected.
+- Change one thing, render, compare; keep or `sessions_undo`.
 
 ## What does this Skill do?
 

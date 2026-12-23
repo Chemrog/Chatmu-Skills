@@ -28,6 +28,11 @@ requiresTools:
   - local_ableton_write_notes
   - local_ableton_fire
   - local_sound_find_preset
+  - sessions_create
+  - sessions_add_track
+  - sessions_write_clip
+  - sessions_set_mix
+  - sessions_render
 ---
 
 # Chatmu Studio — Genre fusion

@@ -1,7 +1,8 @@
 ---
 name: chatmu-studio-compose-core
 description: >
-  Use in Co-Producer whenever you write MIDI into Ableton Live: a melody,
+  Works in Chatmu Sessions (web) and in Ableton Live.
+  Use in Co-Producer whenever you write MIDI (Chatmu Sessions or Ableton Live): a melody,
   chords, a bassline, an arpeggio or a drum pattern. Covers the composing flow
   (create_clip + write_notes), the pitch map (MIDI 60 = C3 in Live), ranges
   per instrument and melody-writing rules. Trigger phrases: "hazme una
@@ -11,17 +12,37 @@ description: >
 compatibility: chatmu
 category: creative
 subcategory: studio
-shortDesc: "Compose MIDI in Ableton: clip flow, pitch map, ranges, melody rules"
-version: "1.0"
-tags: ["studio", "ableton", "compose", "melody", "melodía", "midi", "co-producer"]
-requiresTools: ["local_ableton_snapshot", "local_ableton_create_clip", "local_ableton_write_notes", "local_ableton_get_notes", "local_ableton_fire"]
+shortDesc: "Compose MIDI in Sessions or Ableton: clip flow, pitch map, ranges, melody rules"
+version: "1.1"
+tags: ["studio", "ableton", "compose", "melody", "melodía", "midi", "co-producer", "sessions", "web"]
+requiresTools: ["local_ableton_snapshot", "local_ableton_create_clip", "local_ableton_write_notes", "local_ableton_get_notes", "local_ableton_fire", "sessions_get", "sessions_add_track", "sessions_write_clip", "sessions_edit_notes"]
 ---
 
 # Chatmu Studio — Compose Core
-**Version:** 1.0
+**Version:** 1.1
 **Requires:** Chatmu Desktop (Co-Producer) bridge + Ableton Live (AbletonMCP control surface).
 **Load with:** `chatmu-studio-harmony` (chords), the genre skill (`chatmu-studio-genre-*`)
 (drums), `chatmu-studio-bass-lines`, `chatmu-studio-humanize`, the genre skill (`chatmu-studio-genre-*`).
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+| Step | Sessions call |
+|---|---|
+| Read | `sessions_get` `{ song_id, full: true }`: tracks, clips and every note |
+| Tempo, key, swing | Set only at `sessions_create`; no tool changes them afterwards. Say so instead of pretending |
+| Track and sound | `sessions_list_presets` → `sessions_add_track` `{ name, role, instrument }` |
+| Write a clip | `sessions_write_clip` `{ song_id, track, start_bar, bars, notes: [{ pitch, start, duration, velocity }] }`. `start`/`duration` in beats from the clip start |
+| Fix notes | `sessions_edit_notes` `{ track, clip_index, note_index, pitch/start/duration/velocity }`, `delete: true`, `transpose`, or `notes` to replace the whole clip |
+| Repeat / move | `sessions_copy_clips`, `sessions_move_clip`, `sessions_delete_clip` (`clip_index` = order by start, as `sessions_get` lists them) |
+| Listen | `sessions_render_track` `{ track, raw: true }` for one part, `sessions_render` + `sessions_open_song` for the user |
+
+- **Writing over a clip deletes the whole clip it overlaps.** Use `replace_range: true` to replace only those bars.
+- Notes whose `start` is past the clip end are silently dropped: check the note count in the result.
+- **Pitch numbers are the same** (60 = middle C); only the octave label "C3" is Live's. Quote notes to the user as "middle C", not Live names.
+- Drum kit `drums:chatmu_basic` has only 36 kick, 37 rim, 38 snare, 39 clap, 42 closed hat, 46 open hat. Other pitches make no useful sound.
 
 ## The flow (do it in this order)
 

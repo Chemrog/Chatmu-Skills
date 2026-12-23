@@ -1,6 +1,7 @@
 ---
 name: chatmu-studio-melody-over-chords
 description: >
+  Works in Chatmu Sessions (web) and in Ableton Live.
   Use in Co-Producer BEFORE writing a melody, lead, counter-melody, bassline,
   arpeggio or harmony part over music that already exists in Ableton Live
   (chords, a loop, a sample converted to MIDI). Builds a harmonic map — which
@@ -15,13 +16,13 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Map the chord of every bar (notes, inversion, local key) and write melodies against it"
-version: "1.0"
-tags: [studio, ableton, melody, harmony, chords, key, co-producer]
-requiresTools: ["local_ableton_snapshot", "local_ableton_get_notes", "local_music_theory", "local_ableton_create_clip", "local_ableton_write_notes", "local_ableton_fire"]
+version: "1.1"
+tags: [studio, ableton, melody, harmony, chords, key, co-producer, sessions, web]
+requiresTools: ["local_ableton_snapshot", "local_ableton_get_notes", "local_music_theory", "local_ableton_create_clip", "local_ableton_write_notes", "local_ableton_fire", "sessions_get", "sessions_write_clip", "sessions_edit_notes", "sessions_render_preview"]
 ---
 
 # Chatmu Studio — Melody over chords
-**Version:** 1.0
+**Version:** 1.1
 **Requires:** Chatmu Desktop (Co-Producer) bridge + Ableton Live.
 **Read first:** `chatmu-studio-compose-core` (clip flow, pitch map: MIDI 60 = C3 in Live, ranges).
 **Related:** `chatmu-studio-harmony` (chord vocabulary), `chatmu-studio-bass-lines`,
@@ -31,6 +32,16 @@ Chords and functions: `chatmu-studio-harmony`.
 This skill builds the harmonic map; for hooks (motif, rhythm, peak, anti-AI check) use
 `chatmu-studio-hook-melody`; to put chords under an existing melody use
 `chatmu-studio-harmonize-melody`.
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+- **Map from MIDI:** `sessions_get` `{ full: true }` gives tempo, key, `sections` and every note with its `start_bar`; absolute beat = `start_bar × 4 + start`. Build the same per-bar map by hand.
+- **Audio only** (a loop or a recording): Sessions has no chord detection or audio-to-MIDI. `sessions_analyze_track` only reports a dominant note when the material is clearly tonal. Ask the user for the chords, or propose them and confirm by ear.
+- **Write** the melody on its own `lead` track with `sessions_write_clip`; check the result against the map, then fix single notes with `sessions_edit_notes`.
+- **Check by ear:** `sessions_render_preview` with `start_bar`/`end_bar` and `solo` (chords + melody), then `sessions_render` + `sessions_open_song`.
 
 ## Why this skill exists
 

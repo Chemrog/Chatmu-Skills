@@ -1,6 +1,7 @@
 ---
 name: chatmu-studio-drum-rack
 description: >
+  Works in Chatmu Sessions (web) and in Ableton Live.
   Use in Co-Producer (Chatmu Desktop + Ableton Live) to BUILD and tune a Drum
   Rack kit (not to write patterns): load a real kit (never an empty rack),
   read and edit pads and their chains, layer kicks, set choke groups so the
@@ -15,16 +16,29 @@ description: >
 compatibility: chatmu
 category: creative
 subcategory: studio
-shortDesc: "Build and tune a Drum Rack kit: real kit, pads, kick layers, choke groups, kick in key, checked with Ears"
-version: "1.0"
-tags: ["studio", "ableton", "drum-rack", "drums", "batería", "kit", "kick", "choke", "co-producer"]
-requiresTools: ["local_ableton_snapshot", "local_ableton_browser", "local_ableton_load_device", "local_ableton_load_devices", "local_ableton_edit_track", "local_ableton_rack", "local_ableton_lom", "local_ableton_device_params", "local_ableton_set_device_param", "local_ableton_create_clip", "local_ableton_write_notes", "local_ableton_fire", "local_ableton_undo", "local_ears_listen", "local_ears_render", "local_music_theory", "local_ableton_get_notes"]
+shortDesc: "Build a drum kit and pattern (Sessions or Ableton): pads, layers, choke, kick in key"
+version: "1.1"
+tags: ["studio", "ableton", "drum-rack", "drums", "batería", "kit", "kick", "choke", "co-producer", "sessions", "web"]
+requiresTools: ["local_ableton_snapshot", "local_ableton_browser", "local_ableton_load_device", "local_ableton_load_devices", "local_ableton_edit_track", "local_ableton_rack", "local_ableton_lom", "local_ableton_device_params", "local_ableton_set_device_param", "local_ableton_create_clip", "local_ableton_write_notes", "local_ableton_fire", "local_ableton_undo", "local_ears_listen", "local_ears_render", "local_music_theory", "local_ableton_get_notes", "sessions_add_track", "sessions_set_sampler", "sessions_write_clip"]
 ---
 
 # Chatmu Studio — Drum Rack (build and tune the kit)
-**Version:** 1.0
+**Version:** 1.1
 **Requires:** Chatmu Desktop bridge + Ableton Live 12 (AbletonMCP patched Remote Script 1.10.0-chatmu for pads via the LOM) + Chatmu Ears.
 **Patterns:** the genre skill (`chatmu-studio-genre-*`) (pad map MIDI 36 = kick, 38 = snare, 42 = closed hat, 46 = open hat…). **Bass vs kick:** `chatmu-studio-bass-lines`, `chatmu-studio-sidechain`.
+
+## In Chatmu Sessions (web)
+**Pick your path first.** If you have `sessions_*` tools and no `local_ableton_*` tools, the song lives in
+Chatmu Sessions: follow this section, keep all the musical rules of this skill, and ignore the Ableton tool
+names below. With Ableton connected, skip this section.
+
+There is no Drum Rack. Two options:
+1. **Built-in kit** `drums:chatmu_basic` (`sessions_add_track` `{ name: "Drums", role: "drums" }`): 36 kick, 37 rim, 38 snare, 39 clap, 42 closed hat, 46 open hat. No toms, crash, ride, shaker or hand percussion, and no per-pad volume, tune, decay or choke. Balance pads with note `velocity`; fake a choke by not letting an open hat ring over the next closed one.
+2. **The user's own one-shots:** `sessions_add_track` / `sessions_set_sampler` with one zone per sound, `{ asset: "upload:up_…", root_pitch: 51, low_pitch: 51, high_pitch: 51, gain_db, tune_cents }`. Only use uploads that really exist; never invent an asset.
+
+- Per-pad processing needs separate tracks (kick on its own drum track, hats on another), each with its own `sessions_set_mix` / `sessions_add_insert`.
+- Kick in key: the built-in kick cannot be tuned (it settles near 48 Hz, about G1). If it fights the key, let the 808 carry the root and sidechain it (`sessions_set_sidechain`), or use a kick upload with `tune_cents`. Keep the kick on a `drums:chatmu_basic` track if it drives a sidechain.
+- Test loop: `sessions_write_clip` 2 bars, `sessions_render_track` to check it, `sessions_analyze_track` after a `sessions_render` for peaks and spectrum.
 
 ## What does this Skill do?
 
