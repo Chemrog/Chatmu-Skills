@@ -465,16 +465,16 @@
   "chatmu-dist-downtown": {
    "country": "US",
    "description": {
-    "en": "Release your music on Downtown Artist & Label Services from your browser",
-    "es": "Sube tu música a Downtown Artist & Label Services desde tu navegador"
+    "en": "Release your music on Downtown · DashGo from your browser",
+    "es": "Sube tu música a Downtown · DashGo desde tu navegador"
    },
    "group": "distribution",
    "icon": "assets/logos/downtown.svg",
    "iconBg": "dark",
    "priority": 100,
    "title": {
-    "en": "Downtown Artist & Label Services",
-    "es": "Downtown Artist & Label Services"
+    "en": "Downtown · DashGo",
+    "es": "Downtown · DashGo"
    }
   },
   "chatmu-dist-dstro7": {
