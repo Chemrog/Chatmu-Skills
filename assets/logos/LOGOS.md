@@ -75,7 +75,7 @@ Con logo: **210** · sin logo: **174** (la app muestra un icono genérico).
 | Diskover Co. | `diskover.png` | — | official-site: https://diskover.co/wp-content/uploads/2019/09/diskover-1.png |
 | DistroKid | `distrokid.svg` | US | simple-icons: https://cdn.jsdelivr.net/npm/simple-icons@13/icons/distrokid.svg |
 | Ditto Music | `ditto.png` | GB | official-site: https://dittomusic.com/ditto-logo-1024.png |
-| Downtown Artist & Label Services | `downtown.svg` | US | official-site: https://downtownmusic.com/wp-content/themes/downtownmusic/images/DM_Horizontal_White.svg |
+| Downtown · DashGo | `downtown.svg` | US | official-site: https://downtownmusic.com/wp-content/themes/downtownmusic/images/DM_Horizontal_White.svg |
 | DPMA | `dpma-de.svg` | DE | official-app-icon: https://www.dpma.de/_assets/6666cd76f96956469e7be39d750cc7d9/Favicons/favicon.svg |
 | DSTRO7 | `dstro7.png` | — | official-app-icon: https://dstro7.com/apple-touch-icon.png |
 | Dvpper | `dvpper.png` | — | official-site: https://dvpperdigital.com/__l5e/assets-v1/d9a53401-8e3e-4070-9d84-b1de49977730/dvpper-digital-logo.jpg |
