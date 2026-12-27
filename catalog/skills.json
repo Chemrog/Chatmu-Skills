@@ -5103,6 +5103,19 @@
     "es": "Exportar desde REAPER"
    }
   },
+  "chatmu-receta-label": {
+   "description": {
+    "en": "Set up your label with agents, an artist submission form and routines",
+    "es": "Monta tu sello con agentes, formulario para artistas y rutinas"
+   },
+   "group": "business",
+   "icon": "assets/icons/chatmu-receta-label.svg",
+   "priority": 500,
+   "title": {
+    "en": "Build your label",
+    "es": "Arma tu label"
+   }
+  },
   "chatmu-reg-agadu-uy": {
    "country": "UY",
    "description": {
