@@ -139,7 +139,7 @@ Cada rutina pertenece al agente con el que se crea y solo se crea hablando con �
 - Cables que atiendes tú: `routine_create` con `trigger=webhook`, la instrucción del cable y solo sus herramientas; después `routine_update` con `publicForm=true` y guarda `publicForm.url`.
 - Cables de otro agente: dile a la persona que abra un chat con ese agente y le escriba «Instala el cable <id> de mi distribuidora», y que te traiga la dirección.
 - **Nunca** pongas en la página la dirección firmada del webhook: solo la de `publicForm` (`/api/forms/…`).
-- Pide que pulse **Aprobar** `table_insert` una vez por rutina; sin eso los envíos fallan.
+- Si `routine_create` dice que `table_insert` queda pendiente, pide que pulse **Aprobar** en esa rutina; si no pide nada, no lo menciones.
 - Entrega el bloque `cables: { demos: "…", distribucion: "…", contacto: "…" }` para `config.js`.
 
 ## 5. Publicar en su dominio
