@@ -13,7 +13,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Reggaetón: straight dembow, i–♭VI–♭III–♭VII loops, tresillo bass, perreo / romántico / moombahton flavours"
-version: "1.0"
+version: "1.1"
 tags: [studio, ableton, genre, reggaeton, dembow, perreo, latin, urbano, moombahton, sessions, web]
 requiresTools:
   - local_sound_status
@@ -62,7 +62,7 @@ background), `chatmu-studio-bass-lines`, `chatmu-studio-drum-rack`, `chatmu-stud
 | Vocal | rapped/flowed (needs space) · sung (melodic hook) | sung hook + flowed verse |
 
 ## 2. Tempo & feel
-- **Straight 16ths, no swing.** The feel is the dembow's 3-3-2 accent pattern (tresillo) against a
+- **Kick, snare and 808 stay straight; hats and shaker swing lightly** (0.55–0.58). The feel is the dembow's 3-3-2 accent pattern (tresillo) against a
   four-on-the-floor kick.
 - Each bar = two "dembow cells"; each cell of 2 beats accents 0, 0.75, 1.5 (3+3+2 sixteenths).
 - Romántico sits at 88–92, perreo 92–100, old-school up to 100, moombahton 108–112 (it grew from
@@ -186,7 +186,7 @@ presets): use a Live Drum Rack / kit or samples; a Chatmu Sound 808 can sit unde
   for the full mix.
 
 ## 10. What ruins it
-- Swing on the dembow, or the snare on 2 & 4 instead of 0.75/1.5/2.75/3.5.
+- Swing on the kick or snare, or the snare on 2 & 4 instead of 0.75/1.5/2.75/3.5.
 - No percussion layer: a bare 3-element loop sounds like a demo preset.
 - Bass on straight 8ths or holding whole notes in perreo.
 - Major pop progressions; chord changes every 2 beats.
@@ -205,9 +205,11 @@ presets): use a Live Drum Rack / kit or samples; a Chatmu Sound 808 can sit unde
 7. Rough levels with `local_ableton_mixer`; `local_ears_track_levels` for masking; name scenes.
 
 ## Hard rules
-- Straight grid; snare at 0.75, 1.5, 2.75, 3.5; kick on every beat.
+- Kick and snare on the straight grid (swing only hats/shaker); snare at 0.75, 1.5, 2.75, 3.5; kick on every beat.
+- Never a flat loop: every section sounds different, a variation or fill every 4 bars (a bigger one at each
+  section end), percussion in the chorus, and the 808 slides (overlap two notes of different pitch).
 - Bass follows the tresillo and the chord root.
-- One 4-bar loop for the song; variation by arrangement, not by new chords.
+- One 4-bar chord progression for the song; drums and 808 change with the arrangement, not the chords.
 - Always add a perc/timbal or shaker layer with real velocity movement.
 - Leave the vocal's pockets; the riff answers, it doesn't duet.
 - Say the flavour, key, tempo and progression.
@@ -219,6 +221,10 @@ pluck stabs on the dembow, 1-bar riff answering the vocal. Tracks: Dembow, Perc,
 Riff. Next: arrange intro/verse/chorus, or make it romántico at 90?`
 
 ## In Chatmu Sessions (web)
+**The beat first, in one call:** `sessions_make_beat` `{ song_id, style: "reggaeton" }` writes the whole arrangement
+(one track per sound: kick, snare, clap, rim, swung hats, percussion, shaker, gliding 808; intro, verses, pre-chorus,
+choruses, bridge, outro; fills). Pass `progression` with your chord roots, then write chords and riff with
+`sessions_write_clip`. Create the song with `swing: 0.5`. Without that tool, write those layers yourself.
 On the web (Co-Producer in the browser) there is no Ableton: the song lives in **Chatmu Sessions**. Keep every musical decision above (BPM, grid, harmony, bass, sounds, arrangement, mix targets) and swap the tools:
 | Step | Ableton tools above | Chatmu Sessions |
 |---|---|---|
