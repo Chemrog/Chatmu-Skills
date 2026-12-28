@@ -142,10 +142,13 @@ Cada rutina pertenece al agente con el que se crea y solo se crea hablando con �
 - Si `routine_create` dice que `table_insert` queda pendiente, pide que pulse **Aprobar** en esa rutina; si no pide nada, no lo menciones.
 - Entrega el bloque `cables: { demos: "…", distribucion: "…", contacto: "…" }` para `config.js`.
 
-## 5. Publicar en su dominio
+## 5. Acceso de artistas
+El botón «Iniciar sesión» del sitio es la página para clientes de la app (sin contraseña: llega un enlace al correo y cada quien ve solo sus filas). Con `app_portal`, sobre la tabla de lanzamientos: correo = `correo`; llenan título, fecha, enlace y notas; ven solo título, fecha y estado, nunca notas internas. Queda apagada: la enciende la persona en la app (Página para clientes). Pon esa dirección en `acceso` de `config.js`.
+
+## 6. Publicar en su dominio
 La página es estática. Guía paso a paso: elegir hosting (Cloudflare Pages, Netlify, GitHub Pages o el suyo), subir los archivos, agregar el dominio, crear el registro DNS que el hosting muestre, esperar el certificado. Los cambios en su proveedor de dominio los hace o los aprueba la persona. Nunca pidas sus contraseñas.
 
-## 6. Comprueba
+## 7. Comprueba
 Que mande una prueba marcada «PRUEBA» por cada formulario y confirma con `table_query` que llegó. No digas que quedó conectado sin verlo.
 
 ## Límites de hoy
