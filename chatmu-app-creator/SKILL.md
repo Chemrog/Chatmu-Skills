@@ -63,7 +63,7 @@ Para una vista a la medida (resumen, calculadora, hoja de entrega, tablero) escr
 
 ## Límites de hoy (dilos si tocan la idea)
 
-- Pantallas: lista y detalle. No hay diseños libres, gráficas dentro de la app ni cálculos automáticos.
+- Pantallas: lista y detalle. Para tableros, gráficas o diseños propios con datos al día usa la skill `chatmu-app-pages` (solo lectura).
 - La página de clientes no cobra, no deja editar lo ya enviado y muestra solo lo de su correo.
 - Archivos de hasta 50 MB; quien tenga el enlace del archivo puede abrirlo.
 - Dentro de una cuenta, todas las personas ven y editan las apps.
