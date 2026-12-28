@@ -40,7 +40,8 @@ version: "1.0"
 | Traspasar los derechos patrimoniales a otro | **Cesión** (transmisión) | `chatmu-legal-cesion-vs-licencia` |
 | Recuperar derechos que cediste | Reversión / terminación / rescisión | `chatmu-legal-reversion-y-terminacion` |
 | Pagar a alguien por crear algo para ti (jingle, beat, arreglo) | Obra por encargo / work for hire | `chatmu-contracts` (México y EE. UU. se parecen poco: ver nota en la skill de cesión) |
-| Contrato con un sello o distribuidora | Contrato de grabación / de distribución | próximas skills del plan legal (bloque B) |
+| Contrato entre un sello y un artista | Contrato discográfico (de grabación) | `chatmu-contracts` (contrato 8) |
+| Contrato con una distribuidora | Contrato de distribución | próximas skills del plan legal (bloque B) |
 | Contrato con un editor | Edición / administración de publishing | bloque B |
 | Un productor trabaja tu disco | Acuerdo de productor | `chatmu-contracts` |
 | Alguien te representa | Management / booking | `chatmu-contracts` |
