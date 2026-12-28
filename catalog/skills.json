@@ -6605,6 +6605,19 @@
     "es": "Ambient"
    }
   },
+  "chatmu-studio-genre-blues": {
+   "description": {
+    "en": "12-bar, shuffle and slow blues with call and response",
+    "es": "Blues de 12 compases, shuffle y blues lento con llamada y respuesta"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-blues.svg",
+   "priority": 500,
+   "title": {
+    "en": "Blues",
+    "es": "Blues"
+   }
+  },
   "chatmu-studio-genre-cinematic": {
    "description": {
     "en": "Orchestral, epic or suspense music for film",
@@ -6616,6 +6629,19 @@
    "title": {
     "en": "Cinematic",
     "es": "Música de cine"
+   }
+  },
+  "chatmu-studio-genre-country": {
+   "description": {
+    "en": "Story-first country: two-step, train beat, shuffle and country pop",
+    "es": "Country con historia: two-step, train beat, shuffle y country pop"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-country.svg",
+   "priority": 500,
+   "title": {
+    "en": "Country",
+    "es": "Country"
    }
   },
   "chatmu-studio-genre-dark-trap": {
@@ -6642,6 +6668,45 @@
    "title": {
     "en": "Drum and bass and garage",
     "es": "Drum and bass y garage"
+   }
+  },
+  "chatmu-studio-genre-dubstep": {
+   "description": {
+    "en": "Dubstep, riddim, future bass and trap EDM with drops that answer back",
+    "es": "Dubstep, riddim, future bass y trap EDM con drops que responden"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-dubstep.svg",
+   "priority": 500,
+   "title": {
+    "en": "Dubstep and bass music",
+    "es": "Dubstep y bass music"
+   }
+  },
+  "chatmu-studio-genre-folk": {
+   "description": {
+    "en": "Folk and singer-songwriter: guitar, words first and growing layers",
+    "es": "Folk y canción de autor: guitarra, letra primero y capas que crecen"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-folk.svg",
+   "priority": 500,
+   "title": {
+    "en": "Folk and acoustic",
+    "es": "Folk y acústico"
+   }
+  },
+  "chatmu-studio-genre-funk-disco": {
+   "description": {
+    "en": "Funk and disco with a 16th-note groove, lead bass and horns",
+    "es": "Funk y disco con groove en 16avos, bajo protagonista y vientos"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-funk-disco.svg",
+   "priority": 500,
+   "title": {
+    "en": "Funk and disco",
+    "es": "Funk y disco"
    }
   },
   "chatmu-studio-genre-fusion": {
@@ -6683,6 +6748,19 @@
     "es": "House y techno"
    }
   },
+  "chatmu-studio-genre-indie": {
+   "description": {
+    "en": "Indie, post-punk, dream pop and bedroom pop with colourful chords",
+    "es": "Indie, post-punk, dream pop y bedroom pop con acordes de color"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-indie.svg",
+   "priority": 500,
+   "title": {
+    "en": "Indie and alternative",
+    "es": "Indie y alternativo"
+   }
+  },
   "chatmu-studio-genre-jazz": {
    "description": {
     "en": "Jazz: ii–V–I, voicings, walking bass and swing",
@@ -6709,6 +6787,19 @@
     "es": "Tropical latino"
    }
   },
+  "chatmu-studio-genre-metal": {
+   "description": {
+    "en": "Riff-first metal: double kick, gallop, blast beats and breakdowns",
+    "es": "Metal desde el riff: doble bombo, galope, blast y breakdowns"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-metal.svg",
+   "priority": 500,
+   "title": {
+    "en": "Metal",
+    "es": "Metal"
+   }
+  },
   "chatmu-studio-genre-oriental-hiphop": {
    "description": {
     "en": "Hip hop, trap and drill with an Arabic colour",
@@ -6733,6 +6824,32 @@
    "title": {
     "en": "Pop",
     "es": "Pop"
+   }
+  },
+  "chatmu-studio-genre-punk": {
+   "description": {
+    "en": "Punk, pop-punk, hardcore and ska-punk: fast, short and singable",
+    "es": "Punk, pop-punk, hardcore y ska-punk: rápido, corto y coreable"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-punk.svg",
+   "priority": 500,
+   "title": {
+    "en": "Punk",
+    "es": "Punk"
+   }
+  },
+  "chatmu-studio-genre-reggae": {
+   "description": {
+    "en": "Reggae, dub, ska and dancehall with their bass, skank and space",
+    "es": "Reggae, dub, ska y dancehall con su bajo, su skank y su espacio"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-reggae.svg",
+   "priority": 500,
+   "title": {
+    "en": "Reggae and dub",
+    "es": "Reggae y dub"
    }
   },
   "chatmu-studio-genre-reggaeton": {
@@ -6798,6 +6915,19 @@
    "title": {
     "en": "Genre templates",
     "es": "Plantillas por género"
+   }
+  },
+  "chatmu-studio-genre-trance": {
+   "description": {
+    "en": "Trance with a long breakdown, a build and a supersaw climax",
+    "es": "Trance con breakdown largo, build y clímax de supersaws"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-trance.svg",
+   "priority": 500,
+   "title": {
+    "en": "Trance",
+    "es": "Trance"
    }
   },
   "chatmu-studio-guide-vocal": {
