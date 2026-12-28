@@ -14,7 +14,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Dark trap and drill: minor/phrygian pedal, half-time drums, hat rolls, gliding 808, sparse hook"
-version: "1.0"
+version: "1.1"
 tags: [studio, ableton, genre, trap, dark-trap, drill, uk-drill, ny-drill, "808", hip-hop, sessions, web]
 requiresTools:
   - local_sound_status
@@ -231,6 +231,8 @@ gliding to the octave at bar 2 · bell hook ♭6–5 sigh, 2-bar motif. Tracks: 
 Next: arrange 16-bar verse + 8-bar hook, or switch the drums to UK drill?`
 
 ## In Chatmu Sessions (web)
+**The beat first, in one call:** `sessions_make_beat` with `style: "trap"` writes the drums and 808 with distinct
+sections, percussion, variations and fills; then add chords and melody. Never leave a flat 4-bar loop.
 On the web (Co-Producer in the browser) there is no Ableton: the song lives in **Chatmu Sessions**. Keep every musical decision above (BPM, grid, harmony, bass, sounds, arrangement, mix targets) and swap the tools:
 | Step | Ableton tools above | Chatmu Sessions |
 |---|---|---|

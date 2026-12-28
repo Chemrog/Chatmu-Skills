@@ -14,7 +14,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Modern pop: hook in 10 s, pre-chorus lift, high-register chorus, four-chord loop, vocal-forward loud mix"
-version: "1.0"
+version: "1.1"
 tags: [studio, ableton, genre, pop, dance-pop, synth-pop, ballad, topline, hook, sessions, web]
 requiresTools:
   - local_sound_status
@@ -221,6 +221,8 @@ opens the song (hook at 0:05) · kick drops the last bar of the pre-chorus. Trac
 Keys, Pad, Topline, Riff.`
 
 ## In Chatmu Sessions (web)
+**The beat first, in one call:** `sessions_make_beat` with `style: "pop"` writes the drums and 808 with distinct
+sections, percussion, variations and fills; then add chords and melody. Never leave a flat 4-bar loop.
 On the web (Co-Producer in the browser) there is no Ableton: the song lives in **Chatmu Sessions**. Keep every musical decision above (BPM, grid, harmony, bass, sounds, arrangement, mix targets) and swap the tools:
 | Step | Ableton tools above | Chatmu Sessions |
 |---|---|---|

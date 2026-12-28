@@ -14,7 +14,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "House, deep/tech house, techno, melodic techno: 4/4 grids, offbeat bass, pump, DJ-friendly arrangement"
-version: "1.0"
+version: "1.1"
 tags: [studio, ableton, genre, house, deep-house, tech-house, techno, melodic-techno, trance, club, sessions, web]
 requiresTools:
   - local_sound_status
@@ -223,6 +223,8 @@ open hat on the &, shaker swung 56% · offbeat bass A1/A2/G2 · warm keys stab o
 sidechained (inf:1, 0.5 ms, 180 ms, ~6 dB) · DJ intro 32 bars. Next: breakdown with vocal chop?`
 
 ## In Chatmu Sessions (web)
+**The beat first, in one call:** `sessions_make_beat` with `style: "house"` (or `"techno"`) writes the drums and 808 with distinct
+sections, percussion, variations and fills; then add chords and melody. Never leave a flat 4-bar loop.
 On the web (Co-Producer in the browser) there is no Ableton: the song lives in **Chatmu Sessions**. Keep every musical decision above (BPM, grid, harmony, bass, sounds, arrangement, mix targets) and swap the tools:
 | Step | Ableton tools above | Chatmu Sessions |
 |---|---|---|

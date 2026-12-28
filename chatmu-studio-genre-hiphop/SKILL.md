@@ -13,7 +13,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Boom bap, lo-fi and modern hip hop: backbeat with Dilla swing, ghost notes, 7th-chord loop, round bass"
-version: "1.0"
+version: "1.1"
 tags: [studio, ableton, genre, hip-hop, boom-bap, lofi, lo-fi, dilla, breakbeat, jazz, sessions, web]
 requiresTools:
   - local_sound_status
@@ -213,6 +213,8 @@ bass on the kicks · crackle at -27 dB. Tracks: Drums, Bass, Keys, Texture. Next
 arrange 16-bar verses?`
 
 ## In Chatmu Sessions (web)
+**The beat first, in one call:** `sessions_make_beat` with `style: "hiphop"` (or `"lofi"`) writes the drums and 808 with distinct
+sections, percussion, variations and fills; then add chords and melody. Never leave a flat 4-bar loop.
 On the web (Co-Producer in the browser) there is no Ableton: the song lives in **Chatmu Sessions**. Keep every musical decision above (BPM, grid, harmony, bass, sounds, arrangement, mix targets) and swap the tools:
 | Step | Ableton tools above | Chatmu Sessions |
 |---|---|---|
