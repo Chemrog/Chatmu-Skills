@@ -31,7 +31,7 @@ Los datos llegan en `window.CHATMU` antes de tu código:
 
 ```js
 const { tables } = window.CHATMU;            // { nombre_tabla: { columns, rows, total } }
-const rows = tables.ghost_pedidos?.rows ?? []; // cada fila: { id, columna: valor }
+const rows = tables.ghost_pedidos?.rows ?? []; // cada fila: { id, columna: valor }; la primera es la MÁS RECIENTE
 ```
 
 - Un solo archivo: CSS y JavaScript dentro. No hay internet: ni librerías, ni fuentes, ni imágenes externas.
