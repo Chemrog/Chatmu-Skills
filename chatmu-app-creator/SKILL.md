@@ -49,6 +49,7 @@ Un resumen corto: pantallas (cada una con sus columnas), qué llena y qué ve el
 ## Paso 4. Comprueba y entrega
 
 - `app_list` y `table_query` para confirmar que quedó.
+- Si hay rutina que escribe en tablas, avisa: «ábrela y pulsa **Aprobar** una vez; sin eso cada envío queda como fallido».
 - Di cómo abrirla (menú de la izquierda), y si hay página: «abre Página para clientes, pulsa Encender y copia el enlace».
 - Ofrece datos de ejemplo claramente marcados como prueba.
 
