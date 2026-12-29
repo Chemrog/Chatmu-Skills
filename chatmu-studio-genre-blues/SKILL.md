@@ -11,7 +11,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Blues: 12-bar, minor and 8-bar forms, triplet shuffle and slow 12/8, dominant 7ths, AAB, call & response, turnarounds"
-version: "1.0"
+version: "1.1"
 tags: [studio, genre, blues, shuffle, 12-bar, boogie, slow-blues, guitar, harmonica, sessions, web]
 requiresTools:
   - sessions_create
@@ -29,7 +29,7 @@ Blues is **a conversation over a fixed form**: the voice says two bars, an instr
 phrasing, the bends and the space do. All three chords are dominant 7ths, and the ♭3 rubbing against the major 3 *is* the sound.
 
 Works in Chatmu Sessions (web) and in any connected DAW. Related: `chatmu-studio-compose-core`,
-`chatmu-studio-humanize`, `chatmu-studio-arrangement`, `chatmu-mix-by-genre`, `chatmu-studio-humanize`, `chatmu-studio-genre-jazz`.
+`chatmu-studio-humanize`, `chatmu-studio-arrangement`, `chatmu-mix-by-genre`, `chatmu-studio-genre-jazz`.
 
 ## 1. Brief (ask only what is missing; propose defaults)
 | Decision | Options | Default |
@@ -156,6 +156,7 @@ Degrees count from the tonic of the key, not from the chord.
 - Quantizing a shuffle to straight 8ths.
 - maj7 chords (it becomes pop or jazz).
 - Solos with no rests; answers on top of the voice.
+- A lead in straight 8ths over a shuffle, or a lead that copies the walking bass.
 - Metal-style gain; a form that loses its 12 bars.
 
 ## Workflow
@@ -163,10 +164,33 @@ Degrees count from the tonic of the key, not from the chord.
 2. **If you have the tools `genre_guide` and `genre_pattern`**, call `genre_guide` `{ genre: "blues" }` and render each part
    with `genre_pattern`, passing `target` = the DAW you write to. Copy those notes exactly; don't retype the times.
    Without them, use the grids of this skill.
-3. Write in this order: drums → bass → chords → hook → fills. Load every sound before writing its notes.
+3. Write in this order: drums → bass → chords → hook (only for a song, see below) → fills. Load every sound before writing its notes.
 4. In a DAW, follow the tool names of that DAW's compose skill. Convert beats to seconds (beats × 60 ÷ BPM) only if its note tool asks for seconds.
 5. Turn the loop into sections (section 9): each one adds, removes or changes something, with a fill every 4 or 8 bars.
-6. Rough levels, listen, fix, then report the real values.
+6. Rough levels, listen, fix, run the check below, then report the real values.
+
+## Style request or song request
+- **A style** ("make me a blues shuffle"): write only drums, bass and chords. At the end, ask if they want a melody.
+- **A song** ("make me a blues song"): it can carry melody from the start. If you leave it out, ask at the end.
+
+## Acoustic instruments (say it once per song)
+Look first at the instruments and libraries the user already has (Kontakt or others) and use the best one for guitar, piano and harmonica.
+- They have a good library: say which one you used, or suggest it for the organic parts.
+- They don't: say that this is a guide for the song, and suggest an acoustic library or recording the real guitar, piano and harmonica.
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
 
 ## In Chatmu Sessions (web)
 - **Song:** `sessions_create` with `bpm`, `key`, `bars`, `genre: "lofi"` (it only sets the loudness target) and `swing: 0.5`.
@@ -181,5 +205,5 @@ Degrees count from the tonic of the key, not from the chord.
 - **Deliver:** `sessions_render`, read the real LUFS and peaks, then `sessions_open_song`.
 
 ## Tell the user (short)
-`Shuffle · 110 BPM · A · 12-bar quick change with 7ths · Chicago shuffle, walking bass, boogie guitar, lead guitar answering
-every two sung bars, chromatic turnaround. Next: AAB lyrics, or a slow 12/8 version at 60?`
+`Shuffle · 110 BPM · A · 12-bar quick change with 7ths · Chicago shuffle, walking bass, boogie guitar,
+chromatic turnaround. Playing now. Do you want a lead guitar answering the voice, or AAB lyrics?`

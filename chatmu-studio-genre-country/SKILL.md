@@ -12,7 +12,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Country: two-step, train beat, shuffle, waltz and country-pop, root–5th bass, twang guitars that answer the voice"
-version: "1.0"
+version: "1.1"
 tags: [studio, genre, country, bluegrass, honky-tonk, country-pop, americana, sessions, web]
 requiresTools:
   - sessions_create
@@ -181,7 +181,26 @@ Degrees count from the tonic of the key, not from the chord.
 3. Write in this order: drums → bass → chords → hook → fills. Load every sound before writing its notes.
 4. In a DAW, follow the tool names of that DAW's compose skill. Convert beats to seconds (beats × 60 ÷ BPM) only if its note tool asks for seconds.
 5. Turn the loop into sections (section 9): each one adds, removes or changes something, with a fill every 4 or 8 bars.
-6. Rough levels, listen, fix, then report the real values.
+6. Rough levels, listen, fix, run the check below, then report the real values.
+
+## Acoustic instruments (say it once per song)
+Look first at the instruments and libraries the user already has (Kontakt or others) and use the best one for acoustic guitar, banjo and fiddle.
+- They have a good library: say which one you used, or suggest it for the organic parts.
+- They don't: say that this is a guide for the song, and suggest an acoustic library or recording the real acoustic guitar, banjo and fiddle.
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
 
 ## In Chatmu Sessions (web)
 - **Song:** `sessions_create` with `bpm`, `key`, `bars`, `genre: "rock"` (it only sets the loudness target) and `swing: 0.5`.
