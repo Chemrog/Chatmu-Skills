@@ -6,7 +6,7 @@ description: >
   each groove on the right timeline (son clave 2-3 / 3-2, cumbia güiro and
   off-beat, bachata bongo and güira, merengue tambora), writes the montuno or
   guitar pattern, the tumbao or anticipated bass, the coro-pregón form and the
-  horn mambos. Trigger phrases: "salsa", "cumbia", "bachata", "merengue",
+  horn mambos. Trigger phrases: "baile funk", "salsa", "cumbia", "bachata", "merengue",
   "tropical", "son cubano", "montuno", "tumbao", "clave", "güira", "güiro",
   "salsa romántica", "cumbia sonidera", "cumbia villera", "música tropical",
   "hazme una salsa", "ritmo de cumbia", "bachata romántica", "merengue típico".
@@ -14,7 +14,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Salsa, cumbia, bachata, merengue on the right timeline: clave, montuno, tumbao, güira, tambora"
-version: "1.0"
+version: "1.1"
 tags: [studio, ableton, genre, latin, tropical, salsa, cumbia, bachata, merengue, clave, sessions, web]
 requiresTools:
   - local_sound_status
@@ -184,6 +184,32 @@ Name scenes with `local_ableton_scene_name`.
 - Quantized, flat-velocity percussion; congas without open-tone accents.
 - Pads and long reverbs filling the space the percussion needs.
 
+## Styles inside the genre
+Reggaetón and Dominican dembow: `chatmu-studio-genre-reggaeton`. Corridos, banda, norteño, mariachi: `chatmu-studio-genre-regional-mx`.
+| Style | BPM | What defines it |
+|---|---|---|
+| Bossa nova | 110–140 | maj7, m7, 9 and 13, ii–V–I, nylon guitar with thumb on 1 and 3 (see `chatmu-studio-genre-jazz`) |
+| Latin pop / ballad | 70–120 | I–V–vi–IV or i–♭VII–♭VI–V, nylon guitar, strings, light percussion, final key change |
+| Baile funk | 130 (carioca) / 150+ | almost no harmony, cut vocal samples, saturated 808, syncopated kick and snare |
+| Salsa | 160–220 | i–V7, I–IV–V or ii–V montunos over a clave that never flips |
+| Cumbia | 85–110 | I–V7 or I–IV–V7, güiro long-short-short, bass on 1 and 3 |
+
+## More grooves
+Positions in beats from the start of the bar (0 = first beat, 0.25 = one 16th).
+- **Bossa nova** (130 BPM, 2 bars, second bar from 4): cross-stick 0, 1.5, 3, 5, 6.5 · soft kick 0, 1.5, 2, 3.5 of each bar · hat or
+  brushes in 8ths. Straight, never swung.
+- **Bachata sections**: *derecho* in the verse; *majao* after the first chorus, looser, güira on the 4 beats; *mambo* as the climax,
+  with cowbell and the requinto in front.
+
+## Exact notes with the genre engine
+If you have the tools `genre_guide` and `genre_pattern`, call `genre_guide` `{ genre: "latin" }` and render the parts with
+`genre_pattern`, passing `target` = the DAW you write to. Copy the notes as they come; don't retype the times. Without them, use the
+grids of this skill.
+
+## Style request or song request
+- **A style** ("make me a bossa"): write only drums, bass and chords. At the end, ask if they want a melody.
+- **A song** ("make me a bossa song"): it can carry melody from the start. If you leave it out, ask at the end.
+
 ## Workflow with the tools
 1. `local_ableton_snapshot`; `local_ableton_set_tempo`.
 2. Tracks (`local_ableton_edit_track` `create_midi`): Clave/Timeline, Perc, Bass, Piano/Guitar,
@@ -193,6 +219,21 @@ Name scenes with `local_ableton_scene_name`.
    `local_ableton_write_notes`).
 5. Hook/coro and horns; verify chords with `local_harmony_map`.
 6. Balance with `local_ears_track_levels`; humanize (`chatmu-studio-humanize`).
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
+- In salsa and cumbia the montuno, the güiro and the clave are constant on purpose: vary the mambo, the coro and the fills instead.
 
 ## Hard rules
 - Name the genre, BPM, key and (salsa/son) clave direction.

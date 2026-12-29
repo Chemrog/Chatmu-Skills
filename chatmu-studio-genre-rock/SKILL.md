@@ -5,7 +5,7 @@ description: >
   power chords or open strings, double-tracked guitars hard L/R, humanized
   live-feel drums with ghost notes and real fills, a bass that locks to the
   kick and a mix that is loud by density, not by limiting. Covers classic
-  rock, alt/indie, pop-punk and hard rock. Trigger phrases: "rock song",
+  rock, alt/indie, pop-punk and hard rock. Trigger phrases: "psychedelic rock", "grunge", "rock psicodélico", "rock song",
   "guitar riff", "power chords", "indie rock", "alt rock", "pop punk",
   "hard rock", "classic rock", "live drums", "canción de rock", "hazme un
   rock", "riff de guitarra", "rock alternativo", "pop punk", "rock pesado",
@@ -14,7 +14,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Rock, riff first: power chords, double-tracked guitars L/R, humanized live drums; classic, indie, pop-punk, hard"
-version: "1.0"
+version: "1.1"
 tags: [studio, ableton, genre, rock, indie, alt-rock, pop-punk, hard-rock, guitar, riff, sessions, web]
 requiresTools:
   - local_sound_status
@@ -185,6 +185,35 @@ Name scenes with `local_ableton_scene_name`.
 - No dynamics between verse and chorus; endless wall from bar 1.
 - Synth/808 sounds in a "rock" track without asking.
 
+## Styles inside the genre
+| Style | BPM | What defines it |
+|---|---|---|
+| 50s rock and roll | 140–180 | 12-bar I–IV–V with 7ths, shuffle or straight 8ths, slapback guitar, boogie piano |
+| Classic rock | 100–140 | I–♭VII–IV, pentatonic riffs, Hammond |
+| Hard rock | 110–150 | power chords and riffs, pushed 8ths, high gain, long solos |
+| Blues rock | 70–130 | 12-bar, 7♯9, shuffle, fuzz, slide (see `chatmu-studio-genre-blues`) |
+| Psychedelic | 70–130 | Dorian or Mixolydian drones, ♭VII–IV, hypnotic groove, fuzz, phaser, tape reverse, long reverb |
+| Progressive | 60–180 | odd meters (7/8, 5/4), modes, tempo changes, 12-string, Mellotron |
+| Glam | 110–140 | stomping kick and tom quarters with claps, stadium choruses |
+| Southern | 90–140 | Mixolydian I–♭VII–IV, guitars harmonized in 3rds, slide, honky-tonk piano |
+| Arena / AOR | 100–140 | I–V–vi–IV, ♭VI–♭VII–I, gated snare, synths, huge choruses |
+| Grunge / post-grunge | 80–140 | low tuning, i–♭III–♭VI, quiet verse and loud chorus, heavy half-time |
+| Stoner | 60–120 | very low pentatonic riffs, slow hypnotic groove, extreme fuzz |
+| Garage | 120–170 | 3 chords, raw takes, cheap fuzz, combo organ |
+| Surf | 140–180 | i–♭VII–♭VI–V, tremolo picking, spring reverb, tom beats |
+
+## More grooves
+Positions in beats from the start of the bar (0 = first beat, 0.25 = one 16th).
+- **Driving** (132 BPM): kick 0, 0.5, 1.5, 2, 2.5, 3.5 · snare 1, 3 · hat 8ths · crash on beat 1 every 4 or 8 bars.
+- **Shuffle** (100 BPM): kick 0, 2 · snare 1, 3 · hat on each beat and its last triplet (0, 0.667, 1, 1.667…).
+- **Tom fill, last bar**: snare 0, 0.5, 1, 1.5 · high tom 2, 2.25 · floor tom 2.5, 2.75, 3, 3.25 → crash and kick on the next beat 1.
+- Punk, metal, indie and blues have their own skills: use them when the request is only that.
+
+## Exact notes with the genre engine
+If you have the tools `genre_guide` and `genre_pattern`, call `genre_guide` `{ genre: "rock" }` and render the parts with
+`genre_pattern`, passing `target` = the DAW you write to. Copy the notes as they come; don't retype the times. Without them, use the
+grids of this skill.
+
 ## Workflow with the tools
 1. `local_ableton_snapshot`; `local_ableton_set_tempo`.
 2. Tracks (`local_ableton_edit_track` `create_midi`): Drums, Bass, Gtr L, Gtr R, Lead Gtr,
@@ -196,6 +225,20 @@ Name scenes with `local_ableton_scene_name`.
 5. Sections + scenes; verify harmony (`local_harmony_map`) and levels
    (`local_ears_track_levels`).
 6. Suggest recording real guitar/bass if the user plays (`chatmu-studio-record`).
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
 
 ## Hard rules
 - Riff before chords. Power chords (root-5-8) under distortion.

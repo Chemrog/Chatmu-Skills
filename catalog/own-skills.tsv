@@ -110,6 +110,7 @@ chatmu-legal-split-sheet-reglas	Split sheet	Split sheet	legal	pie-chart
 chatmu-studio-drop-buildup	Subida y drop	Build up and drop	studio	trending-up
 chatmu-studio-drums-by-genre	Baterías por género	Drums by genre	studio	layout-grid
 chatmu-studio-genre-templates	Plantillas por género	Genre templates	studio	layout-template
+chatmu-studio-genre-techno	Techno	Techno	studio	audio-waveform
 chatmu-studio-harmony-voicing	Progresiones y voicings	Progressions and voicings	studio	align-vertical-space-around
 chatmu-studio-song-structure	Estructura de la canción	Song structure	studio	rows-3
 chatmu-studio-synth	Controlar el sintetizador (anterior)	Synth control (legacy)	studio	sliders

@@ -13,7 +13,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Boom bap, lo-fi and modern hip hop: backbeat with Dilla swing, ghost notes, 7th-chord loop, round bass"
-version: "1.1"
+version: "1.2"
 tags: [studio, ableton, genre, hip-hop, boom-bap, lofi, lo-fi, dilla, breakbeat, jazz, sessions, web]
 requiresTools:
   - local_sound_status
@@ -187,6 +187,31 @@ presets): use a Live Drum Rack / kit or samples; a Chatmu Sound 808 can sit unde
 - Too many elements in the verse; melody over every rap bar.
 - Lo-fi so muffled the kick disappears; crackle louder than the hats.
 
+## Styles inside the genre
+| Style | BPM | What defines it |
+|---|---|---|
+| Jazz rap | 85–100 | upright bass, ii–V loops, relaxed boom bap, muted trumpet or vibes |
+| G-funk / West Coast | 90–100 | Dorian m7 and m9, slow funk groove with claps, high portamento sine lead, synth bass |
+| Crunk / Southern | 70–80 | one chord, huge 808, shouted call and response |
+| Cloud rap | 60–80 | airy maj7 and add9 pads, vocal samples in long reverb, sparse trap drums |
+| Phonk | 120–150 (Memphis 60–80) | phrygian, tuned 808 cowbell plays the melody, distorted kick, slowed vocal samples |
+| Rage | 150–170 | trance-like supersaw lead, very distorted 808, 1–4 chords |
+| Plugg / pluggnb | 140–160, half-time | sweet maj7 and m9, few 808 notes, minimal hats, soft digital flutes |
+| Drill | 140–145 | phrygian or harmonic minor, 3-3-2 hats, displaced snare, sliding 808 (more in `chatmu-studio-genre-dark-trap`) |
+| Grime | 138–142 | square waves, one chord, broken straight 8ths, no swing |
+| Emo rap | 70–90 | sad guitar loop, i–♭VI–♭III–♭VII, slow trap drums, sung voice |
+
+## More grooves
+Positions in beats from the start of the bar (0 = first beat, 0.25 = one 16th).
+- **UK / NY drill** (142 BPM, 2 bars, second bar from 4): kick 0, 4.5 · snare 2, 3.75, 6 · hat in 3-3-2: 0, 0.75, 1.5, 2, 2.75, 3.5,
+  4, 4.75, 5.5, 6, 6.75, 7.25, 7.5 · 808 slides of 1–2 beats.
+- **Trap** (140 BPM, 2 bars): kick and 808 0, 2.5, 4, 4.75, 6.5 · snare 2, 6 · hat 8ths, a 32nd roll at 5.25 and a triplet run on the last beat.
+
+## Exact notes with the genre engine
+If you have the tools `genre_guide` and `genre_pattern`, call `genre_guide` `{ genre: "hiphop" }` and render the parts with
+`genre_pattern`, passing `target` = the DAW you write to. Copy the notes as they come; don't retype the times. Without them, use the
+grids of this skill.
+
 ## Workflow with the tools
 1. `local_ableton_snapshot`; `local_ableton_set_tempo` (90 boom bap / 82 lo-fi).
 2. Tracks (`local_ableton_edit_track` `create_midi`): Drums, Bass, Keys, Texture, (Counter);
@@ -197,6 +222,20 @@ presets): use a Live Drum Rack / kit or samples; a Chatmu Sound 808 can sit unde
    `local_harmony_map`; fire with the drums.
 5. Bass locked to the kick; texture track; counter line only for the hook.
 6. Rough levels with `local_ableton_mixer`; `local_ears_track_levels`; name scenes; propose next step.
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
 
 ## Hard rules
 - Backbeat: snare on 2 & 4 (steps 5, 13).

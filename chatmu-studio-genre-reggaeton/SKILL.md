@@ -5,7 +5,7 @@ description: >
   tresillo feel) at 88–100 BPM, minor-key i–♭VI–♭III–♭VII loops and variants,
   tresillo 808/sub bass, plucked or piano chords, Latin-urban vocal pockets,
   and the three flavours — perreo, romántico/pop and moombahton-leaning.
-  Trigger phrases: "reggaeton beat", "make a reggaeton", "dembow", "perreo",
+  Trigger phrases: "dembow dominicano", "reggaeton beat", "make a reggaeton", "dembow", "perreo",
   "Latin urban", "romantic reggaeton", "moombahton", "hazme un reggaetón",
   "beat de reggaetón", "dembow", "perreo duro", "reggaetón romántico",
   "música urbana", "algo tipo Bad Bunny", "ritmo de reggaetón".
@@ -13,7 +13,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Reggaetón: straight dembow, i–♭VI–♭III–♭VII loops, tresillo bass, perreo / romántico / moombahton flavours"
-version: "1.1"
+version: "1.2"
 tags: [studio, ableton, genre, reggaeton, dembow, perreo, latin, urbano, moombahton, sessions, web]
 requiresTools:
   - local_sound_status
@@ -193,6 +193,24 @@ presets): use a Live Drum Rack / kit or samples; a Chatmu Sound 808 can sit unde
 - A riff that plays over every vocal line.
 - Over-long reverb on the dembow; a kick with a long boomy tail fighting the bass every beat.
 
+## Styles inside the genre
+| Style | BPM | What defines it |
+|---|---|---|
+| Classic (2000s) | 90–100 | i–♭VI–♭III–♭VII, raw dembow, timbales, orchestral synths, gang vocals |
+| Modern / urban pop | 85–105 | minor with m7 and maj7, soft spaced dembow, plucks, nylon guitar, clean 808 |
+| Dominican dembow | 115–130 | 1–2 chords or none, frantic and repetitive, chopped samples, raw kick and snare |
+| Latin trap | 130–150, half-time | harmonic minor or phrygian, trap hats, gliding 808 (see `chatmu-studio-genre-dark-trap`) |
+
+## More grooves
+Positions in beats from the start of the bar (0 = first beat, 0.25 = one 16th).
+- **Dominican dembow** (125 BPM): kick 0, 1, 2, 3 · snare 0.75, 1.5, 2.75, 3.5, 3.75 · perc on 0, 0.5, 0.75 of each beat · hat on the &.
+- **Latin trap** (140 BPM): kick and 808 0, 2.5 · snare 2 · hat 8ths plus 1.25 and a roll at 3.25.
+
+## Exact notes with the genre engine
+If you have the tools `genre_guide` and `genre_pattern`, call `genre_guide` `{ genre: "latin" }` and render the parts with
+`genre_pattern`, passing `target` = the DAW you write to. Copy the notes as they come; don't retype the times. Without them, use the
+grids of this skill.
+
 ## Workflow with the tools
 1. `local_ableton_snapshot`; `local_ableton_set_tempo` (94 default).
 2. Tracks (`local_ableton_edit_track` `create_midi`): Dembow, Perc, Bass, Chords, Riff;
@@ -203,6 +221,21 @@ presets): use a Live Drum Rack / kit or samples; a Chatmu Sound 808 can sit unde
 5. Chords from `progression` `reggaeton`, rhythm following the dembow; check with `local_harmony_map`.
 6. Riff last, leaving vocal space. Fire after each layer so the user can stop you.
 7. Rough levels with `local_ableton_mixer`; `local_ears_track_levels` for masking; name scenes.
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
+- The dembow itself stays constant: the change every 4 bars goes in the timbal layer, the bass and the melody.
 
 ## Hard rules
 - Kick and snare on the straight grid (swing only hats/shaker); snare at 0.75, 1.5, 2.75, 3.5; kick on every beat.

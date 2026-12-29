@@ -6904,6 +6904,19 @@
     "es": "Rock"
    }
   },
+  "chatmu-studio-genre-techno": {
+   "description": {
+    "en": "Techno: rumble, acid, dub, melodic and hard techno for the club",
+    "es": "Techno: rumble, ácido, dub, melódico y hard techno para pista"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-techno.svg",
+   "priority": 500,
+   "title": {
+    "en": "Techno",
+    "es": "Techno"
+   }
+  },
   "chatmu-studio-genre-templates": {
    "description": {
     "en": "Starter templates by genre",

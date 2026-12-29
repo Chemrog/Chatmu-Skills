@@ -5,7 +5,7 @@ description: >
   extended chords (maj7, m9, 11, 13) in drop-2 voicings, ii–V and IV–iii–vi
   motion, a laid-back swung 16th groove behind the beat, sparse drums with
   rimshots and snaps, a sub or finger bass with slides, and a melismatic,
-  pentatonic topline with space around it. Trigger phrases: "R&B", "rnb",
+  pentatonic topline with space around it. Trigger phrases: "motown", "new jack swing", "R&B", "rnb",
   "neo soul", "slow jam", "soulful beat", "smooth R&B", "alt R&B",
   "Rhodes chords", "beat de R&B", "hazme un R&B", "neo soul", "algo
   sensual", "rola lenta", "acordes jazzeros", "beat suave".
@@ -13,7 +13,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Contemporary R&B / neo-soul: 7ths-9ths in drop-2, laid-back swing, sparse drums, melismatic topline"
-version: "1.0"
+version: "1.1"
 tags: [studio, ableton, genre, rnb, neo-soul, slow-jam, alt-rnb, rhodes, swing, sessions, web]
 requiresTools:
   - local_sound_status
@@ -177,6 +177,36 @@ Name scenes with `local_ableton_scene_name`.
 - Too many layers: R&B is 4–6 parts playing at once, max.
 - Bright, compressed EDM-style mix; harsh hats.
 
+## Styles inside the genre
+| Style | BPM | What defines it |
+|---|---|---|
+| Classic soul / Motown | 100–130 | I–vi–IV–V and ii–V, melodic bass, tambourine, strings and horns, key change up |
+| Southern soul | 70–110 | gospel and blues I–IV with dominants, raw backbeat, Hammond, horn section; 6/8 in ballads |
+| Philly soul | 100–120 | maj7 and ii–V, lush strings, soft four-on-the-floor that announces disco |
+| Doo-wop | 60–80, 12/8 | I–vi–IV–V, piano triplets, 4–5 voices |
+| Quiet storm / slow jam | 60–80 | Imaj7–IVmaj7, Rhodes, sax, whispered voice |
+| New jack swing | 100–115 | minor vamps, hard swung hip-hop drums, gated snare, synth stabs |
+| 90s–2000s R&B | 70–100 | IVmaj7–iii7–vi7, dense backing vocals, syncopated programmed drums, nylon guitar |
+| Alternative R&B | 60–140 | ambiguous pads (maj7♯11, sus), half-time, processed voice, lots of space |
+| Trap soul | 120–150, half-time | 2–4 chord minor loops with 7ths, soft trap drums, 808 |
+| Gospel | 70–130, shout 150+ | passing diminished chords, walk-ups, half-step key changes, Hammond, choir |
+| Afro-R&B | 90–110 | 2-chord maj7 and m9 loops, shaker and log drum, highlife guitar |
+
+## More grooves
+Positions in beats from the start of the bar (0 = first beat, 0.25 = one 16th).
+- **Motown** (120 BPM): kick 0, 1, 2, 3 · snare with tambourine on all four beats · tambourine 8ths · hat on the &.
+- **New jack swing** (108 BPM, 16th swing 66%): kick 0, 0.75, 1.5, 2.5, 3.25 · snare 1, 3 very strong · hat 0, 0.5, 0.75 of each beat.
+- **Slow jam 12/8** (64 BPM): kick 0, 2.333 · snare 1, 3 · hat and piano on every triplet 8th (0, 0.333, 0.667, 1…).
+
+## Exact notes with the genre engine
+If you have the tools `genre_guide` and `genre_pattern`, call `genre_guide` `{ genre: "rnb-soul" }` and render the parts with
+`genre_pattern`, passing `target` = the DAW you write to. Copy the notes as they come; don't retype the times. Without them, use the
+grids of this skill.
+
+## Style request or song request
+- **A style** ("make me a neo-soul groove"): write only drums, bass and chords. At the end, ask if they want a melody.
+- **A song** ("make me an R&B song"): it can carry melody from the start. If you leave it out, ask at the end.
+
 ## Workflow with the tools
 1. `local_ableton_snapshot`; `local_ableton_set_tempo`.
 2. Tracks (`local_ableton_edit_track` `create_midi`): Keys, Drums, Bass, Pad, Topline,
@@ -187,6 +217,20 @@ Name scenes with `local_ableton_scene_name`.
 5. Topline with targeted extensions and one melisma per phrase; check with
    `local_harmony_map`; levels with `local_ears_track_levels`.
 6. Tell the user and propose next (vocal stacks, arrangement, mix).
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
 
 ## Hard rules
 - Every chord gets a 7th (or 6/9); voice-led drop-2 or rootless voicings in MIDI 52–74.

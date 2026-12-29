@@ -5,16 +5,17 @@ description: >
   deep house, tech house, techno, melodic techno (and trance as a neighbour):
   right BPM, kick / clap / hat grid, offbeat bass, stabs or one-chord vamps,
   sidechain pump values, DJ-friendly 8/16/32-bar arrangement, subtle builds
-  and drops, and club mix targets. Trigger phrases: "house", "deep house",
-  "tech house", "techno", "melodic techno", "trance", "four on the floor",
-  "club track", "club beat", "rave", "hazme un house", "beat de techno",
+  and drops, and club mix targets. For a techno track use
+  chatmu-studio-genre-techno; for trance, chatmu-studio-genre-trance. Trigger phrases: "afro house", "acid house", "house", "deep house",
+  "tech house", "house and techno", "four on the floor",
+  "club track", "club beat", "rave", "hazme un house",
   "algo para la pista", "tech house para DJ", "música de club", "cuatro por
-  cuatro", "techno melódico", "deep house relajado".
+  cuatro", "deep house relajado".
 compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "House, deep/tech house, techno, melodic techno: 4/4 grids, offbeat bass, pump, DJ-friendly arrangement"
-version: "1.1"
+version: "1.2"
 tags: [studio, ableton, genre, house, deep-house, tech-house, techno, melodic-techno, trance, club, sessions, web]
 requiresTools:
   - local_sound_status
@@ -200,6 +201,33 @@ Seconds per bar = 240 / BPM (124 → 1.94 s; 6 min ≈ 186 bars).
 - Every element playing every 16th; no build/drop contrast; build louder than the drop.
 - 8 bars copied 24 times with zero variation — the machine-loop tell.
 
+## Styles inside the genre
+Techno in depth (rumble, hard, dub, acid, electro) has its own skill: `chatmu-studio-genre-techno`. Trance: `chatmu-studio-genre-trance`.
+Amapiano: `chatmu-studio-genre-afrobeats-amapiano`.
+| Style | BPM | What defines it |
+|---|---|---|
+| Chicago house | 118–126 | raw 808/909, 2-chord m7 stabs, piano, diva vocal samples |
+| Garage / NY house | 120–126 | gospel 7ths and 9ths, organ, piano, Latin percussion, strong vocals |
+| Acid house | 120–130 | one chord; the 303 line with accent, slide and resonance is the harmony |
+| Piano / Italo house | 120–128 | major triads, I–V–vi–IV, syncopated piano, organ bass |
+| French / filter house | 120–128 | disco loops, low-pass sweeps, heavy pumping |
+| Progressive house | 122–128 | i–♭VI–♭III–♭VII with sus2 and add9, long builds, evolving pads |
+| Afro house | 118–124 | Dorian or minor pads, 3-against-4 percussion, toms, chants |
+| Bass / future house | 124–128 | one chord, growl or metallic "donk" bass riffs, chopped vocals |
+| Big room / electro house | 126–130 | i–♭VI–♭III–♭VII breakdown, one-note drop, huge kick |
+| Organic house | 110–122 | modal, acoustic instruments, soft percussion |
+| Disco house | 115–124 | m7 and maj7, octave bass, scratch guitar, strings |
+
+## More grooves
+Positions in beats from the start of the bar (0 = first beat, 0.25 = one 16th).
+- **Afro house** (122 BPM): kick 0, 1, 2, 3 · clap 1, 3 · conga 0, 0.75, 1.5, 2.25, 3, 3.5 · tom 0.75, 2.5, 3.5 · shaker 0, 0.5, 0.75 of each beat.
+- **Tech house tops** (126 BPM, swing 54–56%): hat on 0.25 and 0.75 of each beat · open hat on the & · perc 0.5, 1.25, 2, 2.75 · ride 8ths.
+
+## Exact notes with the genre engine
+If you have the tools `genre_guide` and `genre_pattern`, call `genre_guide` `{ genre: "house" }` and render the parts with
+`genre_pattern`, passing `target` = the DAW you write to. Copy the notes as they come; don't retype the times. Without them, use the
+grids of this skill.
+
 ## Workflow with the tools
 1. `local_ableton_snapshot`; `local_ableton_set_tempo` from §1.
 2. Tracks (`local_ableton_edit_track` `create_midi`): Drums, Bass, Chords/Stab, Lead/Arp, Perc.
@@ -208,6 +236,21 @@ Seconds per bar = 240 / BPM (124 → 1.94 s; 6 min ≈ 186 bars).
    and stabs (`local_music_theory` `action: humanize`), kick untouched.
 4. Sidechain pads/bass to the kick (§7) and verify by listening.
 5. Arrange in 8/16/32-bar scenes (§8), then `local_ears_track_levels` + `local_ears_listen`.
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
+- Club loops repeat on purpose: the change every 4 bars is one note, a filter move or a percussion hit, not a new riff.
 
 ## Hard rules
 - One style at a time; BPM inside its range; kick on 1 5 9 13 on the grid.

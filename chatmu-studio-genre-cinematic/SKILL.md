@@ -6,7 +6,7 @@ description: >
   Orchestrates by section with correct registers and doublings (strings,
   brass, woodwinds, percussion), builds ostinatos, pedal points and modal
   progressions, writes the trailer three-act build with hits, risers and
-  braams, and mixes with depth. Trigger phrases: "cinematic", "orchestral",
+  braams, and mixes with depth. Trigger phrases: "neoclassical", "baroque", "cinematic", "orchestral",
   "epic", "trailer music", "film score", "soundtrack", "tension", "suspense",
   "underscore", "Hans Zimmer style", "música épica", "orquestal", "banda
   sonora", "música de película", "tráiler", "tensión", "música de suspenso".
@@ -14,7 +14,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Orchestral, epic/trailer, tension underscore: registers, doublings, ostinatos, three-act build"
-version: "1.0"
+version: "1.1"
 tags: [studio, ableton, genre, cinematic, orchestral, trailer, epic, score, orchestration, sessions, web]
 requiresTools:
   - local_sound_status
@@ -186,6 +186,31 @@ coda 4. Name scenes with `local_ableton_scene_name`.
 - Loops with no arc; no silence before the climax.
 - Synth-string presets exposed in a solo line with no humanized velocity.
 
+## Styles inside the genre
+| Style | BPM | What defines it |
+|---|---|---|
+| Baroque | 60–140 | circle of fifths, continuo, counterpoint, constant motor; harpsichord, strings, organ |
+| Classical | 60–160 | clear cadences, Alberti bass, balanced 4 + 4 phrases |
+| Romantic | 40–180, rubato | chromatic mediants, dim7, far modulations, large orchestra |
+| Impressionist | 50–120 | parallel 9ths and 11ths, whole-tone and pentatonic, harp, flute |
+| Minimalist | 60–160 | slow diatonic changes, repeated cells that add or drop one note |
+| Neoclassical piano | 55–100 | vi–IV–I–V or i–♭VI–♭III–♭VII with add9, felt piano, soft strings |
+| Classic film score | variable | leitmotif, Lydian, chromatic mediants, full orchestra |
+| Trailer / hybrid | 110–140 | i–♭VI–♭III–♭VII over a pedal, ostinatos, taikos, braams, three acts |
+| Game music | variable | loops that can add or drop layers, modal or IVmaj7–V7–iii7–vi7 |
+| Choral | 40–100 | modal, suspensions, slow or free time |
+
+## More grooves
+Positions in beats from the start of the bar (0 = first beat, 0.25 = one 16th).
+- **Hybrid taikos** (128 BPM): taiko 0, 0.75, 1.5, 2, 2.75, 3.5 · toms 1, 3, 3.5, 3.75 · small percussion 8ths · full hit on 0 of each phrase.
+- **March** (112 BPM): snare 0, 0.5, 0.75, 1, 2, 2.5, 2.75, 3 · bass drum 0, 2 · cymbals 1, 3.
+- **Trailer build** (120 BPM, 2 bars, second bar from 4): taiko quarters in bar 1, 8ths on 4–5.5, 16ths from 6 · braam on 0 and 4.
+
+## Exact notes with the genre engine
+If you have the tools `genre_guide` and `genre_pattern`, call `genre_guide` `{ genre: "classical-cinematic" }` and render the parts with
+`genre_pattern`, passing `target` = the DAW you write to. Copy the notes as they come; don't retype the times. Without them, use the
+grids of this skill.
+
 ## Workflow with the tools
 1. `local_ableton_snapshot`; `local_ableton_set_tempo` (and hit-point maths).
 2. Tracks (`local_ableton_edit_track` `create_midi`): Low Strings, High Strings, Brass,
@@ -194,6 +219,21 @@ coda 4. Name scenes with `local_ableton_scene_name`.
 4. Ostinato → percussion → theme → counter-line, writing with `local_ableton_create_clip` and
    `local_ableton_write_notes`, firing after each layer.
 5. Verify harmony with `local_harmony_map`; balance with `local_ears_track_levels`.
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
+- Doublings in octaves or unison are normal in an orchestra: decide them (section 4), don't let them happen. An ostinato can stay constant.
 
 ## Hard rules
 - State type, BPM, key/mode, palette and the act/hit plan.

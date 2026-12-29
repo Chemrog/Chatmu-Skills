@@ -5,7 +5,7 @@ description: >
   bass (liquid, rollers, neuro), jungle, UK garage / 2-step and dubstep basics:
   right tempo, two-step and half-time grids, ghost snares and chopped breaks,
   swung garage shuffle, sub and reese bass, 8/16-bar switch-ups and club mix
-  targets. Trigger phrases: "drum and bass", "dnb", "d&b", "jungle", "liquid
+  targets. Trigger phrases: "halftime", "neurofunk", "drum and bass", "dnb", "d&b", "jungle", "liquid
   dnb", "neurofunk", "UK garage", "2-step", "two step", "speed garage",
   "dubstep", "breakbeat", "amen break", "hazme un drum and bass", "beat de
   dnb", "garage inglés", "algo tipo jungle", "dubstep con wobble", "breaks".
@@ -13,7 +13,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "DnB, jungle, UK garage/2-step, dubstep: two-step & half-time grids, ghost snares, sub/reese, switch-ups"
-version: "1.0"
+version: "1.1"
 tags: [studio, ableton, genre, drum-and-bass, dnb, jungle, uk-garage, 2-step, dubstep, breakbeat, sessions, web]
 requiresTools:
   - local_sound_status
@@ -202,6 +202,32 @@ presets): use a Live Drum Rack / kit or samples; a Chatmu Sound 808 can sit unde
 - Sub and kick on top of each other; wide sub; reese mids masking the snare.
 - 2 bars looped for 3 minutes with no switch-ups.
 
+## Styles inside the genre
+Dubstep, riddim and future bass have their own skill: `chatmu-studio-genre-dubstep`.
+| Style | BPM | What defines it |
+|---|---|---|
+| Jungle | 160–170 | chopped Amen breaks, reggae and dub samples, long 808 sub, i–♭VII pads |
+| Liquid | 172–176 | m9, maj7 and ii–V, Rhodes, soul vocals, warm sub, soft two-step |
+| Atmospheric | 165–175 | maj9 and sus2 pads, ride, natural swing |
+| Neurofunk | 172–176 | one-note phrygian, precise two-step, heavily modulated Reese and FM |
+| Techstep | 170–176 | dark drones, mechanical two-step, industrial Reese |
+| Jump-up | 174–176 | 1–2 note riffs, playful wobbles, simple drops, MC |
+| Dancefloor | 172–176 | i–♭VI–♭III–♭VII, pop topline, supersaws, big two-step |
+| Rollers / deep | 172–176 | minimal harmony, continuous rolling bass, hypnotic |
+| Halftime | 170 felt as 85 | snare on beat 3, syncopated kicks, heavy bass |
+| Pop DnB | 170–176 | sweet topline, light Amen, piano |
+
+## More grooves
+Positions in beats from the start of the bar (0 = first beat, 0.25 = one 16th).
+- **Rollers** (174 BPM): kick 0, 2.5, 3.75 · snare 1, 3 · shaker 16ths · ride on the &.
+- **Halftime** (170 BPM, 2 bars, second bar from 4): kick 0, 3.5, 4, 5.75 · snare 2, 6 · hat 8ths plus 6.75.
+- **Jungle, chopped Amen** (168 BPM, 2 bars): kick 0, 0.5, 2.5, 2.75, 4, 4.5, 6.5 · snare 1, 3, 5, 6.75, 7.5 · ghosts 1.75, 2.25, 3.75, 5.75, 6.25.
+
+## Exact notes with the genre engine
+If you have the tools `genre_guide` and `genre_pattern`, call `genre_guide` `{ genre: "drum-and-bass" }` and render the parts with
+`genre_pattern`, passing `target` = the DAW you write to. Copy the notes as they come; don't retype the times. Without them, use the
+grids of this skill.
+
 ## Workflow with the tools
 1. `local_ableton_snapshot`; `local_ableton_set_tempo` (§1).
 2. Tracks (`local_ableton_edit_track` `create_midi`): Drums (or Break + Drums), Sub, Bass
@@ -209,6 +235,20 @@ presets): use a Live Drum Rack / kit or samples; a Chatmu Sound 808 can sit unde
 3. Drums by the §3 build order, firing after each element; humanize ghosts.
 4. Sub, then reese/wobble mids; fire. Chords/hook last.
 5. Arrange 8/16-bar scenes with switch-ups; `local_ears_track_levels` + `local_ears_listen`.
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
 
 ## Hard rules
 - Tempo inside the style's range before programming anything.
