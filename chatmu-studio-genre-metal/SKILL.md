@@ -12,7 +12,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Metal, riff first: pedal riffs with ♭2 and ♭5, power chords, gallop, blast and double kick, half-time breakdowns"
-version: "1.1"
+version: "1.2"
 tags: [studio, genre, metal, heavy-metal, thrash, metalcore, djent, doom, guitar, riff, sessions, web]
 requiresTools:
   - sessions_create
@@ -115,6 +115,7 @@ On a minor chord, play 3 as ♭3.
 - **Unison with the riff**: 0 R · 0.25 R · 0.5 ♭2 · 0.75 R · 1 R · 1.25 ♭3 · 1.5 R · 1.75 R · 2 ♭2 · 2.25 R · 2.5 R · 2.75 5↓ · 3 R · 3.25 R · 3.5 ♭2. Pick and overdrive
 - **Gallop**: 0 R · 0.5 R · 0.75 R · 1 R · 1.5 R · 1.75 R · 2 R · 2.5 R · 2.75 R · 3 R · 3.5 R · 3.75 R. Locked to the kick
 - **Breakdown chug**: 0 R · 0.75 R · 1.5 R · 2.5 R · 3 R. Under the breakdown groove, copy its kick positions instead so both hit together
+- ♭2 and ♭5 belong over the tonic pedal. When the guitar moves to another root, the bass moves with it on the same hit, breakdown included.
 - Bass doubles the riff one octave below. Split it: clean sub under 120 Hz, distorted mids above.
 
 ## 6. Chord parts
@@ -190,9 +191,20 @@ Degrees count from the tonic of the key, not from the chord.
 5. Turn the loop into sections (section 9): each one adds, removes or changes something, with a fill every 4 or 8 bars.
 6. Rough levels, listen, fix, run the check below, then report the real values.
 
+## Real instruments (say it once per song)
+Look first at the instruments and libraries the user already has (Kontakt, amp simulators or others) and use the best one for the
+distorted guitars, the bass and the drums. An electric piano or a clean synth is not a metal guitar: say that it is a sketch.
+- They have a good library or amp simulator: say which one you used, or suggest it for the guitars and the bass.
+- They don't: say that this is a guide for the song, and suggest a metal guitar library with an amp simulator or recording the real
+  guitars and bass.
+
 ## Check before you say it is ready
 - **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
   that part: some presets are a single sample and answer to one note only.
+- **Every note fits its chord.** If you have `arrangement_check`, call it without `tracks` to get the exact notes of each chord, and
+  after writing with every clip that plays together. Fix each error in the clip and repeat until it says `pass`. An error is not a
+  false positive: fix it or declare the intention.
+- **Full clips.** The riff, the bass and the drums fill every bar of their clips: 4 bars announced are 4 bars written, not 2 and silence.
 - **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
   decision: say it.
 - **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts

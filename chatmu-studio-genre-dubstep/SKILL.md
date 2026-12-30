@@ -13,7 +13,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Dubstep, riddim, future bass, melodic and trap EDM: half-time drums, bass call & response, pumping chords, drops"
-version: "1.1"
+version: "1.2"
 tags: [studio, genre, dubstep, brostep, riddim, future-bass, bass-music, trap-edm, edm, sessions, web]
 requiresTools:
   - sessions_create
@@ -100,8 +100,11 @@ Pick the groove of the style; don't merge them.
 R = root of the current chord, numbers = scale degrees over it, ↑/↓ = octave up/down, (n) = length in beats
 (no number: short, or held up to the next note if the note after the line says so).
 On a minor chord, play 3 as ♭3.
-- **Wobble**: 0 R (2) · 2 ♭2 (1) · 3 R (1). LFO on the filter at 1/8, then 1/8 triplet and 1/16
-- **Call and response**: 0 R · 0.5 R · 1.5 R (0.5) · 3 R↑ · 4 R · 4.75 R · 5.25 R · 6 ♭2 (0.75) · 7 R. Two bars: alternate 2–3 bass sounds (growl, vowel, laser)
+- **Wobble**: 0 R (2) · 2 5↓ (1) · 3 R (1). LFO on the filter at 1/8, then 1/8 triplet and 1/16
+- **Call and response**: 0 R · 0.5 R · 1.5 R (0.5) · 3 R↑ · 4 R · 4.75 R · 5.25 R · 6 5↓ (0.75) · 7 R. Two bars: alternate 2–3 bass sounds (growl, vowel, laser)
+- **Dark styles only** (brostep, riddim, tearout, deep UK), over the tonic chord: use ♭2 in place of that 5↓. Never in melodic
+  dubstep or future bass, and never on each chord of a moving progression: it sounds out of tune.
+- Sub, mid bass and chords change chord on the same beat. A 2-bar bass pattern over 1-bar chords moves its root in the second bar.
 - **Deep sub**: 0 R (4) · 4 R (2) · 6 ♭6↓ (2). Two bars, slow wobble
 - Two layers: sub (sine, mono, MIDI 28–41) and mid bass high-passed at 80–120 Hz. They share the rhythm, not the sound.
 - Leave the sub alone when the snare hits.
@@ -179,6 +182,9 @@ Degrees count from the tonic of the key, not from the chord.
 ## Check before you say it is ready
 - **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
   that part: some presets are a single sample and answer to one note only.
+- **Every note fits its chord.** If you have `arrangement_check`, call it without `tracks` to get the exact notes of each chord, and
+  after writing with every clip that plays together. Fix each error in the clip and repeat until it says `pass`. An error is not a
+  false positive: fix it or declare the intention.
 - **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
   decision: say it.
 - **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
