@@ -7287,6 +7287,15 @@
     "en": "Short music videos",
     "es": "Videos musicales cortos"
    }
+  },
+  "chatmu-whatsapp-kapso": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-whatsapp-kapso.svg",
+   "priority": 500,
+   "title": {
+    "en": "WhatsApp with Kapso",
+    "es": "WhatsApp con Kapso"
+   }
   }
  },
  "version": 1
