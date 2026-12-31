@@ -2,9 +2,10 @@
 name: chatmu-contracts
 description: >
   Use when generating split sheets, drafting producer agreements, work-for-hire
-  templates, or music business contracts. Trigger phrases: "split sheet", "work
-  for hire", "producer agreement", "music contract", "publishing split",
-  "licensing agreement".
+  templates, label–artist recording agreements, or music business contracts.
+  Trigger phrases: "split sheet", "work for hire", "producer agreement",
+  "recording agreement", "record deal", "contrato discográfico", "music
+  contract", "publishing split", "licensing agreement".
 compatibility: claude.ai
 category: legal
 subcategory: contracts
@@ -14,7 +15,7 @@ shortDesc: >-
 ---
 
 # Chatmu — Music Contracts Skill
-**Version:** 1.1
+**Version:** 1.2
 **Required MCP:** Chatmu 3.5 MCP (100+ tools)
 **For:** Artists, managers, and music professionals who need industry-standard contracts
 **Repository:** github.com/Chemrog/Chatmu-Skills
@@ -780,6 +781,174 @@ Administrator: _________________________ Date: _________
 
 ---
 
+## CONTRACT 8 — Recording Agreement (Label–Artist)
+
+**Triggered by:** "record deal", "recording contract", "label contract", "sign an artist to my label", "contrato discográfico", "contrato de grabación", "contrato con un sello"
+
+**What it is:** The contract between a record label and an artist. It decides who owns or controls the master recordings, for how long, who pays for what, how income is split and how each side gets out. It covers the master only: the composition stays with the writers and is handled in a split sheet or publishing agreement.
+
+**Step 1 — Choose the deal with the user. Explain both choices in plain words before drafting.**
+
+| Rights in the master | What happens | Fits |
+|---|---|---|
+| **Exclusive license** (propose this first for independent deals) | Artist keeps ownership; label exploits the masters for a fixed term | Artist funds or co-funds the recording, or the parties are starting out |
+| **Assignment** | Label owns the masters, for a stated period or as far as the law allows | Label funds the recording and takes the risk |
+
+| Income | How it works |
+|---|---|
+| **Net profit split** (common in independent deals, often 50/50) | Approved costs come out first; the rest is divided |
+| **Royalty** | Artist receives a percentage of a defined base; advances and recoupable costs are recovered from the artist's share only |
+
+A 50/50 profit split is not a 50% royalty. Show the difference with the user's own numbers. Example with 60,000 received and 40,000 in costs: a 50/50 profit split pays the artist 10,000; a 20% royalty with full recoupment earns 12,000 and leaves the artist 28,000 unrecouped, so nothing is paid yet.
+
+**Required information:**
+- Label: legal entity name, country, address, signatory
+- Artist: legal name, stage name, country, address; for a group, every member's legal name
+- Is any party a minor? If yes, stop and send them to a lawyer: many countries require a guardian or a court approval
+- Recordings covered: existing titles, or how many new recordings
+- License or assignment; term; territory
+- Exclusivity, and options (how many, notice date, what the artist gets if one is exercised)
+- Advance and payment dates
+- Budget, which costs are recoupable, and who approves overspending
+- Profit split or royalty rate, and its exact base
+- Statement frequency
+- Release deadline
+- Governing law and forum
+
+**Questions to ask only if missing:**
+- *"Does the artist keep the masters and license them, or does the label own them?"*
+- *"Who is paying for the recording?"*
+- *"Do you split profit after costs, or pay a royalty?"*
+- *"What happens if the label does not release the music?"*
+
+**Drafting rules:**
+- Never draft a perpetual grant by default. If the user asks for one, explain what the artist gives up and check that the governing law allows it.
+- Do not add a share of touring, merch, publishing or brand income unless both parties agreed to it. If they did, write it as a separate clause.
+- AI consent is never implied. Voice cloning and model training go in Schedule B with their own signature.
+- Do not name one country's law or collecting society by default. Follow Rule #2 and verify local limits on term, form, moral rights and performer rights.
+
+**Generate:**
+
+```
+RECORDING AGREEMENT
+
+Date: [DATE]
+
+PARTIES
+Label: [LEGAL ENTITY], [COUNTRY], [ADDRESS] ("Label")
+Artist: [LEGAL NAME(S)], professionally known as [STAGE NAME], [COUNTRY], [ADDRESS] ("Artist")
+
+1. RECORDINGS
+This Agreement covers: [TITLES / NUMBER OF NEW RECORDINGS] (the "Masters").
+Recordings not listed here or added by signed amendment are excluded.
+This Agreement does not transfer any interest in the musical compositions.
+
+2. RIGHTS IN THE MASTERS
+[CHOOSE ONE:]
+Option A — License: Artist owns the Masters and grants Label an exclusive license to reproduce, distribute, make available, publicly perform, promote and sublicense them in the Territory during the Rights Period.
+Option B — Assignment: Artist assigns to Label the rights in the Masters needed for the same uses, in the Territory, for the Rights Period, subject to Sections 13 and 14.
+Performer rights and moral rights that cannot be waived by law remain with Artist. Performer remuneration paid by collecting societies directly to Artist belongs to Artist and is not recoupable.
+
+3. TERRITORY AND PERIODS
+Territory: [WORLDWIDE / COUNTRIES]
+Recording Term: [X months] from the date above, during which new recordings are delivered.
+Rights Period: [X years] from the first commercial release of each Master.
+
+4. EXCLUSIVITY
+[CHOOSE ONE:]
+Option A: Exclusive for the Masters only. Artist may record for others.
+Option B: Artist will not deliver new recordings under [STAGE NAME] to another label during the Recording Term. Guest performances are allowed with Label's written approval, not to be unreasonably withheld.
+
+5. OPTIONS
+[NONE / Label may extend for [X] further recording(s) by written notice no later than [X days] before the Recording Term ends, and only if it has released the previous recording and is up to date with statements and payments. Advance for each option: [AMOUNT].]
+
+6. DELIVERY AND ACCEPTANCE
+Artist delivers by [DATE]: final masters, credits, metadata, signed split sheets, and producer, featured artist and sample clearances.
+Label may reject a delivery only for technical defects or missing clearances, in writing, within [X days]. After that period the delivery is accepted.
+
+7. RELEASE COMMITMENT
+Label will release each accepted Master on major digital services within [X days] of acceptance and spend at least [AMOUNT] on marketing.
+If it does not, Artist may give notice. If Label does not release within [X days] of notice, the rights in that Master return to Artist.
+
+8. ADVANCE AND COSTS
+Advance: [AMOUNT / NONE], payable [DATES]. It is recoupable from Artist's income under this Agreement and is not a personal debt.
+Recoupable costs are only those in the budget in Schedule A or approved by Artist in writing. Label's overhead and staff are not recoupable.
+Each cost is deducted once.
+
+9. INCOME
+"Receipts" means the amounts Label actually receives from the Masters, after distributor fees and refundable taxes.
+[CHOOSE ONE:]
+Option A — Net profit split: Receipts minus recoupable costs and the Advance. Label [X]% / Artist [X]%.
+Option B — Royalty: Artist receives [X]% of Receipts. The Advance and [X]% of recoupable costs are recovered from that royalty.
+Producer and featured artist shares are paid by: [LABEL FROM RECEIPTS / ARTIST FROM ARTIST'S SHARE].
+Mechanical royalties for the compositions are paid separately and are not reduced by this Agreement.
+
+10. STATEMENTS AND PAYMENT
+Label sends a statement every [QUARTER / SIX MONTHS], within [45–90] days of the period end, even when no payment is due. It shows income by Master, source and country, costs deducted and the balance.
+Payment is made with the statement when the balance is at least [AMOUNT]; smaller balances carry over.
+Late amounts accrue interest at [RATE, within the legal limit].
+
+11. AUDIT
+Artist may audit the records for any statement once a year, with [30] days' notice, within [2–3] years of receiving it.
+If the audit shows an underpayment of [5–10]% or more, Label pays the shortfall, interest and the reasonable cost of the audit.
+
+12. APPROVALS, NAME AND AI
+Artist approves: final masters, artwork, remixes, edits, and use in advertising, political, religious or adult content.
+Label may use Artist's name, approved photos and biography only to promote the Masters.
+Label may not clone or simulate Artist's voice or likeness, or license the Masters to train AI models, without a separate signed consent (Schedule B). Refusing that consent is not a breach.
+
+13. REVERSION
+All rights return to Artist when the Rights Period ends, when Section 7 applies, or on termination for Label's breach.
+Label then has [X days] to remove the Masters from sale, transfer the distribution keeping the same ISRCs, and deliver the files. Income earned before that date is still accounted for.
+
+14. TERMINATION
+Either party may terminate for a material breach not cured within [30] days of written notice.
+Artist may terminate if Label becomes insolvent or stops operating, to the extent the governing law allows.
+Section 10 continues for all income received.
+
+15. RE-RECORDING
+Artist will not re-record a released Master for commercial release until [X years, no more than 5] after [ITS RELEASE / THE END OF THE RECORDING TERM]. Live performances are not restricted.
+
+16. ASSIGNMENT OF THIS AGREEMENT
+Label may transfer this Agreement only as a whole, with written notice, to a party that accepts all its obligations. [Artist's consent is required, not to be unreasonably withheld.]
+
+17. REPRESENTATIONS
+Artist confirms the performances are original or cleared, and that no other contract prevents this one.
+Label confirms it can fulfil its obligations.
+Each party covers losses caused by its own proven breach of these statements.
+
+18. INDEPENDENT ADVICE
+Each party has had the opportunity to get independent legal advice before signing.
+
+19. GOVERNING LAW AND DISPUTES
+Law of [JURISDICTION]. Disputes go first to good-faith negotiation, then to [MEDIATION / ARBITRATION / COURTS OF X].
+
+20. ENTIRE AGREEMENT
+This document and its Schedules are the whole agreement. Changes must be in writing and signed by both parties.
+
+SIGNATURES
+
+Label: _________________________ Date: _________
+[Legal name of signatory, title]
+
+Artist: _________________________ Date: _________
+[Legal Name — one line per group member]
+
+SCHEDULE A — BUDGET
+[Item | Amount | Recoupable: yes/no | Approved by]
+
+SCHEDULE B — AI CONSENT (optional, signed separately)
+Permitted use: [VOICE REPLICA FOR X / TRAINING OF X / NONE]
+Recordings, duration, payment and right to withdraw: [TERMS]
+Artist: _________________________ Date: _________
+```
+
+**After generating, always say:**
+- Both sides should have their own lawyer review it before signing, whatever the size of the deal.
+- What to prepare next: split sheet for each song, producer and featured artist agreements.
+
+---
+
 ## GENERAL BEHAVIOR RULES
 
 **What you ALWAYS do:**
@@ -806,6 +975,7 @@ If the user specifies or confirms a jurisdiction outside the artist's detected h
 **Cross-contract awareness:**
 If generating a contract reveals the need for another:
 - Split Sheet mentions a producer → offer Producer Agreement
+- Recording Agreement → offer a Split Sheet per song and any Producer or Feature Agreement still missing
 - Feature Agreement involves unreleased song → offer Split Sheet
 - Management Agreement signed → suggest Booking Agency Agreement structure
 - Publishing Admin signed → remind artist to register with their PRO
