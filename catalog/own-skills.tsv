@@ -114,17 +114,17 @@ chatmu-studio-genre-techno	Techno	Techno	studio	audio-waveform
 chatmu-studio-harmony-voicing	Progresiones y voicings	Progressions and voicings	studio	align-vertical-space-around
 chatmu-studio-song-structure	Estructura de la canción	Song structure	studio	rows-3
 chatmu-studio-synth	Controlar el sintetizador (anterior)	Synth control (legacy)	studio	sliders
-chatmu-reaper-compose-core	Componer MIDI en REAPER	Compose MIDI in REAPER	studio	@reaper
-chatmu-reaper-genre-guide	Géneros en REAPER	Genres in REAPER	studio	@reaper
-chatmu-reaper-make-song	Hacer una canción en REAPER	Make a song in REAPER	studio	@reaper
-chatmu-reaper-mix	Mezclar en REAPER	Mix in REAPER	studio	@reaper
-chatmu-reaper-render	Exportar desde REAPER	Export from REAPER	studio	@reaper
-chatmu-studiopro-compose-core	Componer MIDI en Studio Pro	Compose MIDI in Studio Pro	studio	@studiopro
-chatmu-studiopro-export	Exportar desde Studio Pro	Export from Studio Pro	studio	@studiopro
-chatmu-studiopro-genre-guide	Géneros en Studio Pro	Genres in Studio Pro	studio	@studiopro
-chatmu-studiopro-make-song	Hacer una canción en Studio Pro	Make a song in Studio Pro	studio	@studiopro
-chatmu-studiopro-mix	Mezclar en Studio Pro	Mix in Studio Pro	studio	@studiopro
-chatmu-studiopro-session	Sesión de Studio Pro	Studio Pro session	studio	@studiopro
+chatmu-reaper-compose-core	Componer MIDI en REAPER	Compose MIDI in REAPER	studio	piano
+chatmu-reaper-genre-guide	Géneros en REAPER	Genres in REAPER	studio	layout-template
+chatmu-reaper-make-song	Hacer una canción en REAPER	Make a song in REAPER	studio	wand-sparkles
+chatmu-reaper-mix	Mezclar en REAPER	Mix in REAPER	studio	sliders-horizontal
+chatmu-reaper-render	Exportar desde REAPER	Export from REAPER	studio	download
+chatmu-studiopro-compose-core	Componer MIDI en Studio Pro	Compose MIDI in Studio Pro	studio	piano
+chatmu-studiopro-export	Exportar desde Studio Pro	Export from Studio Pro	studio	download
+chatmu-studiopro-genre-guide	Géneros en Studio Pro	Genres in Studio Pro	studio	layout-template
+chatmu-studiopro-make-song	Hacer una canción en Studio Pro	Make a song in Studio Pro	studio	wand-sparkles
+chatmu-studiopro-mix	Mezclar en Studio Pro	Mix in Studio Pro	studio	sliders-horizontal
+chatmu-studiopro-session	Sesión de Studio Pro	Studio Pro session	studio	layers
 chatmu-mlc-audit	Auditoría en The MLC	The MLC audit	royalties	@the-mlc
 chatmu-royalties-guide	Guía de Regalías	Royalties guide	royalties	book-open
 chatmu-royalties-monthly	Rutina mensual de regalías	Monthly royalties routine	royalties	calendar-check
