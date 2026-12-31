@@ -52,10 +52,21 @@ Work only on the number the person named (show the display number and keep its
 `phone_number_id`). A number can have several webhooks: edit only the one that
 points to your routine. Leave every other webhook and number alone.
 
-## Steps (in this order, confirm each)
+## Step 0 — is Kapso connected? (always first, before anything else)
 
-1. **Connector.** The agent needs Kapso connected (Connectors → Kapso). Never ask
-   for an API key in chat.
+Look at your tools: Kapso tools come from the Kapso connector (listing numbers and
+conversations, reading messages, sending). **If you have none, Kapso is not
+connected.** Then call `offer_connector` with `{"app":"kapso"}` right away (it shows
+the «Conectar Kapso» card) and end your turn with one short sentence. Do **not**
+call `search_tools`, do **not** guess tool names, do **not** ask the person which
+number they wrote from: once Kapso is connected you read it yourself.
+
+## Steps (in this order; do them, don't ask permission for each)
+
+If the person said "don't ask, do it", do not ask for confirmation: the only
+confirmation is the approval card Chatmu shows when a routine is turned on.
+
+1. **Connector.** Kapso connected (step 0). Never ask for an API key in chat.
 2. **Number.** List the project's numbers and confirm which one. Sandbox is fine
    for tests: the phone that writes must be added as a tester in Kapso.
 3. **Routine.** `routine_create` with `trigger=webhook`,
