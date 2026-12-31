@@ -10,12 +10,23 @@ category: ops
 subcategory: apps
 shortDesc: Convierte tu idea en una app dentro de Chatmu
 tags: [app, apps, crm, plataforma, portal, clientes, panel, builder]
-version: "0.1"
+version: "0.2"
 ---
 
 # Chatmu App Creator
 
 Habla en el idioma del usuario y sin jerga: «lo que quieres guardar», no «esquema».
+
+## Las piezas de una app
+
+| Pieza | Dónde vive | Para qué | Cómo |
+|---|---|---|---|
+| Tablas y pantallas | Menú izquierdo | El panel de administración | `table_create`, `app_save` |
+| Página propia con datos | Menú izquierdo | Tableros y diseños a la medida (solo lectura) | skill `chatmu-app-pages` |
+| Archivo HTML | Panel derecho | Calculadoras, hojas, resúmenes | `write_file` |
+| Página para clientes | Fuera, con enlace al correo | Que tus clientes manden y vean lo suyo | `app_portal` |
+| Página web propia | Su dominio | Cualquiera escribe y llega a un agente | rutina con `publicForm`; distribuidora: skill `chatmu-distribuidora` |
+| Rutinas | Ajustes del agente | Que algo pase solo | `routine_create` |
 
 ## Reglas que no se rompen
 

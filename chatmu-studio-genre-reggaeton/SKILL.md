@@ -256,8 +256,11 @@ Riff. Next: arrange intro/verse/chorus, or make it romántico at 90?`
 ## In Chatmu Sessions (web)
 **The beat first, in one call:** `sessions_make_beat` `{ song_id, style: "reggaeton" }` writes the whole arrangement
 (one track per sound: kick, snare, clap, rim, swung hats, percussion, shaker, gliding 808; intro, verses, pre-chorus,
-choruses, bridge, outro; fills). Pass `progression` with your chord roots, then write chords and riff with
-`sessions_write_clip`. Create the song with `swing: 0.5`. Without that tool, write those layers yourself.
+choruses, bridge, outro; fills) **and Chords, Riff and Pad with Chatmu Sound's reggaeton presets**, in key, on the
+dembow and already mixed. Pass `progression` with your chords (`["Am","F","C","G"]`). If its result lists Chords, Riff and
+Pad, do NOT add another chord, melody or synth track on top: render and let the user listen, then change those tracks
+if asked (another `seed` = another riff). Only if they are missing, write chords and riff with `sessions_write_clip`.
+Create the song with `swing: 0.5`. Without that tool, write those layers yourself.
 On the web (Co-Producer in the browser) there is no Ableton: the song lives in **Chatmu Sessions**. Keep every musical decision above (BPM, grid, harmony, bass, sounds, arrangement, mix targets) and swap the tools:
 | Step | Ableton tools above | Chatmu Sessions |
 |---|---|---|
