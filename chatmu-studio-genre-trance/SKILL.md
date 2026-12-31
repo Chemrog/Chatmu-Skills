@@ -3,8 +3,8 @@ name: chatmu-studio-genre-trance
 description: >
   Produces trance: uplifting, progressive, vocal and psytrance (plus hard trance and hardstyle),
   with four-on-the-floor, off-beat or rolling KBBB bass, 16th arpeggios and gates, epic minor
-  progressions, a long breakdown, accelerating snare rolls and a supersaw climax. For house and
-  techno use chatmu-studio-genre-house-techno. Trigger phrases: "trance", "uplifting trance",
+  progressions, a long breakdown, accelerating snare rolls and a supersaw climax. For house
+  use chatmu-studio-genre-house-techno, for techno chatmu-studio-genre-techno. Trigger phrases: "trance", "uplifting trance",
   "progressive trance", "vocal trance", "psytrance", "psy trance", "goa trance", "hard trance",
   "hardstyle", "supersaw lead", "trance gate", "hazme un trance", "psicodélico trance", "música
   trance", "rave melódico".

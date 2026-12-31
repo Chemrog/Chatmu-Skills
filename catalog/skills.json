@@ -5044,7 +5044,7 @@
     "es": "Escribe melodías, acordes, bajos y baterías en REAPER"
    },
    "group": "studio",
-   "icon": "assets/logos/reaper.png",
+   "icon": "assets/icons/chatmu-reaper-compose-core.svg",
    "priority": 500,
    "title": {
     "en": "Compose MIDI in REAPER",
@@ -5057,7 +5057,7 @@
     "es": "BPM, tonalidad, acordes y baterías por género en REAPER"
    },
    "group": "studio",
-   "icon": "assets/logos/reaper.png",
+   "icon": "assets/icons/chatmu-reaper-genre-guide.svg",
    "priority": 500,
    "title": {
     "en": "Genres in REAPER",
@@ -5070,7 +5070,7 @@
     "es": "Una canción completa en REAPER: plan, pistas y partes"
    },
    "group": "studio",
-   "icon": "assets/logos/reaper.png",
+   "icon": "assets/icons/chatmu-reaper-make-song.svg",
    "priority": 500,
    "title": {
     "en": "Make a song in REAPER",
@@ -5083,7 +5083,7 @@
     "es": "Mezcla en REAPER: niveles, paneo, EQ, compresión y reverb"
    },
    "group": "studio",
-   "icon": "assets/logos/reaper.png",
+   "icon": "assets/icons/chatmu-reaper-mix.svg",
    "priority": 500,
    "title": {
     "en": "Mix in REAPER",
@@ -5096,7 +5096,7 @@
     "es": "Exporta tu proyecto de REAPER a WAV, FLAC o MP3"
    },
    "group": "studio",
-   "icon": "assets/logos/reaper.png",
+   "icon": "assets/icons/chatmu-reaper-render.svg",
    "priority": 500,
    "title": {
     "en": "Export from REAPER",
@@ -6904,6 +6904,19 @@
     "es": "Rock"
    }
   },
+  "chatmu-studio-genre-techno": {
+   "description": {
+    "en": "Techno: rumble, acid, dub, melodic and hard techno for the club",
+    "es": "Techno: rumble, ácido, dub, melódico y hard techno para pista"
+   },
+   "group": "studio",
+   "icon": "assets/icons/chatmu-studio-genre-techno.svg",
+   "priority": 500,
+   "title": {
+    "en": "Techno",
+    "es": "Techno"
+   }
+  },
   "chatmu-studio-genre-templates": {
    "description": {
     "en": "Starter templates by genre",
@@ -7313,7 +7326,8 @@
     "es": "Escribe melodías, acordes, bajos y baterías en Studio Pro"
    },
    "group": "studio",
-   "priority": 1500,
+   "icon": "assets/icons/chatmu-studiopro-compose-core.svg",
+   "priority": 500,
    "title": {
     "en": "Compose MIDI in Studio Pro",
     "es": "Componer MIDI en Studio Pro"
@@ -7325,7 +7339,8 @@
     "es": "Exporta tu canción o los stems desde Studio Pro"
    },
    "group": "studio",
-   "priority": 1500,
+   "icon": "assets/icons/chatmu-studiopro-export.svg",
+   "priority": 500,
    "title": {
     "en": "Export from Studio Pro",
     "es": "Exportar desde Studio Pro"
@@ -7337,7 +7352,8 @@
     "es": "BPM, tonalidad, acordes y baterías por género en Studio Pro"
    },
    "group": "studio",
-   "priority": 1500,
+   "icon": "assets/icons/chatmu-studiopro-genre-guide.svg",
+   "priority": 500,
    "title": {
     "en": "Genres in Studio Pro",
     "es": "Géneros en Studio Pro"
@@ -7349,7 +7365,8 @@
     "es": "Una canción completa en Studio Pro: plan, partes e instrumentos"
    },
    "group": "studio",
-   "priority": 1500,
+   "icon": "assets/icons/chatmu-studiopro-make-song.svg",
+   "priority": 500,
    "title": {
     "en": "Make a song in Studio Pro",
     "es": "Hacer una canción en Studio Pro"
@@ -7361,7 +7378,8 @@
     "es": "Mezcla en Studio Pro: faders, paneo y efectos"
    },
    "group": "studio",
-   "priority": 1500,
+   "icon": "assets/icons/chatmu-studiopro-mix.svg",
+   "priority": 500,
    "title": {
     "en": "Mix in Studio Pro",
     "es": "Mezclar en Studio Pro"
@@ -7373,7 +7391,8 @@
     "es": "Lee, ordena y graba tu sesión de Studio Pro"
    },
    "group": "studio",
-   "priority": 1500,
+   "icon": "assets/icons/chatmu-studiopro-session.svg",
+   "priority": 500,
    "title": {
     "en": "Studio Pro session",
     "es": "Sesión de Studio Pro"
@@ -7416,6 +7435,15 @@
    "title": {
     "en": "Short music videos",
     "es": "Videos musicales cortos"
+   }
+  },
+  "chatmu-whatsapp-kapso": {
+   "group": "business",
+   "icon": "assets/icons/chatmu-whatsapp-kapso.svg",
+   "priority": 500,
+   "title": {
+    "en": "WhatsApp with Kapso",
+    "es": "WhatsApp con Kapso"
    }
   }
  },

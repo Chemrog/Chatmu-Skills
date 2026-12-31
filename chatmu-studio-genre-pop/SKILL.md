@@ -5,7 +5,7 @@ description: >
   the first 10 seconds, a pre-chorus that lifts, a chorus sung in the high
   register, four-chord loops with real voice leading, a tight kick/bass pocket
   and a loud, clean, vocal-forward mix. Covers dance-pop, synth-pop, pop
-  ballad and acoustic/bedroom pop. Trigger phrases: "pop song", "make it pop",
+  ballad and acoustic/bedroom pop. Trigger phrases: "dance pop", "pop song", "make it pop",
   "radio song", "catchy song", "dance pop", "synth pop", "pop ballad",
   "chorus that hits", "canción pop", "hazme un pop", "algo comercial",
   "canción de radio", "pop bailable", "balada pop", "coro pegajoso",
@@ -14,7 +14,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Modern pop: hook in 10 s, pre-chorus lift, high-register chorus, four-chord loop, vocal-forward loud mix"
-version: "1.1"
+version: "1.2"
 tags: [studio, ableton, genre, pop, dance-pop, synth-pop, ballad, topline, hook, sessions, web]
 requiresTools:
   - local_sound_status
@@ -194,6 +194,31 @@ First chorus by 0:50 at latest. Name scenes with `local_ableton_scene_name`. Ful
 - Melody that follows chord roots (sounds like a demo); toplines with no repetition.
 - Too many hooks competing: one vocal hook + one instrumental riff max.
 
+## Styles inside the genre
+| Style | BPM | What defines it |
+|---|---|---|
+| Electropop / synth-pop | 100–130 | minor, i–♭VI–♭III–♭VII, sequenced synth bass, drum machine |
+| Synthwave pop | 100–120 | ♭VI–♭VII–i, big gated snare on 2 and 4, octave 16th bass, analog leads |
+| Alt / dark / bedroom pop | 70–140, often half-time | 2–4 chord minor loops, snaps instead of snare, close whispered voice, distorted sub |
+| Pop ballad | 60–85 | I–V/7–vi–IV with descending bass; piano verse, half-time drums from chorus 2, final key change |
+| Pop rock | 100–150 | I–V–vi–IV or I–♭VII–IV, doubled guitars, picked bass, toms into the chorus |
+| Hyperpop | 140–180 | exaggerated bright chords, extreme pitched voice, saturated supersaws, abrupt cuts |
+| K-pop | 90–140 | IVmaj7–V7–iii7–vi7; each section can change groove, a dance "killing part" |
+| City pop / J-pop | 90–160 | maj7 and m7, secondary dominants, very active bass, clean chorus guitar, Rhodes, brass |
+| Afropop | 95–112 | 2–4 chord major loops, 3-3-2 kick, shaker, highlife guitar |
+| Disco pop | 110–124 | m7/m9 vamps, four-on-the-floor, open hat on the &, octave bass, scratch guitar, strings |
+| Worship pop | 65–130 | IV–I–V–vi, sus2 and add9, slow build, tom 8ths in the bridge, dotted-8th delay guitar |
+
+## More grooves
+Positions in beats from the start of the bar (0 = first beat, 0.25 = one 16th).
+- **Tropical / dancehall pop** (98 BPM): kick 0, 2 · snare or snap 0.75, 1.5, 2.75, 3.5 · hat 8ths · perc 0.5, 1.25, 2.5, 3.25.
+- **Trap pop, half-time** (140 BPM, felt 70): kick 0, 2.5 · snare 2 · hat 8ths with a roll at 2.75 every 2 bars · 808 holds and follows the kick.
+
+## Exact notes with the genre engine
+If you have the tools `genre_guide` and `genre_pattern`, call `genre_guide` `{ genre: "pop" }` and render the parts with
+`genre_pattern`, passing `target` = the DAW you write to. Copy the notes as they come; don't retype the times. Without them, use the
+grids of this skill.
+
 ## Workflow with the tools
 1. `local_ableton_snapshot`; `local_ableton_set_tempo` from the brief.
 2. Tracks (`local_ableton_edit_track` `create_midi`): Drums, Bass, Keys, Pad, Lead/Topline,
@@ -205,6 +230,20 @@ First chorus by 0:50 at latest. Name scenes with `local_ableton_scene_name`. Ful
    bars with `local_harmony_map`.
 5. Build section clips/scenes, name them; check levels with `local_ears_track_levels`.
 6. Tell the user what you did and propose next (vocal, arrangement, mix).
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
 
 ## Hard rules
 - Hook audible within the first 4–8 bars (≤10 s).

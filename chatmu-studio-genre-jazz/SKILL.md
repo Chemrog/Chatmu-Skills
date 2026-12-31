@@ -6,7 +6,7 @@ description: >
   turnaround harmony with guide tones, shell and rootless (A/B) voicings,
   comping rhythms, a walking bass line by chord tones and approach notes, the
   swing ride pattern with hi-hat on 2 and 4, and heads with bebop
-  vocabulary. Trigger phrases: "jazz", "swing", "ii-V-I", "two five one",
+  vocabulary. Trigger phrases: "latin jazz", "jazz fusion", "jazz", "swing", "ii-V-I", "two five one",
   "walking bass", "rootless voicings", "comping", "jazz standard", "bebop",
   "bossa nova", "jazz waltz", "modal jazz", "neo soul jazz", "jazz chords",
   "acordes de jazz", "bajo caminante", "dos cinco uno", "hazme un jazz",
@@ -15,7 +15,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Jazz: ii–V–I, guide tones, rootless voicings, comping, walking bass, swing ride on 2 and 4"
-version: "1.0"
+version: "1.1"
 tags: [studio, ableton, genre, jazz, swing, ii-v-i, voicings, walking-bass, bossa, harmony, sessions, web]
 requiresTools:
   - local_sound_status
@@ -130,8 +130,8 @@ fast. Use `local_music_theory` `action: humanize` or write the positions directl
 - Snare comping: ghost notes 30–55 on swung 8ths, accents with the horns; fills last 2 beats of
   8-bar sections.
 - Ballad: brushes (snare sweeps as long notes, vel 40–60, ride or snare taps on 2 and 4).
-- Bossa: cross-stick (37) on the 2-bar pattern bar 1 = 0, 0.75, 1.5, 2.5, 3.25 · bar 2 = 0.5,
-  1.5, 2.25, 3.0; closed hat steady 8ths; kick 0, 1.5, 2, 3.5.
+- Bossa: cross-stick (37) on the 2-bar pattern bar 1 = 0, 1.5, 3.0 ·
+  bar 2 = 1.0, 2.5; closed hat steady 8ths; kick 0, 1.5, 2, 3.5.
 - No `local_music_theory` `drum_pattern` genre for jazz: write it yourself.
 
 ## 8. Melody and heads
@@ -193,6 +193,41 @@ Name scenes with `local_ableton_scene_name` (`Head`, `Solo 1`, `Head Out`).
 - Constant comping that leaves no space.
 - Melody that ignores chord tones on strong beats.
 
+## Styles inside the genre
+| Style | BPM | What defines it |
+|---|---|---|
+| New Orleans | 100–200 | I–IV–V with secondary dominants, two-beat, trumpet, clarinet and trombone at once |
+| Swing / big band | 120–250 | 6th chords and ii–V, riffs by sections, shout chorus, quarter-note guitar |
+| Bebop | 200–320 | fast ii–V, substitutions, altered dominants, 8th-note lines |
+| Cool | 100–180 | open voicings, counterpoint, soft tone |
+| Hard bop / soul jazz | 90–260 | blues and gospel colour, minor ii–V, Hammond, backbeat in soul jazz |
+| Modal | 120–220 | 1–2 chords per section, Dorian, quartal voicings, pedal bass |
+| Latin jazz | 100–240 | montuno and ii–V over clave, congas, timbales |
+| Fusion / jazz-funk | 90–200 | sus and quartal chords, 7♯9, straight 16ths, Rhodes, odd meters |
+| Smooth | 75–105 | maj7 and m9, soft R&B groove, soprano or alto sax |
+| Gypsy jazz | 120–280 | m6 and dim7, no drums: quarter-note guitar accented on 2 and 4, violin |
+| Nu-jazz | 70–180 | modal and neo-soul harmony, hip-hop or broken beat |
+
+## More grooves
+Positions in beats from the start of the bar (0 = first beat, 0.25 = one 16th).
+- **Jazz waltz** (160 BPM, 3 beats): ride 0, 1, 1.667, 2 · hi-hat foot on 1 (and 2 if it needs drive) · soft kick on 0.
+- **Afro-Cuban 12/8** (100 BPM): bell 0, 0.667, 1.333, 1.667, 2.333, 3, 3.667 · kick 0, 2 · conga 0.667, 1.667, 2.667, 3.333, 3.667.
+- **Jazz-funk** (100 BPM): kick 0, 0.75, 1.5, 2.5, 3.25 · snare 1, 3 with ghosts at 0.5, 1.75, 2.25, 3.5 · hat 16ths.
+
+## Exact notes with the genre engine
+If you have the tools `genre_guide` and `genre_pattern`, call `genre_guide` `{ genre: "jazz" }` and render the parts with
+`genre_pattern`, passing `target` = the DAW you write to. Copy the notes as they come; don't retype the times. Without them, use the
+grids of this skill.
+
+## Style request or song request
+- **A style** ("make me a jazz swing"): write only drums, bass and chords. At the end, ask if they want a melody.
+- **A song** ("make me a jazz tune"): it can carry melody from the start. If you leave it out, ask at the end.
+
+## Acoustic instruments (say it once per song)
+Look first at the instruments and libraries the user already has (Kontakt or others) and use the best one for piano, upright bass, sax and brushes.
+- They have a good library: say which one you used, or suggest it for the organic parts.
+- They don't: say that this is a guide for the song, and suggest an acoustic library or recording the real piano, upright bass, sax and brushes.
+
 ## Workflow with the tools
 1. `local_ableton_snapshot`; `local_ableton_set_tempo`.
 2. Tracks (`local_ableton_edit_track` `create_midi`): Drums, Bass, Piano (comp), Lead/Head.
@@ -201,6 +236,21 @@ Name scenes with `local_ableton_scene_name` (`Head`, `Solo 1`, `Head Out`).
    (`local_ableton_create_clip`, `local_ableton_write_notes`) → fire.
 5. Head melody last; humanize all (`chatmu-studio-humanize`), swing applied.
 6. Balance with `local_ears_track_levels`.
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
+- A walking bass never repeats a bar as is: the rule of 3 + 1 is for riffs and vamps.
 
 ## Hard rules
 - State style, BPM, swing %, form and key.

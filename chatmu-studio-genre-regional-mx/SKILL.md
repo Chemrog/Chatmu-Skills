@@ -6,7 +6,7 @@ description: >
   or 2-feel groove, writes the requinto lines, the tololoche / electric bass or
   tuba part, the I–IV–V harmony with secondary dominants, the lead melody and
   the segunda voz in parallel thirds, and loads the factory's Regional Mexican
-  presets. Trigger phrases: "corridos tumbados", "corrido", "regional mexican",
+  presets. Trigger phrases: "mariachi", "ranchera", "corridos tumbados", "corrido", "regional mexican",
   "sierreño", "norteño", "banda", "requinto", "tololoche", "tuba", "bélico",
   "corridos", "regional mexicano", "música de banda", "estilo Peso Pluma",
   "norteña", "sierreña", "segunda voz", "hazme un corrido".
@@ -14,7 +14,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Corridos tumbados, sierreño, norteño, banda: requinto, tololoche/tuba, I–IV–V, segunda voz in thirds"
-version: "1.0"
+version: "1.1"
 tags: [studio, ableton, genre, regional-mexican, corridos, sierreno, norteno, banda, requinto, latin, sessions, web]
 requiresTools:
   - local_sound_status
@@ -180,6 +180,33 @@ fills. Name scenes with `local_ableton_scene_name`.
 - Programmed guitar with every note at the same time and velocity (roll it, vary 60–110).
 - Over-produced pads and sidechain pumping.
 
+## Styles inside the genre
+| Style | BPM | What defines it |
+|---|---|---|
+| Corrido tumbado / bélico | 130–180 in 3; 100–130 in 2/4 | i–iv–V7 or I–IV–V7, requinto in 3rds and 6ths with chromatic runs, docerola strum, tuba or bass |
+| Banda sinaloense | 100–180 | I–IV–V7 with secondary dominants; clarinets, trumpets, trombones, charchetas, tuba, tambora with cymbal |
+| Norteño | polka 100–130 · vals 140–180 | I–IV–V7 and II7, button accordion, bajo sexto, polka, redova, chotis |
+| Mariachi / ranchera | 70–200 | I–IV–V7, borrowed iv, passing diminished; violins, trumpets, vihuela, guitarrón |
+| Bolero ranchero | 70–100 | slow 4/4, secondary dominants, violins answering the voice |
+
+## More grooves
+Positions in beats; quarter = 1.
+- **Polka norteña / corrido** (120 BPM, 4 beats = 2 bars of 2/4): kick and bass 0, 1, 2, 3 alternating root and 5th · chord and tarola
+  on the & (0.5, 1.5, 2.5, 3.5).
+- **Vals, banda** (160 BPM, 3 beats): tambora and tuba on 0 · cymbal, tarola and charchetas on 1 and 2.
+- **Son jalisciense** (180 BPM, 6 beats): one bar of 6/8 with accents on 0 and 1.5, then one of 3/4 with accents on 3, 4 and 5. No drum
+  kit: the vihuela and the guitarrón play it.
+
+## Exact notes with the genre engine
+If you have the tools `genre_guide` and `genre_pattern`, call `genre_guide` `{ genre: "latin" }` and render the parts with
+`genre_pattern`, passing `target` = the DAW you write to. Copy the notes as they come; don't retype the times. Without them, use the
+grids of this skill.
+
+## Acoustic instruments (say it once per song)
+Look first at the instruments and libraries the user already has (Kontakt or others) and use the best one for requinto, docerola or bajo sexto, accordion, brass and tuba.
+- They have a good library: say which one you used, or suggest it for the organic parts.
+- They don't: say that this is a guide for the song, and suggest an acoustic library or recording the real requinto, docerola or bajo sexto, accordion, brass and tuba.
+
 ## Workflow with the tools
 1. `local_ableton_snapshot`; `local_ableton_set_tempo` from the brief.
 2. Tracks (`local_ableton_edit_track` `create_midi`): Armonia, Bass (Tololoche/Tuba), Requinto,
@@ -190,6 +217,21 @@ fills. Name scenes with `local_ableton_scene_name`.
 5. Melody guide + segunda voz; requinto fills in the gaps; intro solo. Check chords against the
    melody with `local_harmony_map`.
 6. Balance check with `local_ears_track_levels`; then suggest arrangement and mix next.
+
+## Check before you say it is ready
+- **Every track sounds.** Load an instrument on each track before writing its notes, and check that it plays across the range of
+  that part: some presets are a single sample and answer to one note only.
+- **No copied lines.** Two instruments never play the same line by accident (bass and lead is the usual one). A unison is a
+  decision: say it.
+- **One feel.** Bass, chords and lead use the same swing or triplet grid as the drums. With `genre_pattern`, ask for all the parts
+  in one call; if you ask for one alone, pass the `swing` of the groove, or it comes back straight.
+- **Phrases, not loops.** A riff or bass line of 1 bar plays 3 times and the 4th time changes to close (A A A B), with a stronger
+  ending in bar 8. A 2-bar riff changes its last time. No empty bars by accident. Hats, kick and arpeggios may stay constant.
+- **In Ableton Live:** with the first thing you create, call `local_ears_ensure_plugin` so Co-Producer Audio sits last on the Main;
+  if it can't be loaded, say it in one line and go on. When the idea is written, fire the scene yourself (`local_ableton_fire`,
+  `action: "scene"`) and read each track with `local_ears_track_levels`. Don't end with "press play", and never say that a track
+  sounds without its level.
+- The strum and the oom-pah can stay constant: vary the bass approach notes, the requinto and the brass.
 
 ## Hard rules
 - Say style, meter (6/8, 2/4 or 3/4), BPM and key.

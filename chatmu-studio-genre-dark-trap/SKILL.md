@@ -106,12 +106,12 @@ clap on grid. Detail: `chatmu-studio-humanize`.
 
 ## 4. Harmony: pedal and a couple of colours
 The tonic carries 70–80 % of the time. Chords are moments, often just a dyad or the hook itself.
-- **i – ♭VI** (F#m – D): the default, 2 bars each.
-- **i – ♭VI – iv – V** (F#m – D – Bm – C#): harmonic minor, V major for the leading tone; good
-  for melodic trap.
-- **i – ♭II** (F#m – G): phrygian dread; ♭II for 1 bar in 4.
-- **i – ♭VII – ♭VI – V** descending: epic/dramatic.
-- `local_music_theory` `action: progression` `genre: trap` returns a usable i–♭VI-type loop.
+- **Minor chords carry it.** A trap loop that moves through major chords sounds bright and wrong.
+- **i – iv** (F#m – Bm): the default, 2 bars each.
+- **i – ♭II – i** (F#m – G): phrygian dread; ♭II for 1 bar in 4, the only major chord.
+- **i – v** (F#m – C#m): hollow, cold.
+- ♭VI, ♭III, ♭VII and a major V are colours for one bar when the user asks for epic or emotional, never the default.
+- With `sessions_make_beat` leave `progression` out: it already writes a dark minor one and returns it.
 - Voicings: sparse — root + 5th low, minor 3rd or 9th an octave up; pads ≥ MIDI 55 so they don't
   mud the 808. Diminished or minor-add9 stabs work; full 7th-chord jazz voicings do not.
 - **Avoid**: major-key I–V–vi–IV, bright IV chords, ii–V–I, a new chord every bar.
@@ -225,7 +225,7 @@ presets): use a Live Drum Rack / kit or samples; a Chatmu Sound 808 can sit unde
 - Say the key, scale and tempo you chose.
 
 ## Tell the user (short)
-`Dark trap · 140 BPM (half-time) · F# minor, harmonic minor in the hook · F#m 2 bars, D 2 bars ·
+`Dark trap · 140 BPM (half-time) · F# minor, harmonic minor in the hook · F#m 2 bars, Bm 2 bars ·
 clap on 3, 8th hats with a 16th-triplet roll into beat 4 every other bar · 808 on F#0 (MIDI 30)
 gliding to the octave at bar 2 · bell hook ♭6–5 sigh, 2-bar motif. Tracks: Drums, 808, Hook, Pad.
 Next: arrange 16-bar verse + 8-bar hook, or switch the drums to UK drill?`

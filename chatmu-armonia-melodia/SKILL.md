@@ -6,7 +6,7 @@ compatibility: chatmu
 category: creative
 subcategory: studio
 shortDesc: "Composition: keys, chord progressions, melody, counter-melody and bass lines."
-version: "1.0"
+version: "1.1"
 tags: ["studio","composition","harmony","chords","melody","bass"]
 ---
 
@@ -23,14 +23,19 @@ tags: ["studio","composition","harmony","chords","melody","bass"]
 ## First
 Get key and tempo. If unknown, ask for the chords or notes they have, or propose a key that suits the singer and say why.
 
+## Genre first
+The genre decides the harmony, not only the key. If a genre skill exists (chatmu-studio-genre-*), follow its harmony section; it wins over the table below. If the genre or mood is unknown and it changes the chords, ask.
+Dark genres (dark trap, drill, phonk and the like): keep it mostly minor chords, 1-2 chords over 4-8 bars: i iv (Am Dm), i bII i (Am Bb Am), i v (Am Em), i iv i v. The only major chord is the bII, as a tension. Colour the melody with the minor 2nd and harmonic minor. Do not use VI, III or VII there: they make it sound bright.
+
 ## Progressions
 Write them with chord names AND degrees, one row per bar.
 | Feel | Degrees | Example |
 |---|---|---|
 | Open pop | I V vi IV | C G Am F |
 | Emotive | vi IV I V | Am F C G |
-| Minor loop | i VI III VII | Am F C G |
+| Epic / anthemic minor (pop, reggaeton, melodic house, cinematic) | i VI III VII | Am F C G |
 | Dark | i iv v | Am Dm Em |
+| Dark trap / drill | i bII i | Am Bb Am |
 | Andalusian | i VII VI V | Am G F E |
 | Jazz color | ii7 V7 Imaj7 | Dm7 G7 Cmaj7 |
 Offer a simple version and a richer one (7ths, 9ths, inversions, borrowed chord).
