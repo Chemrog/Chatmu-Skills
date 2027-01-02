@@ -30,6 +30,7 @@ Ask for the links in one message (the more the better, Spotify is the most usefu
 - Spotify (open.spotify.com/artist/…)
 - Instagram, TikTok, YouTube
 - Apple Music, Deezer, X (optional)
+**Always ask for the Spotify artist link first**: with it Chatmu can start preparing the artist's data automatically. You can also run `search_artist` with the Spotify link itself.
 Only use links the user gives. Never invent or guess URLs. If a link is a song or a post instead of a profile, ask for the profile link.
 
 ## 3. Send for review
@@ -39,13 +40,18 @@ Call `submit_artist_links_for_review` with `artistName`, `links` and, for an exi
 - `rate_limited` → too many today; try tomorrow.
 - `provisionalBlocked: "plan_artist_limit"` → the request was sent, but the plan has no room for another saved artist; offer to free a slot or upgrade.
 
+Read `dataStatus` in the result:
+- `ready` → the artist already was in Chatmu and is saved (`savedArtist`); stats are available now.
+- `preparing` → "Estamos preparando los datos de X; suele tardar hasta 24 horas." Stats come after that.
+- `needs_spotify` → ask for the Spotify link and send it again, so Chatmu can start preparing the data.
+
 ## 4. Show it as "in review"
 Confirm with a short summary:
 - **X** — en revisión
 - Links enviados: (list)
-- "El equipo de Chatmu los revisa (normalmente en pocos días). Las estadísticas aparecen cuando se aprueben."
+- "El equipo de Chatmu revisa los links (normalmente en pocos días)." If `dataStatus` is `preparing`, add that the data is being prepared (up to 24 h).
 - If `provisionalArtist` came back: "Ya lo guardé como artista provisional, así que puedes usarlo en Chatmu Fans desde ahora." Then offer the next step (e.g. create their fan page with `chatmu-fans`, using the same links as socials).
-Do not promise dates, and do not show stats for a provisional artist: they are not available until approved.
+Do not promise exact dates. A provisional artist has no stats yet; when its data is ready it turns into the real artist by itself (checking `get_artist_link_requests` triggers that).
 
 ## Follow-up
 "¿Cómo va mi artista / mi link?" → `get_artist_link_requests` (optionally with `artistName`) and report per link: en revisión, aprobado or rechazado. If rejected, ask for a corrected link and send it again.
