@@ -16,7 +16,7 @@ tags: ["fans","smart-link","audience","email","release"]
 **Pairs with:** `chatmu-release` (release plan), `chatmu-fan-dna` (understand who listens), `chatmu-shows` (show dates).
 
 ## Start
-1. `fans_list_artists`. If the artist is missing, `fans_upsert_artist` (name, photo, bio, color, social links).
+1. `fans_list_artists`. If the artist is missing, `fans_upsert_artist` (name, photo, bio, color, social links). If the artist does not exist in Chatmu yet, use `chatmu-artist-not-found` to send their links for review; the provisional artist works here meanwhile.
 2. The public address is fans.chatmu.io/<handle>/<artist>/<page>. If there is no handle yet, propose one and set it with `fans_set_handle` after they agree.
 
 ## Create a page
